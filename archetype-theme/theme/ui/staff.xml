@@ -1,5 +1,51 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <themes>
+	<images>
+		<select name="hud.staff.search.desktop">
+			<alias ref="ui.icon.search.16" tint="#a3e1ff" if="hover | keyboardFocus" center="true"/>
+			<alias ref="ui.icon.search.16" tint="#1f7bc9" if="selected" center="true"/>
+			<alias ref="ui.icon.search.16" center="true"/>
+		</select>
+		<select name="hud.staff.tools.desktop">
+			<alias ref="ui.icon.tools.16" tint="#a3e1ff" if="hover | keyboardFocus" center="true"/>
+			<alias ref="ui.icon.tools.16" tint="#1f7bc9" if="selected" center="true"/>
+			<alias ref="ui.icon.tools.16" center="true"/>
+		</select>
+		<select name="hud.staff.player-search.desktop">
+			<alias ref="ui.icon.player-search.16" tint="#a3e1ff" if="hover | keyboardFocus" center="true"/>
+			<alias ref="ui.icon.player-search.16" tint="#1f7bc9" if="selected" center="true"/>
+			<alias ref="ui.icon.player-search.16" center="true"/>
+		</select>
+		<select name="hud.staff.map.desktop">
+			<alias ref="ui.icon.map.16" tint="#a3e1ff" if="hover | keyboardFocus" center="true"/>
+			<alias ref="ui.icon.map.16" tint="#1f7bc9" if="selected" center="true"/>
+			<alias ref="ui.icon.map.16" center="true"/>
+		</select>
+		<select name="hud.staff.sound.desktop">
+			<alias ref="ui.icon.sound.16" tint="#a3e1ff" if="(hover | keyboardFocus) + selected" center="true"/>
+			<alias ref="ui.icon.sound-off.16" tint="#a3e1ff" if="hover | keyboardFocus" center="true"/>
+			<alias ref="ui.icon.sound.16" if="selected" center="true"/>
+			<alias ref="ui.icon.sound-off.16" center="true"/>
+		</select>
+		<select name="hud.staff.network.desktop">
+			<alias ref="ui.icon.network.16" tint="#a3e1ff" if="hover | keyboardFocus" center="true"/>
+			<alias ref="ui.icon.network.16" tint="#1f7bc9" if="selected" center="true"/>
+			<alias ref="ui.icon.network.16" center="true"/>
+		</select>
+		<select name="hud.staff.recycle.desktop">
+			<alias ref="ui.icon.recycle.16" tint="#a3e1ff" if="hover | keyboardFocus" center="true"/>
+			<alias ref="ui.icon.recycle.16" tint="#1f7bc9" if="selected" center="true"/>
+			<alias ref="ui.icon.recycle.16" center="true"/>
+		</select>
+		<select name="hud.staff.battle.desktop">
+			<alias ref="ui.icon.battle.16" tint="#a3e1ff" if="hover | keyboardFocus" center="true"/>
+			<alias ref="ui.icon.battle.16" tint="#1f7bc9" if="selected" center="true"/>
+			<alias ref="ui.icon.battle.16" center="true"/>
+		</select>
+		<alias name="hud.staff.pin.desktop" ref="ui.icon.pin.16" center="true"/>
+		<alias name="hud.staff.memory.desktop" ref="ui.icon.memory.16" center="true"/>
+		<alias name="hud.staff.stopwatch.desktop" ref="ui.icon.stopwatch.16" center="true"/>
+	</images>
 	<theme name="admin-gui" ref="-defaults">
 		<param name="border"><border>15</border></param>
 		<param name="defaultGap"><dimension>0,0</dimension></param>
@@ -106,6 +152,9 @@
 			<param name="border"><border>7,0</border></param>
 			<param name=""><image>gmicon1.*</image></param>
 			<param name="textAlignment"><enum type="alignment">RIGHT</enum></param>
+			<param name="minWidth"><int>24</int></param>
+			<param name="minHeight"><int>24</int></param>
+			<param name="background"><image>hud.staff.search.desktop</image></param>
 		</theme>
 		
 		<theme name="button-tools" ref="-defaults" allowWildcard="true">
@@ -113,6 +162,9 @@
 			<param name="border"><border>7,0</border></param>
 			<param name=""><image>gmicon2.*</image></param>
 			<param name="textAlignment"><enum type="alignment">RIGHT</enum></param>
+			<param name="minWidth"><int>24</int></param>
+			<param name="minHeight"><int>24</int></param>
+			<param name="background"><image>hud.staff.tools.desktop</image></param>
 		</theme>
 		
 		<theme name="button-player" ref="-defaults" allowWildcard="true">
@@ -120,6 +172,9 @@
 			<param name="border"><border>7,0</border></param>
 			<param name=""><image>gmicon3.*</image></param>
 			<param name="textAlignment"><enum type="alignment">RIGHT</enum></param>
+			<param name="minWidth"><int>24</int></param>
+			<param name="minHeight"><int>24</int></param>
+			<param name="background"><image>hud.staff.player-search.desktop</image></param>
 		</theme>
 		
 		<theme name="button-move" ref="-defaults" allowWildcard="true">
@@ -127,6 +182,9 @@
 			<param name="border"><border>7,0</border></param>
 			<param name=""><image>gmicon4.*</image></param>
 			<param name="textAlignment"><enum type="alignment">RIGHT</enum></param>
+			<param name="minWidth"><int>24</int></param>
+			<param name="minHeight"><int>24</int></param>
+			<param name="background"><image>hud.staff.map.desktop</image></param>
 		</theme>
 
 		<theme name="button-sound" ref="-defaults" allowWildcard="true">
@@ -134,6 +192,9 @@
 			<param name="border"><border>7,0</border></param>
 			<param name=""><image>gmicon8.*</image></param>
 			<param name="textAlignment"><enum type="alignment">RIGHT</enum></param>
+			<param name="minWidth"><int>24</int></param>
+			<param name="minHeight"><int>24</int></param>
+			<param name="background"><image>hud.staff.sound.desktop</image></param>
 		</theme>
 
 		<theme name="button-ping" ref="-defaults" allowWildcard="true">
@@ -141,6 +202,9 @@
 			<param name="border"><border>7,0</border></param>
 			<param name=""><image>gmicon7.*</image></param>
 			<param name="textAlignment"><enum type="alignment">RIGHT</enum></param>
+			<param name="minWidth"><int>24</int></param>
+			<param name="minHeight"><int>24</int></param>
+			<param name="background"><image>hud.staff.network.desktop</image></param>
 		</theme>
 		
 		<theme name="button-support" ref="-defaults" allowWildcard="true">
@@ -162,6 +226,9 @@
 			<param name="border"><border>7,0</border></param>
 			<param name=""><image>gmicon6.*</image></param>
 			<param name="textAlignment"><enum type="alignment">RIGHT</enum></param>
+			<param name="minWidth"><int>24</int></param>
+			<param name="minHeight"><int>24</int></param>
+			<param name="background"><image>hud.staff.recycle.desktop</image></param>
 		</theme>
 		
 		<theme name="admin-small-frame" ref="resizableframe">
@@ -207,6 +274,14 @@
 					<param name="font"><font>alphabeta</font></param>
 				</theme>
 			</theme>
+		</theme>
+		<theme name="button-battle" ref="-defaults" allowWildcard="true">
+			<param name="font"><font>main</font></param>
+			<param name="minWidth"><int>24</int></param>
+			<param name="minHeight"><int>24</int></param>
+			<param name="border"><border>7,0</border></param>
+			<param name="background"><image>hud.staff.battle.desktop</image></param>
+			<param name="textAlignment"><enum type="alignment">RIGHT</enum></param>
 		</theme>
 	</theme>
 	
@@ -259,6 +334,9 @@
 			<theme name="editfield" ref="editfield" allowWildcard="true">
 				<param name="minWidth"><int>450</int></param>
 				<param name="minHeight"><int>500</int></param>
+				<theme name="renderer" ref="-input">
+					<param name="textAlignment"><enum type="alignment">TOPLEFT</enum></param>
+				</theme>
 			</theme>
 		</theme>
 	</theme>

@@ -325,4 +325,56 @@
             <param name="textAlignment"><enum type="alignment">CENTER</enum></param>
         </theme>
     </theme>
+
+	<theme name="poll-window" ref="base-frame">
+		<param name="fadeDurationShow"><int>200</int></param>
+		<param name="fadeDurationHide"><int>200</int></param>
+		<param name="border"><border>35,8,8,8</border></param>
+	</theme>
+
+	<theme name="poll-question" ref="label">
+		<param name="font"><font>title-font</font></param>
+		<param name="textAlignment"><enum type="alignment">LEFT</enum></param>
+		<param name="gap"><int>16</int></param>
+		<param name="optionGap"><int>6</int></param>
+		<param name="wrapWidth"><int>520</int></param>
+	</theme>
+
+	<theme name="poll-option" ref="button">
+		<param name="background"><image>poll-option.background</image></param>
+		<param name="font"><font>poll-option-font</font></param>
+		<param name="border"><border>12,8</border></param>
+		<param name="minWidth"><int>0</int></param>
+		<param name="minHeight"><int>36</int></param>
+		<param name="textAlignment"><enum type="alignment">CENTER</enum></param>
+	</theme>
+
+	<theme name="poll-option-binary" ref="poll-option">
+		<param name="minWidth"><int>96</int></param>
+		<param name="gap"><int>6</int></param>
+	</theme>
+
+	<theme name="poll-option-rating" ref="poll-option">
+		<param name="minWidth"><int>40</int></param>
+		<param name="gap"><int>6</int></param>
+	</theme>
+
+	<theme name="poll-option-single" ref="poll-option">
+		<param name="border"><border>16,10</border></param>
+		<param name="textAlignment"><enum type="alignment">LEFT</enum></param>
+		<param name="gap"><int>4</int></param>
+	</theme>
+
+	<theme name="poll-option-multiple" ref="poll-option-single"/>
+
+	<theme name="poll-answer-pane" ref="scrollpane">
+		<param name="minHeight"><int>90</int></param>
+	</theme>
+
+	<theme name="poll-answer" ref="editfield"/>
+
+	<theme name="poll-submit" ref="button">
+		<param name="minWidth"><int>110</int></param>
+		<param name="minHeight"><int>36</int></param>
+	</theme>
 </themes>

@@ -252,4 +252,9 @@
 			</theme>
 		</theme>
 	</theme>
+
+	<theme name="label-settings-header" ref="label-settings-title" allowWildcard="true">
+		<param name="background"><image>none</image></param>
+		<param name="border"><border>2,0,4,0</border></param>
+	</theme>
 </themes>

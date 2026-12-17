@@ -38,6 +38,7 @@
 					<param name="largeGap"><dimension>15,15</dimension></param>
 					<param name="namedGaps"><map/></param>
 					<theme name="partyslot" ref="-defaults">
+						<theme name="slot-health-progressbar" ref="monster-cell-health"/>
 						<param name="background"><image>ui-button.background</image></param>
 						<param name="border"><border>8</border></param>
 						<param name="defaultGap"><dimension>5,5</dimension></param>

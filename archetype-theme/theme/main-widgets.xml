@@ -7,6 +7,23 @@
 		<param name="mediumGap"><dimension>10,10</dimension></param>
 		<param name="largeGap"><dimension>15,15</dimension></param>
 		<param name="namedGaps"><map/></param>
+		<theme name="event-progressbar" ref="-defaults" allowWildcard="true">
+			<param name="fadeDurationShow"><int>200</int></param>
+			<param name="fadeDurationHide"><int>200</int></param>
+			<param name=""><image>progressbar-white.*</image></param>
+			<param name="border"><border>background.border</border></param>
+			<param name="minWidth"><int>300</int></param>
+			<param name="minHeight"><int>18</int></param>
+			<param name="textAlignment"><enum type="alignment">CENTER</enum></param>
+		</theme>
+		<theme name="event-progressbar-halloween" ref="event-progressbar" allowWildcard="true">
+			<param name=""><image>progressbar-orange.*</image></param>
+		</theme>
+		<theme name="label" ref="-defaults">
+			<param name="fadeDurationShow"><int>200</int></param>
+			<param name="fadeDurationHide"><int>200</int></param>
+			<param name="font"><font>alphabeta</font></param>
+		</theme>
 	</theme>
 
 	<theme name="debugimpl" ref="-defaults">
@@ -464,6 +481,16 @@
 			</param>
 			<param name="images"><map/></param>
 		</theme>
+		<theme name="chat-bubble-emoji" ref="chat-bubble">
+			<param name="font"><font>chat-bubble-emoji</font></param>
+			<param name="border"><border>2,4,8,4</border></param>
+			<param name="fonts">
+				<map>
+					<param name="default"><font>chat-bubble-emoji</font></param>
+				</map>
+			</param>
+			<param name="maxWidth"><int>600</int></param>
+		</theme>
 	</theme>
 
 	<theme name="mapview" ref="base-tabbed-frame">
@@ -662,6 +689,13 @@
 			</theme>
 			<theme name="label-black" ref="-defaults" allowWildcard="true">
 				<param name="font"><font>pb-dark</font></param>
+			</theme>
+		</theme>
+		<theme name="widgetinspector" ref="-defaults" allowWildcard="true">
+			<theme name="line" ref="-defaults" allowWildcard="true">
+				<param name="font"><font>pb-dark</font></param>
+				<param name="background"><image>label6.background</image></param>
+				<param name="border"><border>2</border></param>
 			</theme>
 		</theme>
 	</theme>
@@ -1008,16 +1042,22 @@
 					 <param name="border"><border>0</border></param> 
 			</theme>
 			<theme name="label-position" ref="-defaults" allowWildcard="true">
-				<param name="background"><image>active-alert-icon-new</image></param>
+				<param name="background"><image>hud.staff.pin.desktop</image></param>
 					 <param name="border"><border>0</border></param>
+				<param name="minWidth"><int>24</int></param>
+				<param name="minHeight"><int>24</int></param>
 			</theme>
 			<theme name="label-ram" ref="-defaults" allowWildcard="true">
-				<param name="background"><image>ram-alert-icon-new</image></param>
+				<param name="background"><image>hud.staff.memory.desktop</image></param>
 					 <param name="border"><border>0</border></param> 
+				<param name="minWidth"><int>24</int></param>
+				<param name="minHeight"><int>24</int></param>
 			</theme>
 			<theme name="label-uptime" ref="-defaults" allowWildcard="true">
-				<param name="background"><image>donator-alert-icon-new</image></param>
+				<param name="background"><image>hud.staff.stopwatch.desktop</image></param>
 					 <param name="border"><border>0</border></param> 
+				<param name="minWidth"><int>24</int></param>
+				<param name="minHeight"><int>24</int></param>
 			</theme>
 			<theme name="label-mail" ref="-defaults" allowWildcard="true">
 				<param name="background"><image>mail-alert-icon-new</image></param>
@@ -1535,6 +1575,48 @@
 		</theme>
 		<theme name="trainer-name" ref="-defaults">
 			<param name="font"><font>battle</font></param>
+		</theme>
+	</theme>
+
+	<theme name="messagebox-square" ref="npc-interaction-popup">
+		<param name="background"><image>white.background</image></param>
+		<param name="border"><border>20</border></param>
+	</theme>
+
+	<theme name="word-ping" ref="-defaults" allowWildcard="true">
+		<param name="border"><border>0,8,5,8</border></param>
+		<theme name="togglebutton" ref="togglebutton">
+			<param name="minWidth"><int>250</int></param>
+		</theme>
+		<theme name="scrollpane">
+			<param name="background"><image>ui-inputbox.background</image></param>
+			<param name="overlay"><image>none</image></param>
+			<theme name="hscrollbar" ref="hscrollbar"/>
+			<theme name="vscrollbar" ref="vscrollbar-white"/>
+			<param name="border"><border>0,0,0,0</border></param>
+			<param name="minWidth"><int>150</int></param>
+			<param name="maxWidth"><int>32767</int></param>
+			<param name="maxHeight"><int>32767</int></param>
+			<param name="hasDragButton"><bool>false</bool></param>
+			<param name="autoScrollArea"><int>5</int></param>
+			<param name="autoScrollSpeed"><int>10</int></param>
+			<param name="minHeight"><int>170</int></param>
+			<theme name="editfield" ref="-defaults" allowWildcard="true">
+				<param name="font"><font>pb-dark</font></param>
+				<param name=""><image>editfield.*</image></param>
+				<param name="background"><image>none</image></param>
+				<param name="border"><border>3</border></param>
+				<param name="passwordChar"><int>35</int></param>
+				<param name="maxWidth"><int>32767</int></param>
+				<param name="columns"><int>25</int></param>
+				<param name="mouseCursor"><cursor>cursor.text</cursor></param>
+				<theme name="renderer" ref="-input">
+					<param name="textAlignment"><enum type="alignment">topleft</enum></param>
+					<param name="font"><font>pb-dark</font></param>
+				</theme>
+				<param name="autocompletion-height"><int>250</int></param>
+				<param name="minWidth"><int>478</int></param>
+			</theme>
 		</theme>
 	</theme>
 </themes>

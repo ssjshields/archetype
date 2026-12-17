@@ -20,6 +20,7 @@
       <!--<param name="background"><image>incubator.background</image></param>-->
 	  <param name="background"><image>none</image></param>
       <theme name="incubator-slot" ref="-defaults">
+        <theme name="slot-health-progressbar" ref="monster-cell-health"/>
         <param name=""><image>pc-slot.*</image></param>
         <param name="minWidth"><int>62</int></param>
         <param name="minHeight"><int>62</int></param>

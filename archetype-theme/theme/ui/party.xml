@@ -1,5 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <themes>
+	<!-- Compact health bar for monster cells outside the overworld party. -->
+	<theme name="monster-cell-health" ref="-defaults" allowWildcard="true">
+		<param name=""><image>mi-hpbar-green.*</image></param>
+		<param name="border"><border>0</border></param>
+		<param name="minWidth"><int>0</int></param>
+	</theme>
+
 
 	<theme name="monster-party-frame" ref="resizableframe">
 		<param name="titleAreaTop"><int>0</int></param>

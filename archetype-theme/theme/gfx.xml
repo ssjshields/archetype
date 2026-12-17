@@ -179,17 +179,28 @@
       <alias ref="ui-button.default"/>
     </composed>
 
+    <!-- Offset matching rounded fills to follow the lower corners of the tab. -->
+    <composed name="bag-tab.accent">
+      <grid weightsX="1" weightsY="1,0" inset="0,2,-2,2">
+        <alias ref="none"/>
+        <alias ref="Pure-Bottom-Edge" tint="main-color" sizeOverwriteV="10"/>
+      </grid>
+      <alias ref="Button-Color-Pure-Edge" inset="2,2,0,2"/>
+    </composed>
     <animation name="bag-tab.keyboardFocus" timeSource="keyboardFocus">
       <frame duration="1500" ref="Pure-Bottom-Edge-2px"/>
       <frame duration="1500" ref="Pure-Bottom-Edge-2px" tint="#00ffffff"/>
     </animation>
+    <animation name="bag-tab.focus-accent" timeSource="keyboardFocus">
+      <frame duration="1500" ref="bag-tab.accent"/>
+      <frame duration="1500" ref="bag-tab.accent" tint="#00ffffff"/>
+    </animation>
     <composed name="bag-tab.background" sizeOverwriteH="58" sizeOverwriteV="28">
-      <alias ref="Pure-Edge" tint="sub-color"/>
-      <alias ref="ui-button.default"/>
-      <select tint="main-color" inset="1">
-        <alias ref="Pure-Bottom-Edge-2px" if="hover"/>
-        <alias ref="bag-tab.keyboardFocus" if="keyboardFocus"/>
-        <alias ref="Pure-Bottom-Edge-2px" if="selected"/>
+      <alias ref="Pure-Edge" tint="sub-color" inset="0,0,-4,0"/>
+      <alias ref="ui-button.default" inset="0,0,-4,0"/>
+      <select>
+        <alias ref="bag-tab.accent" if="hover | selected"/>
+        <alias ref="bag-tab.focus-accent" if="keyboardFocus"/>
       </select>
     </composed>
 
@@ -269,7 +280,7 @@
       </grid>
     </select>
 
-    <grid name="chat-top-locked.background" weightsX="1" weightsY="0,1" inset="-8,-5,-5,-5">
+    <grid name="chat-top-locked.background" weightsX="1" weightsY="0,1" inset="-5,-5,0,-5">
       <alias ref="Pure-Top-Edge-3px" tint="main-color"/>
       <alias ref="Button-Color-Pure"/>
     </grid>
@@ -277,7 +288,7 @@
       <alias ref="chat-top-locked.background" tint="#e0ffffff"/>
     </composed>
 
-    <composed name="chat-middle-locked.background" inset="5,-5,0,-5">
+    <composed name="chat-middle-locked.background" inset="0,-5,0,-5">
       <alias ref="Sub-Color-Pure"/>
     </composed>
     <composed name="chat-middle.background">
@@ -402,7 +413,8 @@
       <alias ref="label1.background" inset="0,0,0,0"/>
     </composed>
     <composed name="label2.gtl.background">
-      <alias ref="label1.background" inset="6,5,0,4"/>
+      <alias ref="Button-Color-Pure-Edge" inset="6,5,0,4"/>
+      <alias ref="Window-Accent-Edge" tint="accent-color" inset="6,5,0,4"/>
     </composed>
     <composed name="label3.background">
       <alias ref="label1.background" tint="#00aeff" inset="0,0,0,0"/>
@@ -872,9 +884,9 @@
     <composed name="battle-button-switch.background" inset="2,2,2,-1">
       <alias ref="button.default"/>
       <alias ref="button.disabled" if="disabled"/>
-      <alias ref="button.hover" if="targeted"/>
-      <alias ref="button.keyboardFocus" if="keyboardFocus"/>
-      <alias ref="button.disabled-focus" if="disabled + (targeted | keyboardFocus)"/>
+      <alias ref="button.hover" if="!disabled + (targeted | hover)"/>
+      <alias ref="button.keyboardFocus" if="!disabled + keyboardFocus"/>
+      <alias ref="Window-Accent-Edge" tint="main-color" if="disabled + (targeted | keyboardFocus)"/>
       <alias ref="Switch-Monster-Background"/>
     </composed>
 
@@ -1964,14 +1976,14 @@
     </grid>
     <grid name="Bag-HUD-Cover" weightsX="1" weightsY="0,1" inset="0,0,0,0">
       <grid weightsX="0,0,0,0,0,0,0,0,1" weightsY="1" inset="0">
-        <alias ref="Button-Color-Pure" sizeOverwriteH="65" sizeOverwriteV="28" inset="2,10,2,10"/>
-        <alias ref="Button-Color-Pure" sizeOverwriteH="65" sizeOverwriteV="28" inset="2,10,2,10"/>
-        <alias ref="Button-Color-Pure" sizeOverwriteH="65" sizeOverwriteV="28" inset="2,10,2,10"/>
-        <alias ref="Button-Color-Pure" sizeOverwriteH="65" sizeOverwriteV="28" inset="2,10,2,10"/>
-        <alias ref="Button-Color-Pure" sizeOverwriteH="65" sizeOverwriteV="28" inset="2,10,2,10"/>
-        <alias ref="Button-Color-Pure" sizeOverwriteH="65" sizeOverwriteV="28" inset="2,10,2,10"/>
-        <alias ref="Button-Color-Pure" sizeOverwriteH="65" sizeOverwriteV="28" inset="2,10,2,10"/>
-        <alias ref="Button-Color-Pure" sizeOverwriteH="65" sizeOverwriteV="28" inset="2,10,2,10"/>
+        <alias ref="Button-Color-Pure" sizeOverwriteH="65" sizeOverwriteV="28" inset="2,10,1,10"/>
+        <alias ref="Button-Color-Pure" sizeOverwriteH="65" sizeOverwriteV="28" inset="2,10,1,10"/>
+        <alias ref="Button-Color-Pure" sizeOverwriteH="65" sizeOverwriteV="28" inset="2,10,1,10"/>
+        <alias ref="Button-Color-Pure" sizeOverwriteH="65" sizeOverwriteV="28" inset="2,10,1,10"/>
+        <alias ref="Button-Color-Pure" sizeOverwriteH="65" sizeOverwriteV="28" inset="2,10,1,10"/>
+        <alias ref="Button-Color-Pure" sizeOverwriteH="65" sizeOverwriteV="28" inset="2,10,1,10"/>
+        <alias ref="Button-Color-Pure" sizeOverwriteH="65" sizeOverwriteV="28" inset="2,10,1,10"/>
+        <alias ref="Button-Color-Pure" sizeOverwriteH="65" sizeOverwriteV="28" inset="2,10,1,10"/>
         <alias ref="none" sizeOverwriteH="1" sizeOverwriteV="1"/>
       </grid>
       <alias ref="none" sizeOverwriteH="1" sizeOverwriteV="1"/>
@@ -1987,7 +1999,7 @@
       <alias ref="Pure-Top-Edge" tint="button-color" inset="5,5,373,5"/>
       <alias ref="Pure-Bottom-Edge" tint="button-color" inset="407,5,5,5"/>
       <grid weightsX="1" weightsY="0,0,1" tint="#c6c6c6">
-        <area xywh="0,0,0,0" sizeOverwriteH="1" sizeOverwriteV="10"/>
+        <area xywh="0,0,0,0" sizeOverwriteH="1" sizeOverwriteV="8"/>
         <grid weightsX="0,0,0,0,0,0,0,0,1" weightsY="1" inset="0">
           <alias ref="special-tab-button.default" sizeOverwriteH="65" sizeOverwriteV="28" inset="0,13,0,-6"/>
           <alias ref="special-tab-button.default" sizeOverwriteH="65" sizeOverwriteV="28" inset="0,13,0,-6"/>
@@ -2001,7 +2013,7 @@
         </grid>
         <area xywh="0,0,0,0" sizeOverwriteH="1" sizeOverwriteV="1"/>
       </grid>
-      <alias ref="Bag-HUD-Icons" tint="#c6c6c6" inset="10,10,10,-10"/>
+      <alias ref="Bag-HUD-Icons" tint="#c6c6c6" inset="8,10,12,-10"/>
       <alias ref="Highlight-Overlay"/>
     </composed>
   </images>
@@ -2328,4 +2340,20 @@
     <area name="counter-theme-expanded" xywh="*" inset="-17,-17,0,0" />
   </images>
 
+  <images>
+    <alias name="selection-underline" ref="ui-inputbox.selected" tint="main-color"/>
+    <composed name="poll-option.background">
+      <alias ref="ui-button.background"/>
+      <alias ref="selection-underline" if="selected"/>
+    </composed>
+    <alias name="ui-button.progressbar" ref="ui-button.background-red"/>
+    <select name="sectioned-menu-row.background">
+      <alias ref="ui-button.hover" if="checked | keyboardFocus | hover"/>
+      <alias ref="ui-button.default"/>
+    </select>
+    <select name="send-to-selector.background">
+      <alias ref="ui-button.background" tint="#B3B3B3FF" if="full"/>
+      <alias ref="ui-button.background"/>
+    </select>
+  </images>
 </themes>

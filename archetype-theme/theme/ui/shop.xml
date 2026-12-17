@@ -220,7 +220,7 @@
 	</theme>
 
 	<theme name="gameshop-item-addon" ref="gameshop-item" allowWildcard="true">
-		<theme name="dialoglayout" ref="-defaults">
+		<theme name="dialoglayout" ref="-dialog">
 			<param name="border"><border>0</border></param>
 			<param name="defaultGap"><dimension>0,5</dimension></param>
 			<theme name="label" ref="label">

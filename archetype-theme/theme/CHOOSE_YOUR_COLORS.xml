@@ -20,8 +20,8 @@ https://coolors.co/palettes/trending
 <constantDef name="accent-color"><color>#2d3b40</color></constantDef> <!--default: #2d3b40-->
 
 <constantDef name="font-main-color"><color>#ffffff</color></constantDef> <!--default: #ffffff-->
-<constantDef name="font-sub-color"><color>#acb7b9</color></constantDef> <!--default: #acb7b9-->
-<constantDef name="font-button-color"><color>#84959b</color></constantDef> <!--default: #84959b-->
+<constantDef name="font-sub-color"><color>#acb7b9</color></constantDef> <!--default: #ffffff-->
+<constantDef name="font-button-color"><color>#84959b</color></constantDef> <!--default: #ffffff-->
 <constantDef name="font-disabled-color"><color>#9984959b</color></constantDef> <!--default: #9984959b-->
 
 <constantDef name="hp-high-color"><color>#82e026</color></constantDef> <!--default: #82e026-->
@@ -50,7 +50,7 @@ https://coolors.co/palettes/trending
 <constantDef name="counter-min-max-button-color"><color>#ffffff</color></constantDef> <!--default: #ffffff-->
 <constantDef name="counter-main-color"><color>#42b9ff</color></constantDef> <!--default: #42b9ff-->
 <constantDef name="counter-sub-color"><color>#1c2328</color></constantDef> <!--default: #1c2328-->
-<constantDef name="counter-font"><color>#f1f2f3</color></constantDef> <!--default: #f1f2f3-->
+<constantDef name="counter-font"><color>#f1f2f3</color></constantDef> <!--default: #ffffff-->
 <constantDef name="counter-font-border"><color>#233031</color></constantDef> <!--default: #233031-->
 
 </themes>

@@ -52,21 +52,25 @@
       <param name="textAlignment">
         <enum type="alignment">CENTER</enum>
       </param>
+      <param name="autoFitMinScale"><float>0.7</float></param>
     </theme>
     <theme name="header-column-sort-default" ref="header-column">
       <param name="overlay">
         <image>ui-sort-default.background</image>
       </param>
+      <param name="autoFitMinScale"><float>0.7</float></param>
     </theme>
     <theme name="header-column-sort-desc" ref="header-column">
       <param name="overlay">
         <image>ui-sort-asc.background</image>
       </param>
+      <param name="autoFitMinScale"><float>0.7</float></param>
     </theme>
     <theme name="header-column-sort-asc" ref="header-column">
       <param name="overlay">
         <image>ui-sort-desc.background</image>
       </param>
+      <param name="autoFitMinScale"><float>0.7</float></param>
     </theme>
 
     <!-- Market Info Boxes -->
@@ -254,7 +258,7 @@
       </param>
     </theme>
     <!-- special cells -->
-    <theme name="button-monster" ref="button">
+    <theme name="base-monster-button" ref="button">
       <param name="background">
         <image>ui-inputbox.background</image>
       </param>
@@ -294,6 +298,19 @@
       <param name="width">
         <int>92</int>
       </param>
+    </theme>
+    <theme name="cell-button-warn" ref="cell-button">
+      <param name="font"><font>pb-dark-yellow</font></param>
+    </theme>
+    <theme name="cell-button-danger" ref="cell-button">
+      <param name="font"><font>pb-dark-red</font></param>
+    </theme>
+    <theme name="cell-monster-auction" ref="button">
+      <theme name="slot-health-progressbar" ref="monster-cell-health"/>
+      <param name="background"><image>ui-inputbox.background</image></param>
+      <param name="border"><border>2,0</border></param>
+      <param name="minWidth"><int>0</int></param>
+      <param name="minHeight"><int>0</int></param>
     </theme>
   </theme>
 
@@ -383,6 +400,14 @@
               <border>30</border>
             </param>
           </theme>
+        </theme>
+        <theme name="combobox" ref="combobox">
+          <theme name="display" ref="display">
+            <param name="autoFitMinScale"><float>0.7</float></param>
+          </theme>
+        </theme>
+        <theme name="button" ref="button">
+          <param name="autoFitMinScale"><float>0.7</float></param>
         </theme>
       </theme>
       <param name="inputMap">

@@ -30,6 +30,7 @@
 						<param name="namedGaps"><map/></param>
 	
 						<theme name="stats">
+							<param name="background"><image>none</image></param>
 							<param name="overlay"><image>none</image></param>
 							<theme name="hscrollbar" ref="hscrollbar"/> 
 							<theme name="vscrollbar" ref="vscrollbar-white"/>
@@ -303,6 +304,7 @@
 						<param name="minHeight"><int>50</int></param>
 					</theme>
 					<theme name="label-monster-slot" ref="label" allowWildcard="true">
+						<theme name="slot-health-progressbar" ref="monster-cell-health"/>
 						<param name="background"><image>ui-inputbox.default</image></param>
 					</theme>
 					<theme name="label-unbanned-monster" ref="label-monster-slot" allowWildcard="true">
@@ -401,7 +403,7 @@
 		</theme>
 	</theme>
 
-	<theme name="bans" ref="-defaults">
+	<theme name="bans" ref="scrollpane">
     <param name="background"><image>none</image></param>
     <param name="overlay"><image>none</image></param>
     <theme name="hscrollbar" ref="hscrollbar"/>  <!-- not used -->

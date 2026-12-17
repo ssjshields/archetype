@@ -1,5 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <themes>
+	<images>
+		<composed name="safari-ball.background">
+			<alias ref="button.background"/>
+			<grid weightsX="1,0" weightsY="1" inset="12,0,12,11">
+				<alias ref="none"/>
+				<select sizeOverwriteH="42" inset="9,5,9,27">
+					<alias ref="ui.icon.close.10" tint="font-disabled-color" if="disabled"/>
+					<alias ref="ui.icon.close.10" tint="font-main-color" if="hover | selected | keyboardFocus"/>
+					<alias ref="ui.icon.close.10" tint="font-button-color"/>
+				</select>
+			</grid>
+		</composed>
+	  <composed name="battle.stat-boost.fill">
+	    <alias ref="ui.shape.r5.fill" tint="ui.color.black@35" inset="2,0,-2,0"/>
+	    <alias ref="Sub-Color-Pure-Edge"/>
+	    <alias ref="Pure-Bottom-Edge-2px" tint="hp-high-color" inset="1"/>
+	    <alias ref="Window-Accent-Edge" tint="accent-color"/>
+	  </composed>
+	  <composed name="battle.stat-drop.fill">
+	    <alias ref="ui.shape.r5.fill" tint="ui.color.black@35" inset="2,0,-2,0"/>
+	    <alias ref="Sub-Color-Pure-Edge"/>
+	    <alias ref="Pure-Bottom-Edge-2px" tint="hp-low-color" inset="1"/>
+	    <alias ref="Window-Accent-Edge" tint="accent-color"/>
+	  </composed>
+	</images>
 
 	<theme name="battlegui" ref="-defaults">
 		<param name="defaultGap"><dimension>2,2</dimension></param>
@@ -12,6 +37,17 @@
 			<param name="border"><border>0,0,7,0</border></param>
 		</theme>
 		<param name="border"><border>65,64,64,65</border></param>
+		<theme name="movie-credits" ref="-defaults" allowWildcard="true">
+			<param name="font"><font>battle</font></param>
+		</theme>
+		<theme name="movie-title" ref="-defaults" allowWildcard="true">
+			<param name="font"><font>braille</font></param>
+			<param name="textAlignment"><enum type="alignment">CENTER</enum></param>
+		</theme>
+		<theme name="movie-narration" ref="-defaults" allowWildcard="true">
+			<param name="font"><font>mechabold-very-large</font></param>
+			<param name="textAlignment"><enum type="alignment">CENTER</enum></param>
+		</theme>
 	</theme>
 	
 	<theme name="battlegui-dark" ref="battlegui"/>
@@ -79,20 +115,19 @@
 	</theme>
 	
 	<theme name="stat-boost" ref="-defaults">
-		<param name="background"><image>none</image></param>
-		<!--<param name="background"><image>battle-ui-green-label</image></param>-->
-		<param name="font"><font>tooltip-font</font></param>
-		<param name="border"><border>5,5</border></param>
+		<param name="background"><image>battle.stat-boost.fill</image></param>
+		<param name="font"><font>alphabeta-border-HUD</font></param>
+		<param name="border"><border>3,5</border></param>
 		<param name="fadeInTime"><int>500</int></param>
 		<param name="fadeDurationShow"><int>200</int></param>
 		<param name="fadeDurationHide"><int>200</int></param>
 		<param name="minWidth"><int>40</int></param>
 		<param name="minHeight"><int>18</int></param>
+		<param name="offscreenExtra"><border>0,0,2,0</border></param>
 	</theme>
 
 	<theme name="stat-drop" ref="stat-boost">
-		<param name="background"><image>none</image></param>
-		<!--<param name="background"><image>battle-ui-orangered-label</image></param>-->
+		<param name="background"><image>battle.stat-drop.fill</image></param>
 	</theme>
 
 	<theme name="buff" ref="-defaults">
@@ -158,7 +193,7 @@
 	<theme name="battle-move-button" ref="-defaults" allowWildcard="true">
 		<param name="overlay"><image>battle-move-button.overlay</image></param>
 		<param name="font"><font>move-name</font></param>
-		<param name="font2"><font>move-pp</font></param>
+		<param name="font2"><font>alphabeta-main-system-2</font></param>
 		<param name="border"><border>13,12,7,92</border></param>
 		<param name=""><image>button.*</image></param>
 		<param name="textAlignment"><enum type="alignment">TOPLEFT</enum></param>	
@@ -217,9 +252,9 @@
 	</theme>
 	
 	<theme name="battle-button-register" ref="-defaults" allowWildcard="true">
-		<param name="border"><border>2,4,4,4</border></param>
-		<param name="font"><font>alphabeta-border</font></param>
-		<param name=""><image>battle-button.*</image></param>
+		<param name="border"><border>2,10,3,10</border></param>
+		<param name="font"><font>alphabeta-highlight-button</font></param>
+		<param name=""><image>button-small.*</image></param>
 		<param name="textAlignment"><enum type="alignment">CENTER</enum></param>
 		<theme name="label" ref="label" allowWildcard="true">
 		<param name="font"><font>alphabeta</font></param>
@@ -231,12 +266,12 @@
 	
 	<theme name="battle-button" ref="-defaults" allowWildcard="true">
 		<param name=""><image>battle-button-switch.*</image></param>
-		<param name="font"><font>alphabeta-highlight-button</font></param>
-		<param name="font2"><font>alphabeta-highlight-button</font></param>
+		<param name="font"><font>tooltip-font</font></param>
+		<param name="font2"><font>tooltip-font</font></param>
 		<param name="border"><border>7,0</border></param>
 		<param name="textAlignment"><enum type="alignment">CENTER</enum></param>
 		<theme name="label" ref="label" allowWildcard="true">
-			<param name="font"><font>alphabeta-chat-highlight-button</font></param>
+			<param name="font"><font>tooltip-font</font></param>
 			<param name="border"><border>8,10,0,0</border></param>
 		</theme>
 		<theme name="monsterframe-hp-progressbar" ref="-defaults" allowWildcard="true">
@@ -286,6 +321,7 @@
 	</theme>
 	
 	<theme name="battle-panel" ref="-defaults" allowWildcard="true">
+		<theme name="battlebutton" ref="battle-move-button-left"/>
 		<param name="background"><image>battle-area</image></param>
 		<param name="border"><border>5,8,5,11</border></param>
 		<param name="defaultGap"><dimension>7,3</dimension></param>
@@ -356,7 +392,6 @@
     </theme>
 
 	<theme name="battle-panel-dark" ref="battle-panel" allowWildcard="true">
-		<param name="background"><image>battle-learn-label</image></param>
 		<param name="border"><border>5,8,0,0</border></param>
 		<theme name="label-big" ref="label" allowWildcard="true">
 			<param name="font"><font>mechabold</font></param>
@@ -364,8 +399,8 @@
 	</theme>
 	
 	<theme name="battle-item-usage-panel" ref="battle-panel" allowWildcard="true">
-		<param name="maxHeight"><int>350</int></param>
-		<param name="minHeight"><int>350</int></param>
+		<param name="maxHeight"><int>250</int></param>
+		<param name="minHeight"><int>250</int></param>
 		<param name="border"><border>5,10,5,8</border></param>
 		<param name="defaultGap"><dimension>7,1</dimension></param>
 		<theme name="dialoglayout" ref="-defaults">
@@ -374,16 +409,21 @@
 			<param name="smallGap"><dimension>8,8</dimension></param>
 			<param name="mediumGap"><dimension>10,10</dimension></param>
 			<param name="largeGap"><dimension>15,15</dimension></param>
-			<param name="maxHeight"><int>500</int></param>
-			<param name="minHeight"><int>500</int></param>
+			<param name="maxHeight"><int>240</int></param>
+			<param name="minHeight"><int>240</int></param>
 			<param name="namedGaps"><map/></param>
+			<theme name="use-button" ref="button" allowWildcard="true">
+				<param name="minWidth"><int>80</int></param>
+				<param name="maxWidth"><int>80</int></param>
+			</theme>
 			<theme name="scrollpane" ref="scrollpane" allowWildcard="true">
-					<param name="border"><border>0,0,6,0</border></param>
+				<param name="background"><image>none</image></param>
+				<param name="border"><border>0,0,6,0</border></param>
 				<theme name="label-black" ref="-defaults" allowWildcard="true">
 					<param name="font"><font>battle-item</font></param>
 					<param name="border"><border>0,0,0,0</border></param>
-					<param name="minHeight"><int>204</int></param>
-					<param name="minWidth"><int>450</int></param>
+					<param name="minHeight"><int>196</int></param>
+					<param name="minWidth"><int>0</int></param>
 					<param name="textAlignment"><enum type="alignment">topleft</enum></param>
 				</theme>
 			</theme>
@@ -410,13 +450,6 @@
 					<param name=""><image>button-small.*</image></param>
 					<param name="textAlignment"><enum type="alignment">CENTER</enum></param>
 				</theme>
-			</theme>
-		</theme>
-
-		<theme name="dialoglayout" ref="dialoglayout">
-			<theme name="use-button" ref="button" allowWildcard="true">
-				<param name="minWidth"><int>80</int></param>
-				<param name="maxWidth"><int>80</int></param>
 			</theme>
 		</theme>
 	</theme>
@@ -512,6 +545,7 @@
 		<param name="overlay"><image>Battle-Rotate-Icon</image></param>
 	</theme>
 	<theme name="battle-ball" ref="rbattle-big" allowWildcard="true">
+		<param name="background"><image>safari-ball.background</image></param>
 		<param name="overlay"><image>Battle-Pokeball-Icon</image></param>
 		<param name="font2"><font>battle-label-highlight-safari</font></param>
 		<param name="textAlignment2"><enum type="alignment">right</enum></param>

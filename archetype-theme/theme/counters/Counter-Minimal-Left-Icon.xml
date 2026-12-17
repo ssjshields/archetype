@@ -118,6 +118,7 @@
             <param name="minHeight"><int>282</int></param>
 			<!--fixed by DucksAreBad-->
             <theme name="cell" ref="cell">
+              <theme name="slot-health-progressbar" ref="monster-cell-health"/>
               <param name="border"><border>5,7,3,0</border></param>
             </theme>
             <theme name="cell-center" ref="cell">
@@ -140,4 +141,8 @@
       </theme>
     </theme>
 	</theme>
+  <images>
+    <alias name="arch.counter.frame" ref="Counter-Frame-L"/>
+    <alias name="arch.counter.icon" ref="arch.ball"/>
+  </images>
 </themes>
