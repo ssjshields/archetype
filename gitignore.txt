@@ -1,2 +1,0 @@
-.DS_Store
-example_mod.zip
