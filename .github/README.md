@@ -1,0 +1,35 @@
+![mainlogo](https://forums.pokemmo.com/uploads/monthly_2023_03/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f6174746163686d656e74732f3839343133303935373538-53033353331323539323031353432302f6172636865747970652e706e67.png.45a015b0cadb6a64986ea884f9a7e474.png)
+
+Archetype is a custom user interface for the online video game [PokeMMO](https://pokemmo.com/).
+
+# Installation
+
+Instructions:
+1. [Download the mod](https://github.com/ssjshields/archetype/archive/refs/heads/31226-beta.zip)
+2. Open the ZIP, open the `31226-beta` folder, drag the `archetype-*` folders as desried into `data\mods`
+
+- Navigate to PokeMMO Mod Management
+
+- Select the Archetype Theme Mod
+
+- Select ONE of the FOUR available icon mods, if desried
+
+- Restart your client
+
+- Select Archetype Theme from the Settings -> Interface menu, restart your client
+
+- Enjoy
+
+&nbsp;
+# Features
+🌱 total interface overhaul; new animations and windows
+
+✂️ new icons (moveset, types, abilities, alpha, shiny, etc.)
+
+🛠️ modular framework that allows control of the color palette
+
+📚 multi-language support (utilizes Noto Sans.)
+
+&nbsp;
+# Contact and Support
+[![discord](https://assets-global.website-files.com/6257adef93867e50d84d30e2/62594fddd654fc29fcc07359_cb48d2a8d4991281d7a6a95d2f58195e.svg)](https://discord.gg/rYg7ntqQRY)
