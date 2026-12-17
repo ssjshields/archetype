@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<resource name="Archetype Theme" version="1.9" description="Total PokeMMO visual overhaul including animations and customizable options." author="nurver, realmadrid1809,&#10;AnonymousPoke, DucksAreBad,&#10;juanlatorre, Ryukotsuki" weblink="https://forums.pokemmo.com/index.php?/topic/149494-gui-archetype">
+    <themes theme_revision="12">
+        <theme path="theme/" name="Archetype" is_mobile="false"/>
+    </themes>
+</resource>

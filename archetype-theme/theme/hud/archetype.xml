@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<themes>
+  <!-- Extend the client widgets after their child themes and the counter preset load. -->
+  <images>
+    <alias name="arch.shadow" ref="Pure-Edge" tint="#50000000" inset="2,0,-2,0"/>
+    <alias name="arch.line" ref="Pure-Bottom-Edge-2px" tint="main-color" inset="1"/>
+    <alias name="arch.left" ref="Pure-Left-Edge-3px" tint="main-color"/>
+    <alias name="arch.right" ref="Pure-Right-Edge-3px" tint="main-color"/>
+    <alias name="arch.outline" ref="Window-Accent-Edge" tint="accent-color"/>
+    <composed name="arch.popup">
+      <alias ref="arch.shadow"/>
+      <alias ref="Sub-Color-Pure-Edge"/>
+      <alias ref="arch.outline"/>
+      <alias ref="arch.left"/>
+    </composed>
+    <composed name="arch.tip">
+      <alias ref="tooltip-shadow.background" inset="-2"/>
+      <alias ref="Button-Color-Pure-Edge"/>
+      <alias ref="arch.outline"/>
+      <alias ref="arch.line"/>
+    </composed>
+    <composed name="arch.key">
+      <alias ref="Sub-Color-Pure-Edge"/>
+      <alias ref="arch.outline"/>
+    </composed>
+    <composed name="arch.lit">
+      <alias ref="Gradient" inset="1"/>
+      <alias ref="Window-Accent-Edge" tint="main-color" inset="1"/>
+    </composed>
+    <select name="arch.button">
+      <alias ref="arch.lit" if="!disabled + !dimmed + (hover | keyHighlight | keyboardFocus | open | selected | pressed | picked)"/>
+      <alias ref="ui-button.default"/>
+    </select>
+    <select name="arch.row">
+      <alias ref="arch.lit" if="!disabled + (hover | keyHighlight | keyboardFocus | open | noted | pressed | picked)"/>
+    </select>
+  </images>
+  <include filename="bars.xml"/>
+  <include filename="party.xml"/>
+  <include filename="status.xml"/>
+  <include filename="menus.xml"/>
+<!-- UI kit windows, including Chat Sound Notification Options. -->
+    <images>
+        <select name="arch.kit.close">
+            <alias ref="Sub-Color-Pure-Edge" inset="4" if="hover | hovered | pressed"/>
+            <alias ref="Button-Color-Pure-Edge" inset="5"/>
+        </select>
+        <alias name="arch.kit.close.icon" ref="ui.icon.close.20" center="true" tint="#FFFFFF"/>
+        <composed name="arch.kit.window">
+            <alias ref="Gradient"/>
+            <alias ref="Sub-Color-Pure-Edge" inset="36,3,3,3"/>
+        </composed>
+    </images>
+    <theme name="base-window-frame" ref="base-window-frame" overwrite="true" allowWildcard="true">
+        <param name="background"><image>arch.kit.window</image></param>
+        <theme name="header" ref="header">
+            <param name="border"><border>0,10,4,6</border></param>
+            <theme name="close" ref="close">
+                <param name="background"><image>arch.kit.close</image></param>
+                <param name="overlay"><image>arch.kit.close.icon</image></param>
+            </theme>
+            <theme name="title" ref="title">
+                <param name="font"><font>title-font</font></param>
+            </theme>
+        </theme>
+    </theme>
+</themes>
+

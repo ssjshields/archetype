@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<themes>
+  <images>
+    <select name="arch.party.edge">
+      <alias ref="Main-Color-Vertical-Bar-Right-Animation" if="unlocked"/>
+      <alias ref="arch.right"/>
+    </select>
+    <select name="arch.party.tile">
+      <alias ref="Party-Frame-Box-Disabled" if="empty"/>
+      <alias ref="arch.lit" if="hovered | lifted | cursor | dropOk"/>
+      <alias ref="Party-Frame-Box"/>
+    </select>
+    <composed name="arch.party.slot">
+      <alias ref="hud-party-slot.lift-shadow"/>
+      <alias ref="arch.party.tile"/>
+      <alias ref="hud-party-slot.pressed"/>
+    </composed>
+    <composed name="arch.party.overlay">
+      <alias ref="hud-party-slot.accent-ring"/>
+      <alias ref="hud-party-slot.drop-look"/>
+    </composed>
+    <animation name="arch.hp.low" timeSource="low" reducedMotion="start" tint="hp-low-color">
+      <frame ref="Pure" duration="700"/>
+      <frame ref="Pure" duration="700" tint="#80FFFFFF"/>
+    </animation>
+    <select name="arch.hp" transition="300">
+      <alias ref="arch.hp.low" if="low"/>
+      <alias ref="Pure" tint="hp-mid-color" if="mid"/>
+      <alias ref="Pure" tint="hp-high-color"/>
+    </select>
+    <alias name="arch.xp" ref="Pure" tint="xp-color"/>
+    <animation name="arch.card.hp.low" timeSource="low" reducedMotion="start" tint="hp-low-color">
+      <frame ref="ui.shape.r3.fill" duration="700"/>
+      <frame ref="ui.shape.r3.fill" duration="700" tint="#80FFFFFF"/>
+    </animation>
+    <select name="arch.card.hp" transition="300">
+      <alias ref="arch.card.hp.low" if="low"/>
+      <alias ref="ui.shape.r3.fill" tint="hp-mid-color" if="mid"/>
+      <alias ref="ui.shape.r3.fill" tint="hp-high-color"/>
+    </select>
+    <alias name="arch.card.xp" ref="ui.shape.r3.fill" tint="xp-color" inset="-2,0,-1,0"/>
+    <alias name="arch.card.track" ref="ui.shape.r3.fill" tint="button-color"/>
+    <alias name="arch.card.exp-track" ref="arch.card.track" inset="-2,0,-1,0"/>
+    <composed name="arch.party.header">
+      <alias ref="Button-Color-Pure-Edge"/>
+      <alias ref="Pure-Bottom-Edge-2px" tint="main-color"/>
+    </composed>
+    <composed name="arch.party.summary">
+      <alias ref="Sub-Color-Pure-Edge"/>
+      <grid weightsX="1" weightsY="0,1">
+        <select sizeOverwriteV="53">
+          <alias ref="arch.party.header" inset="1,2,0,2" if="menu"/>
+          <!-- The standalone card clips its last six pixels at the panel edge. -->
+          <alias ref="arch.party.header" inset="1,2,0,8"/>
+        </select>
+        <alias ref="none"/>
+      </grid>
+    </composed>
+    <composed name="arch.party.portrait">
+      <alias ref="Sub-Color-Pure-Edge"/>
+      <alias ref="arch.outline"/>
+    </composed>
+    <alias name="arch.party.rule" ref="Fade-Right" tint="main-color"/>
+    <alias name="arch.party.menu-rule" ref="Fade-Right" tint="main-color" inset="4,5,4,5"/>
+    <!-- The client switches the action glyphs to dark ink on active rows. -->
+    <select name="arch.party.icon-well">
+      <composed if="!disabled + (hover | keyHighlight | pressed | picked)">
+        <alias ref="Pure-Edge" tint="main-color"/>
+        <!-- Lighten the selected theme color for the dark native glyph. -->
+        <alias ref="Pure-Edge" tint="#75FFFFFF"/>
+      </composed>
+      <alias ref="arch.key"/>
+    </select>
+    <composed name="arch.party.filter">
+      <alias ref="arch.button"/>
+      <!-- Filter marks stay cyan on hover, unlike the action icons. -->
+      <grid weightsX="0,1" weightsY="1" inset="3,4,3,0">
+        <alias ref="arch.key" sizeOverwriteH="24"/>
+        <alias ref="none"/>
+      </grid>
+    </composed>
+    <composed name="arch.party.action">
+      <alias ref="arch.button"/>
+      <grid weightsX="0,1" weightsY="1" inset="3,4,3,0">
+        <alias ref="arch.party.icon-well" sizeOverwriteH="24"/>
+        <alias ref="none"/>
+      </grid>
+    </composed>
+  </images>
+  <theme name="hud-party-bar-panel" ref="hud-party-bar-panel" overwrite="true">
+    <param name="background"><image>Sub-Color-Pure-Edge</image></param>
+    <param name="shadowImage"><image>none</image></param>
+    <param name="fillImage"><image>none</image></param>
+    <param name="edgeImage"><image>none</image></param>
+    <param name="awakeOpacity"><float>1.0</float></param>
+    <param name="restOpacity"><float>1.0</float></param>
+    <param name="overlay"><image>arch.party.edge</image></param>
+  </theme>
+  <theme name="hud-party-slot" ref="hud-party-slot" overwrite="true">
+    <param name="background"><image>arch.party.slot</image></param>
+    <param name="overlay"><image>arch.party.overlay</image></param>
+    <theme name="hp" ref="hp">
+      <theme name="bar" ref="bar">
+        <param name="background"><image>Button-Color-Pure-Edge</image></param>
+        <param name="fillImage"><image>arch.hp</image></param>
+        <param name="minHeight"><int>4</int></param>
+        <param name="maxHeight"><int>4</int></param>
+      </theme>
+    </theme>
+  </theme>
+  <theme name="hud-party-bar-handle" ref="hud-party-bar-handle" overwrite="true">
+    <param name="background"><image>arch.button</image></param>
+  </theme>
+  <theme name="hud-party-bar-flip" ref="hud-party-bar-flip" overwrite="true">
+    <param name="background"><image>arch.button</image></param>
+  </theme>
+  <theme name="hud-party-panel" ref="hud-party-panel" overwrite="true">
+    <param name="background"><image>arch.key</image></param>
+    <param name="border"><border>4</border></param>
+  </theme>
+  <theme name="hud-party-card" ref="hud-party-card" overwrite="true">
+    <param name="background"><image>arch.party.summary</image></param>
+    <theme name="name" ref="name">
+      <param name="font"><font>ui.font.display16s</font></param>
+    </theme>
+    <theme name="level" ref="level">
+      <param name="font"><font>hud.font.body12s-dim</font></param>
+    </theme>
+    <theme name="move" ref="move">
+      <param name="font"><font>tooltip-font</font></param>
+    </theme>
+    <theme name="value" ref="value">
+      <param name="font"><font>tooltip-font</font></param>
+    </theme>
+    <theme name="exp-value" ref="exp-value">
+      <param name="font"><font>tooltip-font</font></param>
+    </theme>
+    <theme name="label" ref="label">
+      <param name="font"><font>title-font</font></param>
+    </theme>
+    <theme name="suffix" ref="suffix">
+      <param name="font"><font>pb-dark</font></param>
+    </theme>
+    <theme name="nature" ref="nature">
+      <param name="font"><font>title-font</font></param>
+    </theme>
+    <theme name="nature-word" ref="nature-word">
+      <param name="font"><font>tooltip-font</font></param>
+    </theme>
+    <theme name="item" ref="item">
+      <param name="font"><font>title-font</font></param>
+    </theme>
+    <theme name="item-caption" ref="item-caption">
+      <param name="font"><font>pb-dark</font></param>
+    </theme>
+    <theme name="slot" ref="slot">
+      <param name="background"><image>ui-button.default</image></param>
+    </theme>
+    <theme name="tile" ref="tile">
+      <param name="background"><image>arch.party.portrait</image></param>
+    </theme>
+    <theme name="hp" ref="hp">
+      <param name="background"><image>arch.card.track</image></param>
+      <param name="fillImage"><image>arch.card.hp</image></param>
+    </theme>
+    <theme name="exp" ref="exp">
+      <param name="background"><image>arch.card.exp-track</image></param>
+      <param name="fillImage"><image>arch.card.xp</image></param>
+    </theme>
+    <theme name="divider" ref="divider">
+      <param name="background"><image>arch.party.rule</image></param>
+    </theme>
+  </theme>
+  <theme name="hud-party-seam" ref="hud-party-seam" overwrite="true">
+    <param name="background"><image>Main-Color-Pure</image></param>
+  </theme>
+</themes>
