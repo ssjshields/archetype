@@ -2,6 +2,7 @@
 <themes>
 	<!-- social window -->
 	<theme name="social-window" ref="base-tabbed-frame">
+		<param name="background"><image>Social-Window</image></param>
 		<param name="fadeDurationShow"><int>200</int></param>
 		<param name="fadeDurationHide"><int>200</int></param>
 		<theme name="dialoglayout" ref="dialoglayout">

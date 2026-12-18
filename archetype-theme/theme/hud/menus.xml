@@ -36,6 +36,9 @@
     </theme>
     <param name="background"><image>arch.tip</image></param>
   </theme>
+  <theme name="hud-party-bar-tip-column" ref="hud-party-bar-tip" overwrite="true">
+    <param name="gap"><int>8</int></param>
+  </theme>
   <theme name="hud-buff-tip" ref="hud-buff-tip" overwrite="true">
     <param name="background"><image>arch.tip</image></param>
   </theme>
@@ -77,9 +80,29 @@
   </theme>
   <theme name="hud-player-menu" ref="hud-player-menu" overwrite="true">
     <param name="background"><image>ui-popup.background</image></param>
+    <theme name="base-menu-header" ref="base-menu-header">
+      <param name="background"><image>arch.dock.heading</image></param>
+      <param name="tint"><select><color>ui.color.white@100</color></select></param>
+      <param name="font"><font>hud.font.caps10-muted</font></param>
+      <param name="textAlignment"><enum type="alignment">CENTER</enum></param>
+    </theme>
   </theme>
   <theme name="hud-player-menu-submenu" ref="hud-player-menu-submenu" overwrite="true">
     <param name="background"><image>ui-popup.background</image></param>
+    <theme name="base-menu-header" ref="base-menu-header">
+      <param name="background"><image>arch.dock.heading</image></param>
+      <param name="tint"><select><color>ui.color.white@100</color></select></param>
+      <param name="font"><font>hud.font.caps10-muted</font></param>
+      <param name="textAlignment"><enum type="alignment">CENTER</enum></param>
+    </theme>
+    <theme name="scrollpane" ref="scrollpane">
+    <theme name="base-menu-header" ref="base-menu-header">
+      <param name="background"><image>arch.dock.heading</image></param>
+      <param name="tint"><select><color>ui.color.white@100</color></select></param>
+      <param name="font"><font>hud.font.caps10-muted</font></param>
+      <param name="textAlignment"><enum type="alignment">CENTER</enum></param>
+    </theme>
+    </theme>
   </theme>
   <theme name="hud-group-menu" ref="hud-group-menu" overwrite="true">
     <param name="background"><image>ui-popup.background</image></param>

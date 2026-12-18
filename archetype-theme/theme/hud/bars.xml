@@ -22,7 +22,7 @@
       <alias ref="arch.lit" if="hover | pressed | cursor | open"/>
       <alias ref="ui-button.default"/>
     </select>
-    <alias name="arch.divider" ref="Pure" tint="accent-color"/>
+    <alias name="arch.divider" ref="Pure" tint="main-color"/>
     <select name="arch.hotbar.base">
       <alias ref="arch.lit" if="dropTarget"/>
       <!-- Cancel the party slot's bottom padding and match the 1 px hotbar inset. -->

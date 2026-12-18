@@ -91,6 +91,7 @@
 			<param name="border">
 				<border>9,0,0,0</border>
 			</param>
+			<theme name="togglebutton" ref="togglebutton"><param name="minWidth"><int>184</int></param></theme>
 		</theme>
 		<theme name="label-value-medium3" ref="label">
 			<param name="background">
@@ -381,11 +382,6 @@
 		</param>
 	</theme>
 
-	<theme name="tooltip-help" ref="-defaults">
-		<param name="fadeInTime">
-			<int>0</int>
-		</param>
-	</theme>
 	<theme name="hud-spritetoggle" ref="button" allowWildcard="true">
 		<param name="background">
 			<image>pc-toggle.background</image>
