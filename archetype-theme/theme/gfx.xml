@@ -2183,6 +2183,7 @@
       <alias ref="Window-Background-Highlight"/>
       <alias ref="Game-Corner-Icon" tint="icon-color" inset="10,15,0,0"/>
     </composed>
+    <alias name="arch.gc.machine" ref="Game-Corner-Window" inset="4,-3,-3,-4"/>
   </images>
 
   <images file="res/custom/tutor/Move-Forget-Icon.png" filter="linear">

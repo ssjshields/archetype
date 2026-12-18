@@ -130,9 +130,6 @@
   <theme name="hud-esc-divider" ref="hud-esc-divider" overwrite="true">
     <param name="background"><image>Main-Color-Pure</image></param>
   </theme>
-  <theme name="hud-esc-coin" ref="hud-esc-coin" overwrite="true">
-    <param name="image"><image>arch.money</image></param>
-  </theme>
   <theme name="hud-esc-vip-icon" ref="hud-esc-vip-icon" overwrite="true">
     <param name="image"><image>arch.vip</image></param>
   </theme>
@@ -410,9 +407,6 @@
   <theme name="hud-esc-place-name" ref="hud-esc-place-name" overwrite="true">
     <param name="font"><font>alphabeta-border-overworld</font></param>
   </theme>
-  <theme name="hud-esc-money" ref="hud-esc-money" overwrite="true">
-    <param name="font"><font>alphabeta-border-HUD</font></param>
-  </theme>
   <theme name="hud-dock-egg-cell" ref="hud-dock-egg-cell" overwrite="true">
     <param name="background"><image>ui-button.default</image></param>
   </theme>
@@ -486,9 +480,6 @@
     <param name="background"><image>arch.popup.button</image></param>
   </theme>
   <theme name="hud-esc-vip-caption" ref="hud-esc-vip-caption" overwrite="true">
-    <param name="font"><font>pb-dark</font></param>
-  </theme>
-  <theme name="hud-esc-money-caption" ref="hud-esc-money-caption" overwrite="true">
     <param name="font"><font>pb-dark</font></param>
   </theme>
   <theme name="hud-esc-vip-value" ref="hud-esc-vip-value" overwrite="true">

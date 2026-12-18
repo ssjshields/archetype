@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <themes>
 
-	<theme name="tt-window" ref="base-frame">
+	<theme name="tt-window" ref="arch-plain-frame">
     <theme name="dialoglayout" ref="dialoglayout">
       
     </theme>

@@ -1124,10 +1124,30 @@
 		</theme>
 	</theme>
 
+	<images file="res/custom/channel-title.png" filter="nearest">
+		<area name="arch.channel.title" xywh="*" tint="font-main-color"/>
+	</images>
+	<images>
+		<composed name="arch.channel.window">
+			<alias ref="Window-Background-Highlight"/>
+			<grid weightsX="0,1" weightsY="0,1" inset="10,15,0,0">
+				<alias ref="ui.icon.channel.16" tint="icon-color" sizeOverwriteH="16" sizeOverwriteV="16"/>
+				<alias ref="none"/>
+				<alias ref="none"/>
+				<alias ref="none"/>
+			</grid>
+			<grid weightsX="0,1" weightsY="0,1" inset="9,50,0,0">
+				<alias ref="arch.channel.title"/>
+				<alias ref="none"/>
+				<alias ref="none"/>
+				<alias ref="none"/>
+			</grid>
+		</composed>
+	</images>
 	<theme name="channelwidget" ref="-defaults">
 		<theme name="dialoglayout" ref="-defaults" allowWildcard="true">
-			<param name="background"><image>ui-popup.background</image></param>
-			<param name="border"><border>20</border></param>
+			<param name="background"><image>arch.channel.window</image></param>
+			<param name="border"><border>49,20,20,20</border></param>
 			<param name="defaultGap"><dimension>5,5</dimension></param>
 			<param name="smallGap"><dimension>8,8</dimension></param>
 			<param name="mediumGap"><dimension>10,10</dimension></param>
