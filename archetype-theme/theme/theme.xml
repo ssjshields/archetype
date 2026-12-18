@@ -22,6 +22,10 @@
 	<constantDef name="ui.color.accent"><color>main-color</color></constantDef>
 	<include filename="fonts.xml"/>
 	<include filename="../data/themes/default/ui-fonts.xml"/>
+	<!-- Chat tab unread counts. -->
+	<fontDef name="ui.font.micro9" filename="fonts/NotoSansCJK-Medium.ttc" faces="sc,tc,jp" color="#000000" size="10" size_cjk="11" hinting="Full" hinting_cjk="Slight" renderer="text">
+		<fallbackFontDef filename="../default/res/fonts/NotoSans-Medium.ttf"/>
+	</fontDef>
 	<fontGen/>
 	<include filename="gfx.xml"/>
 	<include filename="init.xml"/>
@@ -61,4 +65,6 @@
 	<include filename="hud/counter.xml"/>
 	<include filename="CHOOSE_YOUR_COUNTER.xml"/>
 	<include filename="hud/archetype.xml"/>
+	<!-- Chat tab counts read the alert color at runtime. Keep this after the UI kit and HUD warning styles. -->
+	<constantDef name="ui.color.alert"><color>main-color</color></constantDef>
 </themes>
