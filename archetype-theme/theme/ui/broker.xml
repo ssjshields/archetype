@@ -46,6 +46,7 @@
 
     <!-- Sorting / Header columns -->
     <theme name="header-column" ref="label">
+      <param name="minWidth"><int>194</int></param>
       <param name="background">
         <image>ui-header.background</image>
       </param>

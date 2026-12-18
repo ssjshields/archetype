@@ -40,24 +40,28 @@
   <include filename="status.xml"/>
   <include filename="menus.xml"/>
 <!-- UI kit windows, including Chat Sound Notification Options. -->
+    <images file="../res/custom/chat/Sound-Icon.png" filter="nearest">
+        <area name="arch.kit.sound.icon" xywh="*" splitx="L17,R0" splity="T17,B0"/>
+    </images>
     <images>
-        <select name="arch.kit.close">
-            <alias ref="Sub-Color-Pure-Edge" inset="4" if="hover | hovered | pressed"/>
-            <alias ref="Button-Color-Pure-Edge" inset="5"/>
-        </select>
-        <alias name="arch.kit.close.icon" ref="ui.icon.close.20" center="true" tint="#FFFFFF"/>
-        <composed name="arch.kit.window">
-            <alias ref="Gradient"/>
-            <alias ref="Sub-Color-Pure-Edge" inset="36,3,3,3"/>
+        <composed name="arch.kit.sound.window">
+            <alias ref="Window-Background-Highlight"/>
+            <alias ref="arch.kit.sound.icon" tint="icon-color" inset="10,15,0,0"/>
         </composed>
+        <alias name="arch.kit.close.icon" ref="frame.closebutton.background" center="true" sizeOverwriteH="11" sizeOverwriteV="12"/>
     </images>
     <theme name="base-window-frame" ref="base-window-frame" overwrite="true" allowWildcard="true">
-        <param name="background"><image>arch.kit.window</image></param>
+        <param name="background"><image>arch.kit.sound.window</image></param>
+        <param name="border"><border>0,0,6,0</border></param>
         <theme name="header" ref="header">
-            <param name="border"><border>0,10,4,6</border></param>
+            <param name="border"><border>0,44,4,6</border></param>
             <theme name="close" ref="close">
-                <param name="background"><image>arch.kit.close</image></param>
+                <param name="background"><image>none</image></param>
                 <param name="overlay"><image>arch.kit.close.icon</image></param>
+                <param name="minWidth"><int>22</int></param>
+                <param name="maxWidth"><int>22</int></param>
+                <param name="minHeight"><int>22</int></param>
+                <param name="maxHeight"><int>22</int></param>
             </theme>
             <theme name="title" ref="title">
                 <param name="font"><font>title-font</font></param>

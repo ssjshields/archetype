@@ -1013,6 +1013,12 @@
 		<param name="smallGap"><dimension>8,8</dimension></param>
 		<param name="mediumGap"><dimension>10,10</dimension></param>
 		<param name="largeGap"><dimension>15,15</dimension></param>
+        <theme name="monster-slot" ref="-defaults">
+            <param name="background"><image>ui-button.default</image></param>
+            <param name="border"><border>0</border></param>
+            <param name="minWidth"><int>31</int></param>
+            <param name="minHeight"><int>22</int></param>
+        </theme>
 		<theme name="progressbar" ref="-defaults" allowWildcard="true">
 			<param name=""><image>progressbar.*</image></param>
 			<param name="minWidth"><int>100</int></param>
@@ -1152,6 +1158,12 @@
     <param name="mediumGap"><dimension>10,10</dimension></param>
     <param name="largeGap"><dimension>15,15</dimension></param>
 
+        <theme name="monster-slot" ref="-defaults">
+            <param name="background"><image>ui-button.default</image></param>
+            <param name="border"><border>0</border></param>
+            <param name="minWidth"><int>31</int></param>
+            <param name="minHeight"><int>22</int></param>
+        </theme>
     <theme name="progressbar" ref="-defaults" allowWildcard="true">
       <param name=""><image>progressbar.*</image></param>
       <param name="minWidth"><int>100</int></param>

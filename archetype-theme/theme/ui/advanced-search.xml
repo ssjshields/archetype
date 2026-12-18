@@ -17,6 +17,7 @@
       </param>
     </theme>
     <theme name="label-title-medium2" ref="label">
+      <param name="minHeight"><int>29</int></param>
       <param name="background">
         <image>ui-header.background</image>
       </param>
@@ -43,12 +44,13 @@
       </param>
     </theme>
     <theme name="togglebutton" ref="togglebutton">
-      <param name="minWidth"><int>184</int></param>
+      <param name="minWidth"><int>191</int></param>
     </theme>
   </theme>
 
   <theme name="advanced-search-dex" ref="advanced-search-dialog">
     <param name="border"><border>24,0,0,0</border></param>
+    <theme name="togglebutton" ref="togglebutton"><param name="minWidth"><int>184</int></param></theme>
     <theme name="label-title-medium2" ref="label-title-medium2">
       <param name="minWidth"><int>140</int></param>
     </theme>

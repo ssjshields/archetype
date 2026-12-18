@@ -773,7 +773,7 @@
   </images>
 
   <images file="res/custom/battle/EXP-Overlay.png" filter="nearest">
-    <area name="EXP-Overlay" xywh="*" inset="-13,-40,6,-27" tint="sub-color"/>
+    <area name="EXP-Overlay" xywh="*" inset="-7,-40,0,-27" tint="sub-color"/>
   </images>
 
 
@@ -795,7 +795,7 @@
     <composed name="health-progressbar-green.progressImage" inset="1,-35,-1,-21">
       <alias ref="progressbar.progressImage" tint="hp-high-color"/>
     </composed>
-    <composed name="xp-progressbar.progressImage" inset="-13,-40,6,-27">
+    <composed name="xp-progressbar.progressImage" inset="-7,-40,0,-27">
       <alias ref="progressbar.progressImage" tint="xp-color"/>
     </composed>
     <composed name="time-progressbar.progressImage" inset="1">
@@ -822,10 +822,9 @@
     <composed name="time-progressbar.background" inset="0,0,-2,-2">
       <alias ref="health-progressbar.background"/>
     </composed>
-    <composed name="xp-progressbar.background" inset="-14,-40,3,-30">
-      <area xywh="0,10,9,6" splitx="L4,R4" splity="T2,B3"/>
-      <alias ref="Sub-Color-Pure" inset="0,0,2,2"/>
-      <alias ref="Button-Color-Pure" inset="1,1,3,3"/>
+    <composed name="xp-progressbar.background" inset="-7,-40,0,-27">
+      <alias ref="Sub-Color-Pure" inset="-1"/>
+      <alias ref="Button-Color-Pure"/>
     </composed>
     <area name="health-progressbar-xp.background" xywh="0,10,9,6" splitx="L4,R4" splity="T2,B3"/>
 
@@ -840,9 +839,9 @@
       <frame duration="100" ref="battle-ui-heart2"/>
     </animation>
     <composed name="battle-ui-self" inset="12,30,0,16">
-      <area xywh="0,20,9,6" splitx="L4,R4" splity="T2,B3" inset="0,-26,0,0"/>
-      <alias ref="Sub-Color-Pure" inset="0,-26,1,1" tint="#E0FFFFFF"/>
-      <alias ref="battle-ui-heart"/>
+      <area xywh="0,20,9,6" splitx="L4,R4" splity="T2,B3" inset="0,-26,-6,0"/>
+      <alias ref="Sub-Color-Pure" inset="0,-26,-5,1" tint="#E0FFFFFF"/>
+      <alias ref="battle-ui-heart" inset="1,0,-1,0"/>
     </composed>
 
     <area name="battle-ui-boss" xywh="0,30,9,6" splitx="L4,R4" splity="T2,B3" inset="0,-33,4,13"/>

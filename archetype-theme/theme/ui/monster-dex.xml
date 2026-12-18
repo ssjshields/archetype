@@ -57,7 +57,7 @@
 			<param name="font"><font>pb-dark</font></param>
 
 			<theme name="progressbar" ref="-defaults">
-				<param name="minWidth"><int>148</int></param>
+				<param name="minWidth"><int>340</int></param>
 				<param name="minHeight"><int>10</int></param>
 			</theme>
 			<theme name="progressbar-hp" ref="progressbar" allowWildcard="true">
@@ -214,7 +214,7 @@
 			<theme name="container" ref="container">
 				<param name="border"><border>7,0,0,0</border></param>
 				<theme name="dialoglayout" ref="dialoglayout">
-					<param name="border"><border>0,25,10,0</border></param>
+					<param name="border"><border>0,10,10,0</border></param>
 					<param name="defaultGap"><dimension>5,11</dimension></param>
 					<param name="smallGap"><dimension>8,8</dimension></param>
 					<param name="mediumGap"><dimension>10,10</dimension></param>
@@ -383,7 +383,8 @@
 	</theme>
 
 	<theme name="label-title-dex-long-but-not-to-long" ref="label-title-dex-name" allowWildcard="true">
-		<param name="minWidth"><int>125</int></param>
+		<param name="minWidth"><int>370</int></param>
+		<param name="minHeight"><int>45</int></param>
 	</theme>
 
 	<theme name="dex-move-table" ref="table" allowWildcard="true">

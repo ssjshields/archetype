@@ -113,6 +113,8 @@
 	</theme>
 
 	<theme name="tooltip-help" ref="tooltipwindow">
+		<param name="background"><image>none</image></param>
+		<param name="border"><border>0</border></param>
 		<param name="fadeInTime"><int>0</int></param>
 	</theme>
 

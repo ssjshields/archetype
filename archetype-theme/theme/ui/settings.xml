@@ -20,7 +20,7 @@
 					<theme name="settings-scrollpane" ref="-defaults" allowWildcard="true">
 						<theme name="hscrollbar" ref="hscrollbar"/> 
 						<theme name="vscrollbar" ref="vscrollbar-white"/>
-						<param name="minWidth"><int>518</int></param>
+						<param name="minWidth"><int>565</int></param>
 						<param name="minHeight"><int>396</int></param>
 						<param name="maxWidth"><int>32767</int></param>
 						<param name="maxHeight"><int>32767</int></param>
@@ -69,7 +69,7 @@
 	</theme>
 	<theme name="label-settings-title" ref="label" allowWildcard="true">
 		<param name="background"><image>ui-header.background</image></param>
-		<param name="minWidth"><int>250</int></param>
+		<param name="minWidth"><int>246</int></param>
 		<param name="minHeight"><int>31</int></param>
 		<param name="border"><border>3,0,3,0</border></param>
 		<param name="textAlignment"><enum type="alignment">center</enum></param>
@@ -88,8 +88,8 @@
 		<param name="background"><image>none</image></param>
 		<param name="textAlignment"><enum type="alignment">left</enum></param>
 		<param name="border"><border>0,0,0,0</border></param>
-		<param name="maxWidth"><int>250</int></param>
-		<param name="minWidth"><int>250</int></param>
+		<param name="maxWidth"><int>298</int></param>
+		<param name="minWidth"><int>298</int></param>
 		<param name="font"><font>pb-dark</font></param>
 		
 		<param name="defaultGap"><dimension>5,5</dimension></param>
@@ -122,7 +122,7 @@
 		<param name="background"><image>none</image></param>
 		<param name="textAlignment"><enum type="alignment">left</enum></param>
 		<param name="border"><border>0,0,0,0</border></param>
-		<param name="maxWidth"><int>250</int></param>
+		<param name="maxWidth"><int>298</int></param>
 		<param name="minWidth"><int>80</int></param>
 		<param name="font"><font>pb-dark</font></param>
 		
@@ -137,8 +137,8 @@
 		<param name="background"><image>none</image></param>
 		<param name="textAlignment"><enum type="alignment">left</enum></param>
 		<param name="border"><border>0,0,0,0</border></param>
-		<param name="maxWidth"><int>250</int></param>
-		<param name="minWidth"><int>250</int></param>
+		<param name="maxWidth"><int>298</int></param>
+		<param name="minWidth"><int>298</int></param>
 		<param name="font"><font>pb-dark</font></param>
 
 		<theme name="decButton" ref="button">
@@ -159,7 +159,7 @@
 			<param name=""><image>ui-button.*</image></param>
 			<param name="border"><border>0,6</border></param>
 			<param name="font"><font>pb-dark-highlight-button</font></param>
-			<param name="minWidth"><int>191</int></param>
+			<param name="minWidth"><int>239</int></param>
 		</theme>
 
 		<theme name="valueEdit" ref="editfield">
@@ -254,6 +254,7 @@
 	</theme>
 
 	<theme name="label-settings-header" ref="label-settings-title" allowWildcard="true">
+		<param name="minWidth"><int>96</int></param>
 		<param name="background"><image>none</image></param>
 		<param name="border"><border>2,0,4,0</border></param>
 	</theme>

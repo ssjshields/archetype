@@ -101,7 +101,7 @@
 		<param name="background"><image>battle-ui-self</image></param>
 		<param name="border"><border>0,0,0,0</border></param>
 		<theme name="health-label" ref="label" allowWildcard="true">
-			<param name="font"><font>mechabold</font></param>
+			<param name="font"><font>battle-self-hp</font></param>
 			<param name="border"><border>0,0,0,0</border></param>
 		</theme>
 	</theme>
@@ -266,12 +266,12 @@
 	
 	<theme name="battle-button" ref="-defaults" allowWildcard="true">
 		<param name=""><image>battle-button-switch.*</image></param>
-		<param name="font"><font>tooltip-font</font></param>
-		<param name="font2"><font>tooltip-font</font></param>
+		<param name="font"><font>alphabeta-highlight-button</font></param>
+		<param name="font2"><font>alphabeta-highlight-button</font></param>
 		<param name="border"><border>7,0</border></param>
 		<param name="textAlignment"><enum type="alignment">CENTER</enum></param>
 		<theme name="label" ref="label" allowWildcard="true">
-			<param name="font"><font>tooltip-font</font></param>
+			<param name="font"><font>alphabeta-chat-highlight-button</font></param>
 			<param name="border"><border>8,10,0,0</border></param>
 		</theme>
 		<theme name="monsterframe-hp-progressbar" ref="-defaults" allowWildcard="true">

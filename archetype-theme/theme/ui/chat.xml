@@ -287,7 +287,7 @@
 		<param name="background"><image>ui-header.background</image></param>
 		<param name="textAlignment"><enum type="alignment">LEFT</enum></param>
 		<param name="border"><border>0,7,0,7</border></param>
-		<param name="minWidth"><int>220</int></param>
+		<param name="minWidth"><int>232</int></param>
 		<param name="minHeight"><int>31</int></param>
 	</theme>
 
@@ -385,11 +385,17 @@
 	<theme name="chat-settings-row" ref="-defaults">
 		<param name="background"><image>none</image></param>
 		<param name="minHeight"><int>26</int></param>
-		<param name="defaultGap"><dimension>10,0</dimension></param>
+		<param name="defaultGap"><dimension>4,0</dimension></param>
 		<param name="smallGap"><dimension>8,8</dimension></param>
 		<param name="mediumGap"><dimension>10,10</dimension></param>
 		<param name="largeGap"><dimension>15,15</dimension></param>
 		<param name="namedGaps"><map/></param>
+		<theme name="label-chat-settings-color" ref="label-chat-settings-color">
+			<param name="minWidth"><int>268</int></param>
+		</theme>
+		<theme name="label-chat-settings-special" ref="label-chat-settings-special">
+			<param name="minWidth"><int>268</int></param>
+		</theme>
 		<theme name="togglebutton" ref="togglebutton">
 			<param name="minWidth"><int>30</int></param>
 			<param name="minHeight"><int>30</int></param>
@@ -399,12 +405,12 @@
 	<theme name="chat-settings-color-swatch" ref="-defaults">
 		<param name="background"><image>white.background</image></param>
 		<param name="border"><border>2</border></param>
-		<param name="minWidth"><int>90</int></param>
+		<param name="minWidth"><int>156</int></param>
 		<param name="minHeight"><int>22</int></param>
 	</theme>
 
 	<theme name="chat-settings-color-popup" ref="-defaults">
-		<param name="background"><image>ui.style.popover</image></param>
+		<param name="background"><image>ui-popup.background</image></param>
 		<param name="border"><border>8</border></param>
 		<theme name="dialoglayout" ref="-defaults">
 			<param name="background"><image>none</image></param>
@@ -413,14 +419,15 @@
 	</theme>
 
 	<theme name="chat-settings-popup-button" ref="button" allowWildcard="true">
-		<param name="background"><image>ui.style.button</image></param>
+		<param name="minWidth"><int>156</int></param>
+		<param name="background"><image>ui-button.background</image></param>
 		<param name="border"><border>8,5</border></param>
-		<param name="font"><font>pb-dark</font></param>
+		<param name="font"><font>alphabeta-highlight-button</font></param>
 		<param name="textAlignment"><enum type="alignment">CENTER</enum></param>
 	</theme>
 
 	<theme name="chat-settings-popup-button-primary" ref="chat-settings-popup-button">
-		<param name="background"><image>ui.style.chat.send</image></param>
+		<param name="background"><image>ui-button.background</image></param>
 	</theme>
 
 	<theme name="label-chat-settings-preview" ref="label" allowWildcard="true">
