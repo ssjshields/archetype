@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<themes>
+  <!-- Extend the client widgets after their child themes and the counter preset load. -->
+  <include filename="archetype-images.xml"/>
+  <include filename="bars.xml"/>
+  <include filename="party.xml"/>
+  <include filename="status.xml"/>
+  <include filename="menus.xml"/>
+  <include filename="archetype-window.xml"/>
+</themes>

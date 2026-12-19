@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<themes>
+	<!-- Archetype mobile entry point. -->
+	<!-- Load order follows the game's own mobile theme (data/themes/android/theme.xml): -->
+	<!-- Archetype's shared look first, the game's mobile layouts on top, then overrides/mobile.xml last. -->
+	<!-- Colors and look choices come from Theme Settings, through the same files as desktop. -->
+	<include filename="../theme/CHOOSE_YOUR_LOOK_SETTINGS.xml"/>
+	<constantDef name="motion.press"><int>40</int></constantDef>
+	<constantDef name="motion.hover"><int>0</int></constantDef>
+	<constantDef name="motion.unhover"><int>0</int></constantDef>
+	<constantDef name="motion.rowBackground"><int>150</int></constantDef>
+	<constantDef name="motion.release"><int>160</int></constantDef>
+	<constantDef name="motion.menuHover"><int>0</int></constantDef>
+	<!-- Use the Archetype palette for the shared HUD and UI kit. -->
+	<constantDef name="ui.color.deep"><color>sub-color</color></constantDef>
+	<constantDef name="ui.color.panel"><color>button-color</color></constantDef>
+	<constantDef name="ui.color.raised"><color>accent-color</color></constantDef>
+	<constantDef name="ui.color.text"><color>font-main-color</color></constantDef>
+	<constantDef name="ui.color.dim"><color>font-sub-color</color></constantDef>
+	<constantDef name="ui.color.muted"><color>font-button-color</color></constantDef>
+	<constantDef name="ui.color.positive"><color>hp-high-color</color></constantDef>
+	<constantDef name="ui.color.hpHigh"><color>hp-high-color</color></constantDef>
+	<constantDef name="ui.color.danger"><color>hp-low-color</color></constantDef>
+	<constantDef name="ui.color.exp"><color>xp-color</color></constantDef>
+	<constantDef name="ui.color.accent"><color>main-color</color></constantDef>
+
+	<!-- Fonts: Archetype's fonts, then the game's mobile fonts so shared names get mobile sizes. -->
+	<include filename="../theme/fonts.xml"/>
+	<include filename="../data/themes/android/fonts.xml"/>
+	<include filename="../data/themes/default/ui-fonts.xml"/>
+	<!-- Chat tab unread counts. -->
+	<fontDef name="ui.font.micro9" filename="../theme/fonts/NotoSansCJK-Medium.ttc" faces="sc,tc,jp" color="#000000" size="10" size_cjk="11" hinting="Full" hinting_cjk="Slight" renderer="text">
+		<fallbackFontDef filename="../default/res/fonts/NotoSans-Medium.ttf"/>
+	</fontDef>
+	<!-- Must be included after all fonts are loaded -->
+	<fontGen/>
+
+	<!-- The game's shared images first, as a fallback for names the game's mobile layouts use and Archetype doesn't define. -->
+	<!-- Archetype's gfx.xml comes after, so every image Archetype defines still wins. -->
+	<include filename="../data/themes/default/gfx.xml"/>
+	<include filename="../data/themes/default/gfx_ui.xml"/>
+	<include filename="../theme/gfx.xml"/>
+	<include filename="../data/themes/android/gfx.xml"/>
+	<include filename="../theme/init.xml"/>
+	<include filename="ui_kit"/>
+	<include filename="hud_controls"/>
+	<include filename="../data/themes/default/hud/hud-widgets.xml"/>
+
+	<!-- Archetype window skins (the same screens the game's mobile theme loads from desktop). -->
+	<include filename="../theme/ui/main.xml"/>
+	<include filename="../theme/ui/battle.xml"/>
+	<include filename="../theme/ui/contest.xml"/>
+	<include filename="../theme/ui/party.xml"/>
+	<include filename="../theme/ui/inventory.xml"/>
+	<include filename="../theme/ui/chat.xml"/>
+	<include filename="../theme/ui/monster-frame.xml"/>
+	<include filename="../theme/ui/customization.xml"/>
+	<include filename="../theme/ui/settings.xml"/>
+	<include filename="../theme/ui/guild.xml"/>
+	<include filename="../theme/ui/matchmaking.xml"/>
+	<include filename="../theme/ui/social.xml"/>
+	<include filename="../theme/ui/trade.xml"/>
+	<include filename="../theme/ui/shop.xml"/>
+	<include filename="../theme/ui/misc.xml"/>
+	<include filename="../theme/ui/broker.xml"/>
+	<include filename="../theme/ui/staff.xml"/>
+	<include filename="../theme/main-widgets.xml"/>
+
+	<!-- The game's mobile layouts on top of the Archetype skins. -->
+	<include filename="../data/themes/android/android.xml"/>
+	<include filename="../data/themes/android/ui/android-battle.xml"/>
+	<include filename="../data/themes/android/ui/android-chat.xml"/>
+	<include filename="../data/themes/android/ui/android-party.xml"/>
+	<include filename="../data/themes/android/ui/android-inventory.xml"/>
+	<include filename="../data/themes/android/ui/android-customization.xml"/>
+	<include filename="../data/themes/android/ui/android-event.xml"/>
+	<include filename="../data/themes/android/ui/android-monster-dex.xml"/>
+	<include filename="../data/themes/android/ui/android-monster-frame.xml"/>
+	<include filename="../data/themes/android/ui/android-settings.xml"/>
+	<include filename="../data/themes/android/ui/android-guild.xml"/>
+	<include filename="../data/themes/android/ui/android-matchmaking.xml"/>
+	<include filename="../data/themes/android/ui/android-social.xml"/>
+	<include filename="../data/themes/android/ui/android-shop.xml"/>
+	<include filename="../data/themes/android/ui/android-misc.xml"/>
+	<include filename="../data/themes/android/ui/android-staff.xml"/>
+	<include filename="../data/themes/android/ui/android-advanced-search.xml"/>
+	<include filename="../data/themes/android/ui/android-broker.xml"/>
+	<include filename="../data/themes/android/ui/android-pc.xml"/>
+	<include filename="../data/themes/android/ui/android-trade.xml"/>
+	<include filename="../data/themes/android/ui/android-instance.xml"/>
+	<include filename="../data/themes/android/ui/android-tt.xml"/>
+	<include filename="../data/themes/android/ui/android-encounter.xml"/>
+	<include filename="../data/themes/android/ui/android-incubator.xml"/>
+	<include filename="../data/themes/default/ui/components-base.xml"/>
+	<include filename="../data/themes/android/ui/android-components-base.xml"/>
+	<include filename="../data/themes/default/ui/components-data.xml"/>
+	<include filename="../data/themes/android/ui/android-components-data.xml"/>
+	<include filename="../data/themes/default/ui/components-fields.xml"/>
+	<include filename="../data/themes/android/ui/android-components-fields.xml"/>
+	<include filename="../data/themes/default/ui/components-popups.xml"/>
+	<include filename="../data/themes/android/ui/android-components-popups.xml"/>
+	<include filename="../data/themes/default/ui/components-game.xml"/>
+	<include filename="../data/themes/android/ui/android-components-game.xml"/>
+
+	<!-- Mobile HUD, in the game's own order. -->
+	<include filename="../data/themes/default/hud/parts/shared.xml"/>
+	<include filename="../data/themes/default/hud/parts/hints.xml"/>
+	<include filename="../data/themes/default/hud/parts/nameplate.xml"/>
+	<include filename="../data/themes/default/hud/parts/player-menu.xml"/>
+	<include filename="../data/themes/default/hud/parts/group.xml"/>
+	<include filename="../data/themes/android/hud/parts/group.xml"/>
+	<include filename="../data/themes/default/hud/parts/encounter.xml"/>
+	<include filename="../data/themes/android/hud/parts/encounter.xml"/>
+	<include filename="../data/themes/default/hud/parts/confirm.xml"/>
+	<include filename="../data/themes/android/hud/parts/goal-card.xml"/>
+	<include filename="../data/themes/default/hud/parts/esc.xml"/>
+	<include filename="../data/themes/default/hud/parts/dock.xml"/>
+	<include filename="../data/themes/default/hud/parts/buff-bar.xml"/>
+	<include filename="../data/themes/android/hud/parts/buff-bar.xml"/>
+	<include filename="../data/themes/android/hud/parts/drawer.xml"/>
+	<include filename="../data/themes/android/hud/parts/phone-hotbar.xml"/>
+	<include filename="../data/themes/android/hud/parts/toast.xml"/>
+	<include filename="../data/themes/android/hud/parts/top-bar.xml"/>
+	<include filename="../data/themes/android/hud/parts/incubators.xml"/>
+	<include filename="../data/themes/android/hud/parts/staff.xml"/>
+	<include filename="../data/themes/android/hud/parts/quick.xml"/>
+	<include filename="../data/themes/android/hud/parts/long-press.xml"/>
+	<include filename="../data/themes/android/hud/parts/hold-ring.xml"/>
+	<include filename="../data/themes/android/hud/parts/party-sheet.xml"/>
+	<include filename="../data/themes/android/hud/parts/party-column.xml"/>
+	<include filename="../data/themes/default/hud/parts/info.xml"/>
+	<include filename="../data/themes/android/hud/parts/info.xml"/>
+	<include filename="../data/themes/default/hud/parts/chat-bubble.xml"/>
+	<include filename="../data/themes/android/hud/parts/chat-bubble.xml"/>
+	<include filename="../data/themes/android/hud/parts/battle-band.xml"/>
+
+	<!-- Archetype encounter tracker and window frame. -->
+	<!-- The desktop HUD restyle (hud/bars, party, status, menus) is left out: those desktop HUD parts don't exist on mobile. -->
+	<include filename="../theme/hud/counter.xml"/>
+	<include filename="../theme/CHOOSE_YOUR_COUNTER_SETTINGS.xml"/>
+	<include filename="../theme/hud/archetype-images.xml"/>
+	<include filename="../theme/hud/archetype-window.xml"/>
+	<!-- Chat tab counts read the alert color at runtime. Keep this after the UI kit and HUD warning styles. -->
+	<constantDef name="ui.color.alert"><color>main-color</color></constantDef>
+
+	<!-- Mobile-only overrides: always last. -->
+	<include filename="overrides/mobile.xml"/>
+</themes>

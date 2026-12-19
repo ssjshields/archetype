@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<themes>
+  <!-- Shared Archetype HUD images (arch.*). Loaded by hud/archetype.xml and by the mobile theme. -->
+  <images>
+    <alias name="arch.shadow" ref="Pure-Edge" tint="#50000000" inset="2,0,-2,0"/>
+    <alias name="arch.line" ref="Pure-Bottom-Edge-2px" tint="main-color" inset="1"/>
+    <alias name="arch.left" ref="Pure-Left-Edge-3px" tint="main-color"/>
+    <alias name="arch.right" ref="Pure-Right-Edge-3px" tint="main-color"/>
+    <alias name="arch.outline" ref="Window-Accent-Edge" tint="accent-color"/>
+    <composed name="arch.popup">
+      <alias ref="arch.shadow"/>
+      <alias ref="Sub-Color-Pure-Edge"/>
+      <alias ref="arch.outline"/>
+      <alias ref="arch.left"/>
+    </composed>
+    <composed name="arch.tip">
+      <alias ref="tooltip-shadow.background" inset="-2"/>
+      <alias ref="Button-Color-Pure-Edge"/>
+      <alias ref="arch.outline"/>
+      <alias ref="arch.line"/>
+    </composed>
+    <composed name="arch.key">
+      <alias ref="Sub-Color-Pure-Edge"/>
+      <alias ref="arch.outline"/>
+    </composed>
+    <composed name="arch.lit">
+      <alias ref="Gradient" inset="1"/>
+      <alias ref="Window-Accent-Edge" tint="main-color" inset="1"/>
+    </composed>
+    <select name="arch.button">
+      <alias ref="arch.lit" if="!disabled + !dimmed + (hover | keyHighlight | keyboardFocus | open | selected | pressed | picked)"/>
+      <alias ref="ui-button.default"/>
+    </select>
+    <select name="arch.row">
+      <alias ref="arch.lit" if="!disabled + (hover | keyHighlight | keyboardFocus | open | noted | pressed | picked)"/>
+    </select>
+  </images>
+</themes>

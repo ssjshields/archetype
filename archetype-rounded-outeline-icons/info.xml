@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<!-- updated 12-17-26 using revision 35835 -->
-<resource name="Archetype Icons – Rounded Outline" version="1.4" description="PokeMMO icon overhaul." author="nurver, realmadrid1809,&#10;AnonymousPoke, Cruzi, juanlatorre, Ryukotsuki" weblink="https://forums.pokemmo.com/index.php?/topic/149494-gui-archetype">
-	<overlays>
-		<overlay path="data/sprites/atlas/"/>
-	</overlays>
-</resource>
