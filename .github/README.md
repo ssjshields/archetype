@@ -5,7 +5,7 @@ Archetype is a custom user interface for the online video game [PokeMMO](https:/
 # Installation
 
 Instructions:
-1. [Download the mod](https://github.com/ssjshields/archetype/archive/refs/heads/beta.zip)
+1. [Download the mod](https://github.com/ssjshields/archetype/archive/refs/heads/main.zip)
 
 2. Place the `.zip` into `data\mods`
 
