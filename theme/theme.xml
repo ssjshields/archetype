@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <themes>
+	<!-- Archetype's Main Color and Sub Color settings are named arch-main-color / arch-sub-color, because the game's own
+	     main-color / sub-color settings would override them on launch. -->
+	<!-- main-color comes from the Accent Color dropdown (Custom = the Main Color setting). -->
+	<include filename="CHOOSE_YOUR_ACCENT_SETTINGS.xml"/>
+	<constantDef name="sub-color"><color>arch-sub-color</color></constantDef>
 	<include filename="CHOOSE_YOUR_LOOK_SETTINGS.xml"/>
 	<constantDef name="motion.press"><int>40</int></constantDef>
 	<constantDef name="motion.hover"><int>0</int></constantDef>

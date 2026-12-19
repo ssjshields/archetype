@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <themes>
+	<!-- Archetype's Main Color and Sub Color settings are named arch-main-color / arch-sub-color, because the game's own
+	     main-color / sub-color settings would override them on launch. -->
+	<!-- main-color comes from the Accent Color dropdown (Custom = the Main Color setting). -->
+	<include filename="../theme/CHOOSE_YOUR_ACCENT_SETTINGS.xml"/>
+	<constantDef name="sub-color"><color>arch-sub-color</color></constantDef>
 	<!-- Archetype mobile entry point. -->
 	<!-- Load order follows the game's own mobile theme (data/themes/android/theme.xml): -->
 	<!-- Archetype's shared look first, the game's mobile layouts on top, then overrides/mobile.xml last. -->
