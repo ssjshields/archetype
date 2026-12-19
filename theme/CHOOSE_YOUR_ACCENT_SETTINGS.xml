@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?><themes>
+<!-- CHOOSE YOUR ACCENT: the Accent Color dropdown in Theme Settings picks one file from accents/.
+Custom uses the Main Color and Encounter Tracker: Ball settings; the named accents set both colors. -->
+<include filename="arch-accent"/>
+</themes>

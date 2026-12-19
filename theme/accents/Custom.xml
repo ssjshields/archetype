@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<themes>
+	<!-- Accent Color: Custom. Uses the Main Color and Encounter Tracker: Ball settings as they are set in Theme Settings. -->
+	<constantDef name="main-color"><color>arch-main-color</color></constantDef>
+</themes>

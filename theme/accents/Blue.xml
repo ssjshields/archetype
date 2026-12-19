@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<themes>
+	<!-- Accent Color: Blue. Sets the main color and the Encounter Tracker ball color. -->
+	<constantDef name="main-color"><color>#42b9ff</color></constantDef>
+	<constantDef name="counter-ball-color"><color>#42b9ff</color></constantDef>
+</themes>

@@ -12,7 +12,7 @@
                     <whitelist_value public_name="Allstars">backgrounds/Allstars.xml</whitelist_value>
                     <whitelist_value public_name="Default">backgrounds/Default.xml</whitelist_value>
                 </constant>
-                <constant name="arch-cursors" public_name="Mouse Cursors" type="STRING" default_value="cursors/Cursors-Black.xml">
+                <constant name="arch-cursors" public_name="Mouse Cursors" type="STRING" default_value="cursors/Cursors-Black-Alt.xml">
                     <whitelist_value public_name="Black">cursors/Cursors-Black.xml</whitelist_value>
                     <whitelist_value public_name="White">cursors/Cursors-White.xml</whitelist_value>
                     <whitelist_value public_name="Black Alt">cursors/Cursors-Black-Alt.xml</whitelist_value>
@@ -38,8 +38,17 @@
                     <whitelist_value public_name="Left">counters/Counter-Left.xml</whitelist_value>
                     <whitelist_value public_name="Vartiou (needs Vartiou's counter-theme.png)">counters/Counter-Vartiou.xml</whitelist_value>
                 </constant>
-                <constant name="main-color" public_name="Main Color" type="COLOR" default_value="#42b9ff"/>
-                <constant name="sub-color" public_name="Sub Color" type="COLOR" default_value="#1c2328"/>
+                <constant name="arch-accent" public_name="Accent Color" type="STRING" default_value="accents/Custom.xml">
+                    <whitelist_value public_name="Custom (Main Color setting)">accents/Custom.xml</whitelist_value>
+                    <whitelist_value public_name="Blue">accents/Blue.xml</whitelist_value>
+                    <whitelist_value public_name="Red">accents/Red.xml</whitelist_value>
+                    <whitelist_value public_name="Green">accents/Green.xml</whitelist_value>
+                    <whitelist_value public_name="Yellow">accents/Yellow.xml</whitelist_value>
+                    <whitelist_value public_name="Purple">accents/Purple.xml</whitelist_value>
+                    <whitelist_value public_name="Pink">accents/Pink.xml</whitelist_value>
+                </constant>
+                <constant name="arch-main-color" public_name="Main Color" type="COLOR" default_value="#42b9ff"/>
+                <constant name="arch-sub-color" public_name="Sub Color" type="COLOR" default_value="#1c2328"/>
                 <constant name="button-color" public_name="Button Color" type="COLOR" default_value="#263238"/>
                 <constant name="accent-color" public_name="Accent Color" type="COLOR" default_value="#2d3b40"/>
                 <constant name="font-main-color" public_name="Text: Main" type="COLOR" default_value="#ffffff"/>
@@ -69,230 +78,6 @@
                 <constant name="counter-font" public_name="Encounter Tracker: Text" type="COLOR" default_value="#f1f2f3"/>
                 <constant name="counter-font-border" public_name="Encounter Tracker: Text Outline" type="COLOR" default_value="#233031"/>
             </constants>
-            <constants_presets>
-                <constants_preset name="Blue (Default)">
-                    <constant name="arch-login-background">backgrounds/Unova.xml</constant>
-                    <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Round.xml</constant>
-                    <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
-                    <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
-                    <constant name="main-color">#42b9ff</constant>
-                    <constant name="sub-color">#1c2328</constant>
-                    <constant name="button-color">#263238</constant>
-                    <constant name="accent-color">#2d3b40</constant>
-                    <constant name="font-main-color">#ffffff</constant>
-                    <constant name="font-sub-color">#acb7b9</constant>
-                    <constant name="font-button-color">#84959b</constant>
-                    <constant name="font-disabled-color">#9984959b</constant>
-                    <constant name="hp-high-color">#82e026</constant>
-                    <constant name="hp-mid-color">#ecd031</constant>
-                    <constant name="hp-low-color">#dc2222</constant>
-                    <constant name="xp-color">#2eb2f8</constant>
-                    <constant name="friendship-color">#b61ae8</constant>
-                    <constant name="icon-color">#ffffff</constant>
-                    <constant name="water-background">#D91c2328</constant>
-                    <constant name="water-warning">#dc2222</constant>
-                    <constant name="berry-progress">#42b9ff</constant>
-                    <constant name="berry-progress-warning">#dc2222</constant>
-                    <constant name="berry-progress-disabled">#42FFFFFF</constant>
-                    <constant name="reshiram-color">#1b2526</constant>
-                    <constant name="reshiram-aura">#cb4e03</constant>
-                    <constant name="zekrom-color">#070b0b</constant>
-                    <constant name="zekrom-aura">#00a5c9</constant>
-                    <constant name="counter-ball-color">#42b9ff</constant>
-                    <constant name="counter-ball-outline">#ffffff</constant>
-                    <constant name="counter-min-max-button-color">#ffffff</constant>
-                    <constant name="counter-main-color">#42b9ff</constant>
-                    <constant name="counter-sub-color">#1c2328</constant>
-                    <constant name="counter-font">#f1f2f3</constant>
-                    <constant name="counter-font-border">#233031</constant>
-                </constants_preset>
-                <constants_preset name="Red">
-                    <constant name="arch-login-background">backgrounds/Unova.xml</constant>
-                    <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Round.xml</constant>
-                    <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
-                    <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
-                    <constant name="main-color">#df0d35</constant>
-                    <constant name="sub-color">#1c2328</constant>
-                    <constant name="button-color">#263238</constant>
-                    <constant name="accent-color">#2d3b40</constant>
-                    <constant name="font-main-color">#ffffff</constant>
-                    <constant name="font-sub-color">#acb7b9</constant>
-                    <constant name="font-button-color">#84959b</constant>
-                    <constant name="font-disabled-color">#9984959b</constant>
-                    <constant name="hp-high-color">#82e026</constant>
-                    <constant name="hp-mid-color">#ecd031</constant>
-                    <constant name="hp-low-color">#dc2222</constant>
-                    <constant name="xp-color">#2eb2f8</constant>
-                    <constant name="friendship-color">#b61ae8</constant>
-                    <constant name="icon-color">#ffffff</constant>
-                    <constant name="water-background">#D91c2328</constant>
-                    <constant name="water-warning">#dc2222</constant>
-                    <constant name="berry-progress">#42b9ff</constant>
-                    <constant name="berry-progress-warning">#dc2222</constant>
-                    <constant name="berry-progress-disabled">#42FFFFFF</constant>
-                    <constant name="reshiram-color">#1b2526</constant>
-                    <constant name="reshiram-aura">#cb4e03</constant>
-                    <constant name="zekrom-color">#070b0b</constant>
-                    <constant name="zekrom-aura">#00a5c9</constant>
-                    <constant name="counter-ball-color">#df0d35</constant>
-                    <constant name="counter-ball-outline">#ffffff</constant>
-                    <constant name="counter-min-max-button-color">#ffffff</constant>
-                    <constant name="counter-main-color">#42b9ff</constant>
-                    <constant name="counter-sub-color">#1c2328</constant>
-                    <constant name="counter-font">#f1f2f3</constant>
-                    <constant name="counter-font-border">#233031</constant>
-                </constants_preset>
-                <constants_preset name="Green">
-                    <constant name="arch-login-background">backgrounds/Unova.xml</constant>
-                    <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Round.xml</constant>
-                    <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
-                    <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
-                    <constant name="main-color">#82d40c</constant>
-                    <constant name="sub-color">#1c2328</constant>
-                    <constant name="button-color">#263238</constant>
-                    <constant name="accent-color">#2d3b40</constant>
-                    <constant name="font-main-color">#ffffff</constant>
-                    <constant name="font-sub-color">#acb7b9</constant>
-                    <constant name="font-button-color">#84959b</constant>
-                    <constant name="font-disabled-color">#9984959b</constant>
-                    <constant name="hp-high-color">#82e026</constant>
-                    <constant name="hp-mid-color">#ecd031</constant>
-                    <constant name="hp-low-color">#dc2222</constant>
-                    <constant name="xp-color">#2eb2f8</constant>
-                    <constant name="friendship-color">#b61ae8</constant>
-                    <constant name="icon-color">#ffffff</constant>
-                    <constant name="water-background">#D91c2328</constant>
-                    <constant name="water-warning">#dc2222</constant>
-                    <constant name="berry-progress">#42b9ff</constant>
-                    <constant name="berry-progress-warning">#dc2222</constant>
-                    <constant name="berry-progress-disabled">#42FFFFFF</constant>
-                    <constant name="reshiram-color">#1b2526</constant>
-                    <constant name="reshiram-aura">#cb4e03</constant>
-                    <constant name="zekrom-color">#070b0b</constant>
-                    <constant name="zekrom-aura">#00a5c9</constant>
-                    <constant name="counter-ball-color">#82d40c</constant>
-                    <constant name="counter-ball-outline">#ffffff</constant>
-                    <constant name="counter-min-max-button-color">#ffffff</constant>
-                    <constant name="counter-main-color">#42b9ff</constant>
-                    <constant name="counter-sub-color">#1c2328</constant>
-                    <constant name="counter-font">#f1f2f3</constant>
-                    <constant name="counter-font-border">#233031</constant>
-                </constants_preset>
-                <constants_preset name="Yellow">
-                    <constant name="arch-login-background">backgrounds/Unova.xml</constant>
-                    <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Round.xml</constant>
-                    <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
-                    <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
-                    <constant name="main-color">#f6c328</constant>
-                    <constant name="sub-color">#1c2328</constant>
-                    <constant name="button-color">#263238</constant>
-                    <constant name="accent-color">#2d3b40</constant>
-                    <constant name="font-main-color">#ffffff</constant>
-                    <constant name="font-sub-color">#acb7b9</constant>
-                    <constant name="font-button-color">#84959b</constant>
-                    <constant name="font-disabled-color">#9984959b</constant>
-                    <constant name="hp-high-color">#82e026</constant>
-                    <constant name="hp-mid-color">#ecd031</constant>
-                    <constant name="hp-low-color">#dc2222</constant>
-                    <constant name="xp-color">#2eb2f8</constant>
-                    <constant name="friendship-color">#b61ae8</constant>
-                    <constant name="icon-color">#ffffff</constant>
-                    <constant name="water-background">#D91c2328</constant>
-                    <constant name="water-warning">#dc2222</constant>
-                    <constant name="berry-progress">#42b9ff</constant>
-                    <constant name="berry-progress-warning">#dc2222</constant>
-                    <constant name="berry-progress-disabled">#42FFFFFF</constant>
-                    <constant name="reshiram-color">#1b2526</constant>
-                    <constant name="reshiram-aura">#cb4e03</constant>
-                    <constant name="zekrom-color">#070b0b</constant>
-                    <constant name="zekrom-aura">#00a5c9</constant>
-                    <constant name="counter-ball-color">#f6c328</constant>
-                    <constant name="counter-ball-outline">#ffffff</constant>
-                    <constant name="counter-min-max-button-color">#ffffff</constant>
-                    <constant name="counter-main-color">#42b9ff</constant>
-                    <constant name="counter-sub-color">#1c2328</constant>
-                    <constant name="counter-font">#f1f2f3</constant>
-                    <constant name="counter-font-border">#233031</constant>
-                </constants_preset>
-                <constants_preset name="Purple">
-                    <constant name="arch-login-background">backgrounds/Unova.xml</constant>
-                    <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Round.xml</constant>
-                    <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
-                    <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
-                    <constant name="main-color">#7757ad</constant>
-                    <constant name="sub-color">#1c2328</constant>
-                    <constant name="button-color">#263238</constant>
-                    <constant name="accent-color">#2d3b40</constant>
-                    <constant name="font-main-color">#ffffff</constant>
-                    <constant name="font-sub-color">#acb7b9</constant>
-                    <constant name="font-button-color">#84959b</constant>
-                    <constant name="font-disabled-color">#9984959b</constant>
-                    <constant name="hp-high-color">#82e026</constant>
-                    <constant name="hp-mid-color">#ecd031</constant>
-                    <constant name="hp-low-color">#dc2222</constant>
-                    <constant name="xp-color">#2eb2f8</constant>
-                    <constant name="friendship-color">#b61ae8</constant>
-                    <constant name="icon-color">#ffffff</constant>
-                    <constant name="water-background">#D91c2328</constant>
-                    <constant name="water-warning">#dc2222</constant>
-                    <constant name="berry-progress">#42b9ff</constant>
-                    <constant name="berry-progress-warning">#dc2222</constant>
-                    <constant name="berry-progress-disabled">#42FFFFFF</constant>
-                    <constant name="reshiram-color">#1b2526</constant>
-                    <constant name="reshiram-aura">#cb4e03</constant>
-                    <constant name="zekrom-color">#070b0b</constant>
-                    <constant name="zekrom-aura">#00a5c9</constant>
-                    <constant name="counter-ball-color">#7757ad</constant>
-                    <constant name="counter-ball-outline">#ffffff</constant>
-                    <constant name="counter-min-max-button-color">#ffffff</constant>
-                    <constant name="counter-main-color">#42b9ff</constant>
-                    <constant name="counter-sub-color">#1c2328</constant>
-                    <constant name="counter-font">#f1f2f3</constant>
-                    <constant name="counter-font-border">#233031</constant>
-                </constants_preset>
-                <constants_preset name="Pink">
-                    <constant name="arch-login-background">backgrounds/Unova.xml</constant>
-                    <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Round.xml</constant>
-                    <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
-                    <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
-                    <constant name="main-color">#ff527b</constant>
-                    <constant name="sub-color">#1c2328</constant>
-                    <constant name="button-color">#263238</constant>
-                    <constant name="accent-color">#2d3b40</constant>
-                    <constant name="font-main-color">#ffffff</constant>
-                    <constant name="font-sub-color">#acb7b9</constant>
-                    <constant name="font-button-color">#84959b</constant>
-                    <constant name="font-disabled-color">#9984959b</constant>
-                    <constant name="hp-high-color">#82e026</constant>
-                    <constant name="hp-mid-color">#ecd031</constant>
-                    <constant name="hp-low-color">#dc2222</constant>
-                    <constant name="xp-color">#2eb2f8</constant>
-                    <constant name="friendship-color">#b61ae8</constant>
-                    <constant name="icon-color">#ffffff</constant>
-                    <constant name="water-background">#D91c2328</constant>
-                    <constant name="water-warning">#dc2222</constant>
-                    <constant name="berry-progress">#42b9ff</constant>
-                    <constant name="berry-progress-warning">#dc2222</constant>
-                    <constant name="berry-progress-disabled">#42FFFFFF</constant>
-                    <constant name="reshiram-color">#1b2526</constant>
-                    <constant name="reshiram-aura">#cb4e03</constant>
-                    <constant name="zekrom-color">#070b0b</constant>
-                    <constant name="zekrom-aura">#00a5c9</constant>
-                    <constant name="counter-ball-color">#ff527b</constant>
-                    <constant name="counter-ball-outline">#ffffff</constant>
-                    <constant name="counter-min-max-button-color">#ffffff</constant>
-                    <constant name="counter-main-color">#42b9ff</constant>
-                    <constant name="counter-sub-color">#1c2328</constant>
-                    <constant name="counter-font">#f1f2f3</constant>
-                    <constant name="counter-font-border">#233031</constant>
-                </constants_preset>
-            </constants_presets>
         </theme>
         <theme path="theme/" name="Archetype - Rounded Outline" is_mobile="false" sprite_atlas="atlas/rounded-outline/main.atlas">
             <constants>
@@ -301,7 +86,7 @@
                     <whitelist_value public_name="Allstars">backgrounds/Allstars.xml</whitelist_value>
                     <whitelist_value public_name="Default">backgrounds/Default.xml</whitelist_value>
                 </constant>
-                <constant name="arch-cursors" public_name="Mouse Cursors" type="STRING" default_value="cursors/Cursors-Black.xml">
+                <constant name="arch-cursors" public_name="Mouse Cursors" type="STRING" default_value="cursors/Cursors-Black-Alt.xml">
                     <whitelist_value public_name="Black">cursors/Cursors-Black.xml</whitelist_value>
                     <whitelist_value public_name="White">cursors/Cursors-White.xml</whitelist_value>
                     <whitelist_value public_name="Black Alt">cursors/Cursors-Black-Alt.xml</whitelist_value>
@@ -327,8 +112,17 @@
                     <whitelist_value public_name="Left">counters/Counter-Left.xml</whitelist_value>
                     <whitelist_value public_name="Vartiou (needs Vartiou's counter-theme.png)">counters/Counter-Vartiou.xml</whitelist_value>
                 </constant>
-                <constant name="main-color" public_name="Main Color" type="COLOR" default_value="#42b9ff"/>
-                <constant name="sub-color" public_name="Sub Color" type="COLOR" default_value="#1c2328"/>
+                <constant name="arch-accent" public_name="Accent Color" type="STRING" default_value="accents/Custom.xml">
+                    <whitelist_value public_name="Custom (Main Color setting)">accents/Custom.xml</whitelist_value>
+                    <whitelist_value public_name="Blue">accents/Blue.xml</whitelist_value>
+                    <whitelist_value public_name="Red">accents/Red.xml</whitelist_value>
+                    <whitelist_value public_name="Green">accents/Green.xml</whitelist_value>
+                    <whitelist_value public_name="Yellow">accents/Yellow.xml</whitelist_value>
+                    <whitelist_value public_name="Purple">accents/Purple.xml</whitelist_value>
+                    <whitelist_value public_name="Pink">accents/Pink.xml</whitelist_value>
+                </constant>
+                <constant name="arch-main-color" public_name="Main Color" type="COLOR" default_value="#42b9ff"/>
+                <constant name="arch-sub-color" public_name="Sub Color" type="COLOR" default_value="#1c2328"/>
                 <constant name="button-color" public_name="Button Color" type="COLOR" default_value="#263238"/>
                 <constant name="accent-color" public_name="Accent Color" type="COLOR" default_value="#2d3b40"/>
                 <constant name="font-main-color" public_name="Text: Main" type="COLOR" default_value="#ffffff"/>
@@ -358,230 +152,6 @@
                 <constant name="counter-font" public_name="Encounter Tracker: Text" type="COLOR" default_value="#f1f2f3"/>
                 <constant name="counter-font-border" public_name="Encounter Tracker: Text Outline" type="COLOR" default_value="#233031"/>
             </constants>
-            <constants_presets>
-                <constants_preset name="Blue (Default)">
-                    <constant name="arch-login-background">backgrounds/Unova.xml</constant>
-                    <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Round.xml</constant>
-                    <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
-                    <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
-                    <constant name="main-color">#42b9ff</constant>
-                    <constant name="sub-color">#1c2328</constant>
-                    <constant name="button-color">#263238</constant>
-                    <constant name="accent-color">#2d3b40</constant>
-                    <constant name="font-main-color">#ffffff</constant>
-                    <constant name="font-sub-color">#acb7b9</constant>
-                    <constant name="font-button-color">#84959b</constant>
-                    <constant name="font-disabled-color">#9984959b</constant>
-                    <constant name="hp-high-color">#82e026</constant>
-                    <constant name="hp-mid-color">#ecd031</constant>
-                    <constant name="hp-low-color">#dc2222</constant>
-                    <constant name="xp-color">#2eb2f8</constant>
-                    <constant name="friendship-color">#b61ae8</constant>
-                    <constant name="icon-color">#ffffff</constant>
-                    <constant name="water-background">#D91c2328</constant>
-                    <constant name="water-warning">#dc2222</constant>
-                    <constant name="berry-progress">#42b9ff</constant>
-                    <constant name="berry-progress-warning">#dc2222</constant>
-                    <constant name="berry-progress-disabled">#42FFFFFF</constant>
-                    <constant name="reshiram-color">#1b2526</constant>
-                    <constant name="reshiram-aura">#cb4e03</constant>
-                    <constant name="zekrom-color">#070b0b</constant>
-                    <constant name="zekrom-aura">#00a5c9</constant>
-                    <constant name="counter-ball-color">#42b9ff</constant>
-                    <constant name="counter-ball-outline">#ffffff</constant>
-                    <constant name="counter-min-max-button-color">#ffffff</constant>
-                    <constant name="counter-main-color">#42b9ff</constant>
-                    <constant name="counter-sub-color">#1c2328</constant>
-                    <constant name="counter-font">#f1f2f3</constant>
-                    <constant name="counter-font-border">#233031</constant>
-                </constants_preset>
-                <constants_preset name="Red">
-                    <constant name="arch-login-background">backgrounds/Unova.xml</constant>
-                    <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Round.xml</constant>
-                    <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
-                    <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
-                    <constant name="main-color">#df0d35</constant>
-                    <constant name="sub-color">#1c2328</constant>
-                    <constant name="button-color">#263238</constant>
-                    <constant name="accent-color">#2d3b40</constant>
-                    <constant name="font-main-color">#ffffff</constant>
-                    <constant name="font-sub-color">#acb7b9</constant>
-                    <constant name="font-button-color">#84959b</constant>
-                    <constant name="font-disabled-color">#9984959b</constant>
-                    <constant name="hp-high-color">#82e026</constant>
-                    <constant name="hp-mid-color">#ecd031</constant>
-                    <constant name="hp-low-color">#dc2222</constant>
-                    <constant name="xp-color">#2eb2f8</constant>
-                    <constant name="friendship-color">#b61ae8</constant>
-                    <constant name="icon-color">#ffffff</constant>
-                    <constant name="water-background">#D91c2328</constant>
-                    <constant name="water-warning">#dc2222</constant>
-                    <constant name="berry-progress">#42b9ff</constant>
-                    <constant name="berry-progress-warning">#dc2222</constant>
-                    <constant name="berry-progress-disabled">#42FFFFFF</constant>
-                    <constant name="reshiram-color">#1b2526</constant>
-                    <constant name="reshiram-aura">#cb4e03</constant>
-                    <constant name="zekrom-color">#070b0b</constant>
-                    <constant name="zekrom-aura">#00a5c9</constant>
-                    <constant name="counter-ball-color">#df0d35</constant>
-                    <constant name="counter-ball-outline">#ffffff</constant>
-                    <constant name="counter-min-max-button-color">#ffffff</constant>
-                    <constant name="counter-main-color">#42b9ff</constant>
-                    <constant name="counter-sub-color">#1c2328</constant>
-                    <constant name="counter-font">#f1f2f3</constant>
-                    <constant name="counter-font-border">#233031</constant>
-                </constants_preset>
-                <constants_preset name="Green">
-                    <constant name="arch-login-background">backgrounds/Unova.xml</constant>
-                    <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Round.xml</constant>
-                    <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
-                    <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
-                    <constant name="main-color">#82d40c</constant>
-                    <constant name="sub-color">#1c2328</constant>
-                    <constant name="button-color">#263238</constant>
-                    <constant name="accent-color">#2d3b40</constant>
-                    <constant name="font-main-color">#ffffff</constant>
-                    <constant name="font-sub-color">#acb7b9</constant>
-                    <constant name="font-button-color">#84959b</constant>
-                    <constant name="font-disabled-color">#9984959b</constant>
-                    <constant name="hp-high-color">#82e026</constant>
-                    <constant name="hp-mid-color">#ecd031</constant>
-                    <constant name="hp-low-color">#dc2222</constant>
-                    <constant name="xp-color">#2eb2f8</constant>
-                    <constant name="friendship-color">#b61ae8</constant>
-                    <constant name="icon-color">#ffffff</constant>
-                    <constant name="water-background">#D91c2328</constant>
-                    <constant name="water-warning">#dc2222</constant>
-                    <constant name="berry-progress">#42b9ff</constant>
-                    <constant name="berry-progress-warning">#dc2222</constant>
-                    <constant name="berry-progress-disabled">#42FFFFFF</constant>
-                    <constant name="reshiram-color">#1b2526</constant>
-                    <constant name="reshiram-aura">#cb4e03</constant>
-                    <constant name="zekrom-color">#070b0b</constant>
-                    <constant name="zekrom-aura">#00a5c9</constant>
-                    <constant name="counter-ball-color">#82d40c</constant>
-                    <constant name="counter-ball-outline">#ffffff</constant>
-                    <constant name="counter-min-max-button-color">#ffffff</constant>
-                    <constant name="counter-main-color">#42b9ff</constant>
-                    <constant name="counter-sub-color">#1c2328</constant>
-                    <constant name="counter-font">#f1f2f3</constant>
-                    <constant name="counter-font-border">#233031</constant>
-                </constants_preset>
-                <constants_preset name="Yellow">
-                    <constant name="arch-login-background">backgrounds/Unova.xml</constant>
-                    <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Round.xml</constant>
-                    <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
-                    <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
-                    <constant name="main-color">#f6c328</constant>
-                    <constant name="sub-color">#1c2328</constant>
-                    <constant name="button-color">#263238</constant>
-                    <constant name="accent-color">#2d3b40</constant>
-                    <constant name="font-main-color">#ffffff</constant>
-                    <constant name="font-sub-color">#acb7b9</constant>
-                    <constant name="font-button-color">#84959b</constant>
-                    <constant name="font-disabled-color">#9984959b</constant>
-                    <constant name="hp-high-color">#82e026</constant>
-                    <constant name="hp-mid-color">#ecd031</constant>
-                    <constant name="hp-low-color">#dc2222</constant>
-                    <constant name="xp-color">#2eb2f8</constant>
-                    <constant name="friendship-color">#b61ae8</constant>
-                    <constant name="icon-color">#ffffff</constant>
-                    <constant name="water-background">#D91c2328</constant>
-                    <constant name="water-warning">#dc2222</constant>
-                    <constant name="berry-progress">#42b9ff</constant>
-                    <constant name="berry-progress-warning">#dc2222</constant>
-                    <constant name="berry-progress-disabled">#42FFFFFF</constant>
-                    <constant name="reshiram-color">#1b2526</constant>
-                    <constant name="reshiram-aura">#cb4e03</constant>
-                    <constant name="zekrom-color">#070b0b</constant>
-                    <constant name="zekrom-aura">#00a5c9</constant>
-                    <constant name="counter-ball-color">#f6c328</constant>
-                    <constant name="counter-ball-outline">#ffffff</constant>
-                    <constant name="counter-min-max-button-color">#ffffff</constant>
-                    <constant name="counter-main-color">#42b9ff</constant>
-                    <constant name="counter-sub-color">#1c2328</constant>
-                    <constant name="counter-font">#f1f2f3</constant>
-                    <constant name="counter-font-border">#233031</constant>
-                </constants_preset>
-                <constants_preset name="Purple">
-                    <constant name="arch-login-background">backgrounds/Unova.xml</constant>
-                    <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Round.xml</constant>
-                    <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
-                    <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
-                    <constant name="main-color">#7757ad</constant>
-                    <constant name="sub-color">#1c2328</constant>
-                    <constant name="button-color">#263238</constant>
-                    <constant name="accent-color">#2d3b40</constant>
-                    <constant name="font-main-color">#ffffff</constant>
-                    <constant name="font-sub-color">#acb7b9</constant>
-                    <constant name="font-button-color">#84959b</constant>
-                    <constant name="font-disabled-color">#9984959b</constant>
-                    <constant name="hp-high-color">#82e026</constant>
-                    <constant name="hp-mid-color">#ecd031</constant>
-                    <constant name="hp-low-color">#dc2222</constant>
-                    <constant name="xp-color">#2eb2f8</constant>
-                    <constant name="friendship-color">#b61ae8</constant>
-                    <constant name="icon-color">#ffffff</constant>
-                    <constant name="water-background">#D91c2328</constant>
-                    <constant name="water-warning">#dc2222</constant>
-                    <constant name="berry-progress">#42b9ff</constant>
-                    <constant name="berry-progress-warning">#dc2222</constant>
-                    <constant name="berry-progress-disabled">#42FFFFFF</constant>
-                    <constant name="reshiram-color">#1b2526</constant>
-                    <constant name="reshiram-aura">#cb4e03</constant>
-                    <constant name="zekrom-color">#070b0b</constant>
-                    <constant name="zekrom-aura">#00a5c9</constant>
-                    <constant name="counter-ball-color">#7757ad</constant>
-                    <constant name="counter-ball-outline">#ffffff</constant>
-                    <constant name="counter-min-max-button-color">#ffffff</constant>
-                    <constant name="counter-main-color">#42b9ff</constant>
-                    <constant name="counter-sub-color">#1c2328</constant>
-                    <constant name="counter-font">#f1f2f3</constant>
-                    <constant name="counter-font-border">#233031</constant>
-                </constants_preset>
-                <constants_preset name="Pink">
-                    <constant name="arch-login-background">backgrounds/Unova.xml</constant>
-                    <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Round.xml</constant>
-                    <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
-                    <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
-                    <constant name="main-color">#ff527b</constant>
-                    <constant name="sub-color">#1c2328</constant>
-                    <constant name="button-color">#263238</constant>
-                    <constant name="accent-color">#2d3b40</constant>
-                    <constant name="font-main-color">#ffffff</constant>
-                    <constant name="font-sub-color">#acb7b9</constant>
-                    <constant name="font-button-color">#84959b</constant>
-                    <constant name="font-disabled-color">#9984959b</constant>
-                    <constant name="hp-high-color">#82e026</constant>
-                    <constant name="hp-mid-color">#ecd031</constant>
-                    <constant name="hp-low-color">#dc2222</constant>
-                    <constant name="xp-color">#2eb2f8</constant>
-                    <constant name="friendship-color">#b61ae8</constant>
-                    <constant name="icon-color">#ffffff</constant>
-                    <constant name="water-background">#D91c2328</constant>
-                    <constant name="water-warning">#dc2222</constant>
-                    <constant name="berry-progress">#42b9ff</constant>
-                    <constant name="berry-progress-warning">#dc2222</constant>
-                    <constant name="berry-progress-disabled">#42FFFFFF</constant>
-                    <constant name="reshiram-color">#1b2526</constant>
-                    <constant name="reshiram-aura">#cb4e03</constant>
-                    <constant name="zekrom-color">#070b0b</constant>
-                    <constant name="zekrom-aura">#00a5c9</constant>
-                    <constant name="counter-ball-color">#ff527b</constant>
-                    <constant name="counter-ball-outline">#ffffff</constant>
-                    <constant name="counter-min-max-button-color">#ffffff</constant>
-                    <constant name="counter-main-color">#42b9ff</constant>
-                    <constant name="counter-sub-color">#1c2328</constant>
-                    <constant name="counter-font">#f1f2f3</constant>
-                    <constant name="counter-font-border">#233031</constant>
-                </constants_preset>
-            </constants_presets>
         </theme>
         <theme path="theme/" name="Archetype - Square" is_mobile="false" sprite_atlas="atlas/square/main.atlas">
             <constants>
@@ -590,7 +160,7 @@
                     <whitelist_value public_name="Allstars">backgrounds/Allstars.xml</whitelist_value>
                     <whitelist_value public_name="Default">backgrounds/Default.xml</whitelist_value>
                 </constant>
-                <constant name="arch-cursors" public_name="Mouse Cursors" type="STRING" default_value="cursors/Cursors-Black.xml">
+                <constant name="arch-cursors" public_name="Mouse Cursors" type="STRING" default_value="cursors/Cursors-Black-Alt.xml">
                     <whitelist_value public_name="Black">cursors/Cursors-Black.xml</whitelist_value>
                     <whitelist_value public_name="White">cursors/Cursors-White.xml</whitelist_value>
                     <whitelist_value public_name="Black Alt">cursors/Cursors-Black-Alt.xml</whitelist_value>
@@ -616,8 +186,17 @@
                     <whitelist_value public_name="Left">counters/Counter-Left.xml</whitelist_value>
                     <whitelist_value public_name="Vartiou (needs Vartiou's counter-theme.png)">counters/Counter-Vartiou.xml</whitelist_value>
                 </constant>
-                <constant name="main-color" public_name="Main Color" type="COLOR" default_value="#42b9ff"/>
-                <constant name="sub-color" public_name="Sub Color" type="COLOR" default_value="#1c2328"/>
+                <constant name="arch-accent" public_name="Accent Color" type="STRING" default_value="accents/Custom.xml">
+                    <whitelist_value public_name="Custom (Main Color setting)">accents/Custom.xml</whitelist_value>
+                    <whitelist_value public_name="Blue">accents/Blue.xml</whitelist_value>
+                    <whitelist_value public_name="Red">accents/Red.xml</whitelist_value>
+                    <whitelist_value public_name="Green">accents/Green.xml</whitelist_value>
+                    <whitelist_value public_name="Yellow">accents/Yellow.xml</whitelist_value>
+                    <whitelist_value public_name="Purple">accents/Purple.xml</whitelist_value>
+                    <whitelist_value public_name="Pink">accents/Pink.xml</whitelist_value>
+                </constant>
+                <constant name="arch-main-color" public_name="Main Color" type="COLOR" default_value="#42b9ff"/>
+                <constant name="arch-sub-color" public_name="Sub Color" type="COLOR" default_value="#1c2328"/>
                 <constant name="button-color" public_name="Button Color" type="COLOR" default_value="#263238"/>
                 <constant name="accent-color" public_name="Accent Color" type="COLOR" default_value="#2d3b40"/>
                 <constant name="font-main-color" public_name="Text: Main" type="COLOR" default_value="#ffffff"/>
@@ -647,230 +226,6 @@
                 <constant name="counter-font" public_name="Encounter Tracker: Text" type="COLOR" default_value="#f1f2f3"/>
                 <constant name="counter-font-border" public_name="Encounter Tracker: Text Outline" type="COLOR" default_value="#233031"/>
             </constants>
-            <constants_presets>
-                <constants_preset name="Blue (Default)">
-                    <constant name="arch-login-background">backgrounds/Unova.xml</constant>
-                    <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Sharp.xml</constant>
-                    <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
-                    <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
-                    <constant name="main-color">#42b9ff</constant>
-                    <constant name="sub-color">#1c2328</constant>
-                    <constant name="button-color">#263238</constant>
-                    <constant name="accent-color">#2d3b40</constant>
-                    <constant name="font-main-color">#ffffff</constant>
-                    <constant name="font-sub-color">#acb7b9</constant>
-                    <constant name="font-button-color">#84959b</constant>
-                    <constant name="font-disabled-color">#9984959b</constant>
-                    <constant name="hp-high-color">#82e026</constant>
-                    <constant name="hp-mid-color">#ecd031</constant>
-                    <constant name="hp-low-color">#dc2222</constant>
-                    <constant name="xp-color">#2eb2f8</constant>
-                    <constant name="friendship-color">#b61ae8</constant>
-                    <constant name="icon-color">#ffffff</constant>
-                    <constant name="water-background">#D91c2328</constant>
-                    <constant name="water-warning">#dc2222</constant>
-                    <constant name="berry-progress">#42b9ff</constant>
-                    <constant name="berry-progress-warning">#dc2222</constant>
-                    <constant name="berry-progress-disabled">#42FFFFFF</constant>
-                    <constant name="reshiram-color">#1b2526</constant>
-                    <constant name="reshiram-aura">#cb4e03</constant>
-                    <constant name="zekrom-color">#070b0b</constant>
-                    <constant name="zekrom-aura">#00a5c9</constant>
-                    <constant name="counter-ball-color">#42b9ff</constant>
-                    <constant name="counter-ball-outline">#ffffff</constant>
-                    <constant name="counter-min-max-button-color">#ffffff</constant>
-                    <constant name="counter-main-color">#42b9ff</constant>
-                    <constant name="counter-sub-color">#1c2328</constant>
-                    <constant name="counter-font">#f1f2f3</constant>
-                    <constant name="counter-font-border">#233031</constant>
-                </constants_preset>
-                <constants_preset name="Red">
-                    <constant name="arch-login-background">backgrounds/Unova.xml</constant>
-                    <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Sharp.xml</constant>
-                    <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
-                    <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
-                    <constant name="main-color">#df0d35</constant>
-                    <constant name="sub-color">#1c2328</constant>
-                    <constant name="button-color">#263238</constant>
-                    <constant name="accent-color">#2d3b40</constant>
-                    <constant name="font-main-color">#ffffff</constant>
-                    <constant name="font-sub-color">#acb7b9</constant>
-                    <constant name="font-button-color">#84959b</constant>
-                    <constant name="font-disabled-color">#9984959b</constant>
-                    <constant name="hp-high-color">#82e026</constant>
-                    <constant name="hp-mid-color">#ecd031</constant>
-                    <constant name="hp-low-color">#dc2222</constant>
-                    <constant name="xp-color">#2eb2f8</constant>
-                    <constant name="friendship-color">#b61ae8</constant>
-                    <constant name="icon-color">#ffffff</constant>
-                    <constant name="water-background">#D91c2328</constant>
-                    <constant name="water-warning">#dc2222</constant>
-                    <constant name="berry-progress">#42b9ff</constant>
-                    <constant name="berry-progress-warning">#dc2222</constant>
-                    <constant name="berry-progress-disabled">#42FFFFFF</constant>
-                    <constant name="reshiram-color">#1b2526</constant>
-                    <constant name="reshiram-aura">#cb4e03</constant>
-                    <constant name="zekrom-color">#070b0b</constant>
-                    <constant name="zekrom-aura">#00a5c9</constant>
-                    <constant name="counter-ball-color">#df0d35</constant>
-                    <constant name="counter-ball-outline">#ffffff</constant>
-                    <constant name="counter-min-max-button-color">#ffffff</constant>
-                    <constant name="counter-main-color">#42b9ff</constant>
-                    <constant name="counter-sub-color">#1c2328</constant>
-                    <constant name="counter-font">#f1f2f3</constant>
-                    <constant name="counter-font-border">#233031</constant>
-                </constants_preset>
-                <constants_preset name="Green">
-                    <constant name="arch-login-background">backgrounds/Unova.xml</constant>
-                    <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Sharp.xml</constant>
-                    <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
-                    <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
-                    <constant name="main-color">#82d40c</constant>
-                    <constant name="sub-color">#1c2328</constant>
-                    <constant name="button-color">#263238</constant>
-                    <constant name="accent-color">#2d3b40</constant>
-                    <constant name="font-main-color">#ffffff</constant>
-                    <constant name="font-sub-color">#acb7b9</constant>
-                    <constant name="font-button-color">#84959b</constant>
-                    <constant name="font-disabled-color">#9984959b</constant>
-                    <constant name="hp-high-color">#82e026</constant>
-                    <constant name="hp-mid-color">#ecd031</constant>
-                    <constant name="hp-low-color">#dc2222</constant>
-                    <constant name="xp-color">#2eb2f8</constant>
-                    <constant name="friendship-color">#b61ae8</constant>
-                    <constant name="icon-color">#ffffff</constant>
-                    <constant name="water-background">#D91c2328</constant>
-                    <constant name="water-warning">#dc2222</constant>
-                    <constant name="berry-progress">#42b9ff</constant>
-                    <constant name="berry-progress-warning">#dc2222</constant>
-                    <constant name="berry-progress-disabled">#42FFFFFF</constant>
-                    <constant name="reshiram-color">#1b2526</constant>
-                    <constant name="reshiram-aura">#cb4e03</constant>
-                    <constant name="zekrom-color">#070b0b</constant>
-                    <constant name="zekrom-aura">#00a5c9</constant>
-                    <constant name="counter-ball-color">#82d40c</constant>
-                    <constant name="counter-ball-outline">#ffffff</constant>
-                    <constant name="counter-min-max-button-color">#ffffff</constant>
-                    <constant name="counter-main-color">#42b9ff</constant>
-                    <constant name="counter-sub-color">#1c2328</constant>
-                    <constant name="counter-font">#f1f2f3</constant>
-                    <constant name="counter-font-border">#233031</constant>
-                </constants_preset>
-                <constants_preset name="Yellow">
-                    <constant name="arch-login-background">backgrounds/Unova.xml</constant>
-                    <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Sharp.xml</constant>
-                    <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
-                    <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
-                    <constant name="main-color">#f6c328</constant>
-                    <constant name="sub-color">#1c2328</constant>
-                    <constant name="button-color">#263238</constant>
-                    <constant name="accent-color">#2d3b40</constant>
-                    <constant name="font-main-color">#ffffff</constant>
-                    <constant name="font-sub-color">#acb7b9</constant>
-                    <constant name="font-button-color">#84959b</constant>
-                    <constant name="font-disabled-color">#9984959b</constant>
-                    <constant name="hp-high-color">#82e026</constant>
-                    <constant name="hp-mid-color">#ecd031</constant>
-                    <constant name="hp-low-color">#dc2222</constant>
-                    <constant name="xp-color">#2eb2f8</constant>
-                    <constant name="friendship-color">#b61ae8</constant>
-                    <constant name="icon-color">#ffffff</constant>
-                    <constant name="water-background">#D91c2328</constant>
-                    <constant name="water-warning">#dc2222</constant>
-                    <constant name="berry-progress">#42b9ff</constant>
-                    <constant name="berry-progress-warning">#dc2222</constant>
-                    <constant name="berry-progress-disabled">#42FFFFFF</constant>
-                    <constant name="reshiram-color">#1b2526</constant>
-                    <constant name="reshiram-aura">#cb4e03</constant>
-                    <constant name="zekrom-color">#070b0b</constant>
-                    <constant name="zekrom-aura">#00a5c9</constant>
-                    <constant name="counter-ball-color">#f6c328</constant>
-                    <constant name="counter-ball-outline">#ffffff</constant>
-                    <constant name="counter-min-max-button-color">#ffffff</constant>
-                    <constant name="counter-main-color">#42b9ff</constant>
-                    <constant name="counter-sub-color">#1c2328</constant>
-                    <constant name="counter-font">#f1f2f3</constant>
-                    <constant name="counter-font-border">#233031</constant>
-                </constants_preset>
-                <constants_preset name="Purple">
-                    <constant name="arch-login-background">backgrounds/Unova.xml</constant>
-                    <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Sharp.xml</constant>
-                    <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
-                    <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
-                    <constant name="main-color">#7757ad</constant>
-                    <constant name="sub-color">#1c2328</constant>
-                    <constant name="button-color">#263238</constant>
-                    <constant name="accent-color">#2d3b40</constant>
-                    <constant name="font-main-color">#ffffff</constant>
-                    <constant name="font-sub-color">#acb7b9</constant>
-                    <constant name="font-button-color">#84959b</constant>
-                    <constant name="font-disabled-color">#9984959b</constant>
-                    <constant name="hp-high-color">#82e026</constant>
-                    <constant name="hp-mid-color">#ecd031</constant>
-                    <constant name="hp-low-color">#dc2222</constant>
-                    <constant name="xp-color">#2eb2f8</constant>
-                    <constant name="friendship-color">#b61ae8</constant>
-                    <constant name="icon-color">#ffffff</constant>
-                    <constant name="water-background">#D91c2328</constant>
-                    <constant name="water-warning">#dc2222</constant>
-                    <constant name="berry-progress">#42b9ff</constant>
-                    <constant name="berry-progress-warning">#dc2222</constant>
-                    <constant name="berry-progress-disabled">#42FFFFFF</constant>
-                    <constant name="reshiram-color">#1b2526</constant>
-                    <constant name="reshiram-aura">#cb4e03</constant>
-                    <constant name="zekrom-color">#070b0b</constant>
-                    <constant name="zekrom-aura">#00a5c9</constant>
-                    <constant name="counter-ball-color">#7757ad</constant>
-                    <constant name="counter-ball-outline">#ffffff</constant>
-                    <constant name="counter-min-max-button-color">#ffffff</constant>
-                    <constant name="counter-main-color">#42b9ff</constant>
-                    <constant name="counter-sub-color">#1c2328</constant>
-                    <constant name="counter-font">#f1f2f3</constant>
-                    <constant name="counter-font-border">#233031</constant>
-                </constants_preset>
-                <constants_preset name="Pink">
-                    <constant name="arch-login-background">backgrounds/Unova.xml</constant>
-                    <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Sharp.xml</constant>
-                    <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
-                    <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
-                    <constant name="main-color">#ff527b</constant>
-                    <constant name="sub-color">#1c2328</constant>
-                    <constant name="button-color">#263238</constant>
-                    <constant name="accent-color">#2d3b40</constant>
-                    <constant name="font-main-color">#ffffff</constant>
-                    <constant name="font-sub-color">#acb7b9</constant>
-                    <constant name="font-button-color">#84959b</constant>
-                    <constant name="font-disabled-color">#9984959b</constant>
-                    <constant name="hp-high-color">#82e026</constant>
-                    <constant name="hp-mid-color">#ecd031</constant>
-                    <constant name="hp-low-color">#dc2222</constant>
-                    <constant name="xp-color">#2eb2f8</constant>
-                    <constant name="friendship-color">#b61ae8</constant>
-                    <constant name="icon-color">#ffffff</constant>
-                    <constant name="water-background">#D91c2328</constant>
-                    <constant name="water-warning">#dc2222</constant>
-                    <constant name="berry-progress">#42b9ff</constant>
-                    <constant name="berry-progress-warning">#dc2222</constant>
-                    <constant name="berry-progress-disabled">#42FFFFFF</constant>
-                    <constant name="reshiram-color">#1b2526</constant>
-                    <constant name="reshiram-aura">#cb4e03</constant>
-                    <constant name="zekrom-color">#070b0b</constant>
-                    <constant name="zekrom-aura">#00a5c9</constant>
-                    <constant name="counter-ball-color">#ff527b</constant>
-                    <constant name="counter-ball-outline">#ffffff</constant>
-                    <constant name="counter-min-max-button-color">#ffffff</constant>
-                    <constant name="counter-main-color">#42b9ff</constant>
-                    <constant name="counter-sub-color">#1c2328</constant>
-                    <constant name="counter-font">#f1f2f3</constant>
-                    <constant name="counter-font-border">#233031</constant>
-                </constants_preset>
-            </constants_presets>
         </theme>
         <theme path="theme/" name="Archetype - Square Outline" is_mobile="false" sprite_atlas="atlas/square-outline/main.atlas">
             <constants>
@@ -879,7 +234,7 @@
                     <whitelist_value public_name="Allstars">backgrounds/Allstars.xml</whitelist_value>
                     <whitelist_value public_name="Default">backgrounds/Default.xml</whitelist_value>
                 </constant>
-                <constant name="arch-cursors" public_name="Mouse Cursors" type="STRING" default_value="cursors/Cursors-Black.xml">
+                <constant name="arch-cursors" public_name="Mouse Cursors" type="STRING" default_value="cursors/Cursors-Black-Alt.xml">
                     <whitelist_value public_name="Black">cursors/Cursors-Black.xml</whitelist_value>
                     <whitelist_value public_name="White">cursors/Cursors-White.xml</whitelist_value>
                     <whitelist_value public_name="Black Alt">cursors/Cursors-Black-Alt.xml</whitelist_value>
@@ -905,8 +260,17 @@
                     <whitelist_value public_name="Left">counters/Counter-Left.xml</whitelist_value>
                     <whitelist_value public_name="Vartiou (needs Vartiou's counter-theme.png)">counters/Counter-Vartiou.xml</whitelist_value>
                 </constant>
-                <constant name="main-color" public_name="Main Color" type="COLOR" default_value="#42b9ff"/>
-                <constant name="sub-color" public_name="Sub Color" type="COLOR" default_value="#1c2328"/>
+                <constant name="arch-accent" public_name="Accent Color" type="STRING" default_value="accents/Custom.xml">
+                    <whitelist_value public_name="Custom (Main Color setting)">accents/Custom.xml</whitelist_value>
+                    <whitelist_value public_name="Blue">accents/Blue.xml</whitelist_value>
+                    <whitelist_value public_name="Red">accents/Red.xml</whitelist_value>
+                    <whitelist_value public_name="Green">accents/Green.xml</whitelist_value>
+                    <whitelist_value public_name="Yellow">accents/Yellow.xml</whitelist_value>
+                    <whitelist_value public_name="Purple">accents/Purple.xml</whitelist_value>
+                    <whitelist_value public_name="Pink">accents/Pink.xml</whitelist_value>
+                </constant>
+                <constant name="arch-main-color" public_name="Main Color" type="COLOR" default_value="#42b9ff"/>
+                <constant name="arch-sub-color" public_name="Sub Color" type="COLOR" default_value="#1c2328"/>
                 <constant name="button-color" public_name="Button Color" type="COLOR" default_value="#263238"/>
                 <constant name="accent-color" public_name="Accent Color" type="COLOR" default_value="#2d3b40"/>
                 <constant name="font-main-color" public_name="Text: Main" type="COLOR" default_value="#ffffff"/>
@@ -936,230 +300,6 @@
                 <constant name="counter-font" public_name="Encounter Tracker: Text" type="COLOR" default_value="#f1f2f3"/>
                 <constant name="counter-font-border" public_name="Encounter Tracker: Text Outline" type="COLOR" default_value="#233031"/>
             </constants>
-            <constants_presets>
-                <constants_preset name="Blue (Default)">
-                    <constant name="arch-login-background">backgrounds/Unova.xml</constant>
-                    <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Sharp.xml</constant>
-                    <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
-                    <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
-                    <constant name="main-color">#42b9ff</constant>
-                    <constant name="sub-color">#1c2328</constant>
-                    <constant name="button-color">#263238</constant>
-                    <constant name="accent-color">#2d3b40</constant>
-                    <constant name="font-main-color">#ffffff</constant>
-                    <constant name="font-sub-color">#acb7b9</constant>
-                    <constant name="font-button-color">#84959b</constant>
-                    <constant name="font-disabled-color">#9984959b</constant>
-                    <constant name="hp-high-color">#82e026</constant>
-                    <constant name="hp-mid-color">#ecd031</constant>
-                    <constant name="hp-low-color">#dc2222</constant>
-                    <constant name="xp-color">#2eb2f8</constant>
-                    <constant name="friendship-color">#b61ae8</constant>
-                    <constant name="icon-color">#ffffff</constant>
-                    <constant name="water-background">#D91c2328</constant>
-                    <constant name="water-warning">#dc2222</constant>
-                    <constant name="berry-progress">#42b9ff</constant>
-                    <constant name="berry-progress-warning">#dc2222</constant>
-                    <constant name="berry-progress-disabled">#42FFFFFF</constant>
-                    <constant name="reshiram-color">#1b2526</constant>
-                    <constant name="reshiram-aura">#cb4e03</constant>
-                    <constant name="zekrom-color">#070b0b</constant>
-                    <constant name="zekrom-aura">#00a5c9</constant>
-                    <constant name="counter-ball-color">#42b9ff</constant>
-                    <constant name="counter-ball-outline">#ffffff</constant>
-                    <constant name="counter-min-max-button-color">#ffffff</constant>
-                    <constant name="counter-main-color">#42b9ff</constant>
-                    <constant name="counter-sub-color">#1c2328</constant>
-                    <constant name="counter-font">#f1f2f3</constant>
-                    <constant name="counter-font-border">#233031</constant>
-                </constants_preset>
-                <constants_preset name="Red">
-                    <constant name="arch-login-background">backgrounds/Unova.xml</constant>
-                    <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Sharp.xml</constant>
-                    <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
-                    <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
-                    <constant name="main-color">#df0d35</constant>
-                    <constant name="sub-color">#1c2328</constant>
-                    <constant name="button-color">#263238</constant>
-                    <constant name="accent-color">#2d3b40</constant>
-                    <constant name="font-main-color">#ffffff</constant>
-                    <constant name="font-sub-color">#acb7b9</constant>
-                    <constant name="font-button-color">#84959b</constant>
-                    <constant name="font-disabled-color">#9984959b</constant>
-                    <constant name="hp-high-color">#82e026</constant>
-                    <constant name="hp-mid-color">#ecd031</constant>
-                    <constant name="hp-low-color">#dc2222</constant>
-                    <constant name="xp-color">#2eb2f8</constant>
-                    <constant name="friendship-color">#b61ae8</constant>
-                    <constant name="icon-color">#ffffff</constant>
-                    <constant name="water-background">#D91c2328</constant>
-                    <constant name="water-warning">#dc2222</constant>
-                    <constant name="berry-progress">#42b9ff</constant>
-                    <constant name="berry-progress-warning">#dc2222</constant>
-                    <constant name="berry-progress-disabled">#42FFFFFF</constant>
-                    <constant name="reshiram-color">#1b2526</constant>
-                    <constant name="reshiram-aura">#cb4e03</constant>
-                    <constant name="zekrom-color">#070b0b</constant>
-                    <constant name="zekrom-aura">#00a5c9</constant>
-                    <constant name="counter-ball-color">#df0d35</constant>
-                    <constant name="counter-ball-outline">#ffffff</constant>
-                    <constant name="counter-min-max-button-color">#ffffff</constant>
-                    <constant name="counter-main-color">#42b9ff</constant>
-                    <constant name="counter-sub-color">#1c2328</constant>
-                    <constant name="counter-font">#f1f2f3</constant>
-                    <constant name="counter-font-border">#233031</constant>
-                </constants_preset>
-                <constants_preset name="Green">
-                    <constant name="arch-login-background">backgrounds/Unova.xml</constant>
-                    <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Sharp.xml</constant>
-                    <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
-                    <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
-                    <constant name="main-color">#82d40c</constant>
-                    <constant name="sub-color">#1c2328</constant>
-                    <constant name="button-color">#263238</constant>
-                    <constant name="accent-color">#2d3b40</constant>
-                    <constant name="font-main-color">#ffffff</constant>
-                    <constant name="font-sub-color">#acb7b9</constant>
-                    <constant name="font-button-color">#84959b</constant>
-                    <constant name="font-disabled-color">#9984959b</constant>
-                    <constant name="hp-high-color">#82e026</constant>
-                    <constant name="hp-mid-color">#ecd031</constant>
-                    <constant name="hp-low-color">#dc2222</constant>
-                    <constant name="xp-color">#2eb2f8</constant>
-                    <constant name="friendship-color">#b61ae8</constant>
-                    <constant name="icon-color">#ffffff</constant>
-                    <constant name="water-background">#D91c2328</constant>
-                    <constant name="water-warning">#dc2222</constant>
-                    <constant name="berry-progress">#42b9ff</constant>
-                    <constant name="berry-progress-warning">#dc2222</constant>
-                    <constant name="berry-progress-disabled">#42FFFFFF</constant>
-                    <constant name="reshiram-color">#1b2526</constant>
-                    <constant name="reshiram-aura">#cb4e03</constant>
-                    <constant name="zekrom-color">#070b0b</constant>
-                    <constant name="zekrom-aura">#00a5c9</constant>
-                    <constant name="counter-ball-color">#82d40c</constant>
-                    <constant name="counter-ball-outline">#ffffff</constant>
-                    <constant name="counter-min-max-button-color">#ffffff</constant>
-                    <constant name="counter-main-color">#42b9ff</constant>
-                    <constant name="counter-sub-color">#1c2328</constant>
-                    <constant name="counter-font">#f1f2f3</constant>
-                    <constant name="counter-font-border">#233031</constant>
-                </constants_preset>
-                <constants_preset name="Yellow">
-                    <constant name="arch-login-background">backgrounds/Unova.xml</constant>
-                    <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Sharp.xml</constant>
-                    <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
-                    <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
-                    <constant name="main-color">#f6c328</constant>
-                    <constant name="sub-color">#1c2328</constant>
-                    <constant name="button-color">#263238</constant>
-                    <constant name="accent-color">#2d3b40</constant>
-                    <constant name="font-main-color">#ffffff</constant>
-                    <constant name="font-sub-color">#acb7b9</constant>
-                    <constant name="font-button-color">#84959b</constant>
-                    <constant name="font-disabled-color">#9984959b</constant>
-                    <constant name="hp-high-color">#82e026</constant>
-                    <constant name="hp-mid-color">#ecd031</constant>
-                    <constant name="hp-low-color">#dc2222</constant>
-                    <constant name="xp-color">#2eb2f8</constant>
-                    <constant name="friendship-color">#b61ae8</constant>
-                    <constant name="icon-color">#ffffff</constant>
-                    <constant name="water-background">#D91c2328</constant>
-                    <constant name="water-warning">#dc2222</constant>
-                    <constant name="berry-progress">#42b9ff</constant>
-                    <constant name="berry-progress-warning">#dc2222</constant>
-                    <constant name="berry-progress-disabled">#42FFFFFF</constant>
-                    <constant name="reshiram-color">#1b2526</constant>
-                    <constant name="reshiram-aura">#cb4e03</constant>
-                    <constant name="zekrom-color">#070b0b</constant>
-                    <constant name="zekrom-aura">#00a5c9</constant>
-                    <constant name="counter-ball-color">#f6c328</constant>
-                    <constant name="counter-ball-outline">#ffffff</constant>
-                    <constant name="counter-min-max-button-color">#ffffff</constant>
-                    <constant name="counter-main-color">#42b9ff</constant>
-                    <constant name="counter-sub-color">#1c2328</constant>
-                    <constant name="counter-font">#f1f2f3</constant>
-                    <constant name="counter-font-border">#233031</constant>
-                </constants_preset>
-                <constants_preset name="Purple">
-                    <constant name="arch-login-background">backgrounds/Unova.xml</constant>
-                    <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Sharp.xml</constant>
-                    <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
-                    <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
-                    <constant name="main-color">#7757ad</constant>
-                    <constant name="sub-color">#1c2328</constant>
-                    <constant name="button-color">#263238</constant>
-                    <constant name="accent-color">#2d3b40</constant>
-                    <constant name="font-main-color">#ffffff</constant>
-                    <constant name="font-sub-color">#acb7b9</constant>
-                    <constant name="font-button-color">#84959b</constant>
-                    <constant name="font-disabled-color">#9984959b</constant>
-                    <constant name="hp-high-color">#82e026</constant>
-                    <constant name="hp-mid-color">#ecd031</constant>
-                    <constant name="hp-low-color">#dc2222</constant>
-                    <constant name="xp-color">#2eb2f8</constant>
-                    <constant name="friendship-color">#b61ae8</constant>
-                    <constant name="icon-color">#ffffff</constant>
-                    <constant name="water-background">#D91c2328</constant>
-                    <constant name="water-warning">#dc2222</constant>
-                    <constant name="berry-progress">#42b9ff</constant>
-                    <constant name="berry-progress-warning">#dc2222</constant>
-                    <constant name="berry-progress-disabled">#42FFFFFF</constant>
-                    <constant name="reshiram-color">#1b2526</constant>
-                    <constant name="reshiram-aura">#cb4e03</constant>
-                    <constant name="zekrom-color">#070b0b</constant>
-                    <constant name="zekrom-aura">#00a5c9</constant>
-                    <constant name="counter-ball-color">#7757ad</constant>
-                    <constant name="counter-ball-outline">#ffffff</constant>
-                    <constant name="counter-min-max-button-color">#ffffff</constant>
-                    <constant name="counter-main-color">#42b9ff</constant>
-                    <constant name="counter-sub-color">#1c2328</constant>
-                    <constant name="counter-font">#f1f2f3</constant>
-                    <constant name="counter-font-border">#233031</constant>
-                </constants_preset>
-                <constants_preset name="Pink">
-                    <constant name="arch-login-background">backgrounds/Unova.xml</constant>
-                    <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Sharp.xml</constant>
-                    <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
-                    <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
-                    <constant name="main-color">#ff527b</constant>
-                    <constant name="sub-color">#1c2328</constant>
-                    <constant name="button-color">#263238</constant>
-                    <constant name="accent-color">#2d3b40</constant>
-                    <constant name="font-main-color">#ffffff</constant>
-                    <constant name="font-sub-color">#acb7b9</constant>
-                    <constant name="font-button-color">#84959b</constant>
-                    <constant name="font-disabled-color">#9984959b</constant>
-                    <constant name="hp-high-color">#82e026</constant>
-                    <constant name="hp-mid-color">#ecd031</constant>
-                    <constant name="hp-low-color">#dc2222</constant>
-                    <constant name="xp-color">#2eb2f8</constant>
-                    <constant name="friendship-color">#b61ae8</constant>
-                    <constant name="icon-color">#ffffff</constant>
-                    <constant name="water-background">#D91c2328</constant>
-                    <constant name="water-warning">#dc2222</constant>
-                    <constant name="berry-progress">#42b9ff</constant>
-                    <constant name="berry-progress-warning">#dc2222</constant>
-                    <constant name="berry-progress-disabled">#42FFFFFF</constant>
-                    <constant name="reshiram-color">#1b2526</constant>
-                    <constant name="reshiram-aura">#cb4e03</constant>
-                    <constant name="zekrom-color">#070b0b</constant>
-                    <constant name="zekrom-aura">#00a5c9</constant>
-                    <constant name="counter-ball-color">#ff527b</constant>
-                    <constant name="counter-ball-outline">#ffffff</constant>
-                    <constant name="counter-min-max-button-color">#ffffff</constant>
-                    <constant name="counter-main-color">#42b9ff</constant>
-                    <constant name="counter-sub-color">#1c2328</constant>
-                    <constant name="counter-font">#f1f2f3</constant>
-                    <constant name="counter-font-border">#233031</constant>
-                </constants_preset>
-            </constants_presets>
         </theme>
         <theme path="theme/" name="Archetype - Game Icons" is_mobile="false">
             <constants>
@@ -1168,7 +308,7 @@
                     <whitelist_value public_name="Allstars">backgrounds/Allstars.xml</whitelist_value>
                     <whitelist_value public_name="Default">backgrounds/Default.xml</whitelist_value>
                 </constant>
-                <constant name="arch-cursors" public_name="Mouse Cursors" type="STRING" default_value="cursors/Cursors-Black.xml">
+                <constant name="arch-cursors" public_name="Mouse Cursors" type="STRING" default_value="cursors/Cursors-Black-Alt.xml">
                     <whitelist_value public_name="Black">cursors/Cursors-Black.xml</whitelist_value>
                     <whitelist_value public_name="White">cursors/Cursors-White.xml</whitelist_value>
                     <whitelist_value public_name="Black Alt">cursors/Cursors-Black-Alt.xml</whitelist_value>
@@ -1194,8 +334,17 @@
                     <whitelist_value public_name="Left">counters/Counter-Left.xml</whitelist_value>
                     <whitelist_value public_name="Vartiou (needs Vartiou's counter-theme.png)">counters/Counter-Vartiou.xml</whitelist_value>
                 </constant>
-                <constant name="main-color" public_name="Main Color" type="COLOR" default_value="#42b9ff"/>
-                <constant name="sub-color" public_name="Sub Color" type="COLOR" default_value="#1c2328"/>
+                <constant name="arch-accent" public_name="Accent Color" type="STRING" default_value="accents/Custom.xml">
+                    <whitelist_value public_name="Custom (Main Color setting)">accents/Custom.xml</whitelist_value>
+                    <whitelist_value public_name="Blue">accents/Blue.xml</whitelist_value>
+                    <whitelist_value public_name="Red">accents/Red.xml</whitelist_value>
+                    <whitelist_value public_name="Green">accents/Green.xml</whitelist_value>
+                    <whitelist_value public_name="Yellow">accents/Yellow.xml</whitelist_value>
+                    <whitelist_value public_name="Purple">accents/Purple.xml</whitelist_value>
+                    <whitelist_value public_name="Pink">accents/Pink.xml</whitelist_value>
+                </constant>
+                <constant name="arch-main-color" public_name="Main Color" type="COLOR" default_value="#42b9ff"/>
+                <constant name="arch-sub-color" public_name="Sub Color" type="COLOR" default_value="#1c2328"/>
                 <constant name="button-color" public_name="Button Color" type="COLOR" default_value="#263238"/>
                 <constant name="accent-color" public_name="Accent Color" type="COLOR" default_value="#2d3b40"/>
                 <constant name="font-main-color" public_name="Text: Main" type="COLOR" default_value="#ffffff"/>
@@ -1225,230 +374,6 @@
                 <constant name="counter-font" public_name="Encounter Tracker: Text" type="COLOR" default_value="#f1f2f3"/>
                 <constant name="counter-font-border" public_name="Encounter Tracker: Text Outline" type="COLOR" default_value="#233031"/>
             </constants>
-            <constants_presets>
-                <constants_preset name="Blue (Default)">
-                    <constant name="arch-login-background">backgrounds/Unova.xml</constant>
-                    <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Round.xml</constant>
-                    <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
-                    <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
-                    <constant name="main-color">#42b9ff</constant>
-                    <constant name="sub-color">#1c2328</constant>
-                    <constant name="button-color">#263238</constant>
-                    <constant name="accent-color">#2d3b40</constant>
-                    <constant name="font-main-color">#ffffff</constant>
-                    <constant name="font-sub-color">#acb7b9</constant>
-                    <constant name="font-button-color">#84959b</constant>
-                    <constant name="font-disabled-color">#9984959b</constant>
-                    <constant name="hp-high-color">#82e026</constant>
-                    <constant name="hp-mid-color">#ecd031</constant>
-                    <constant name="hp-low-color">#dc2222</constant>
-                    <constant name="xp-color">#2eb2f8</constant>
-                    <constant name="friendship-color">#b61ae8</constant>
-                    <constant name="icon-color">#ffffff</constant>
-                    <constant name="water-background">#D91c2328</constant>
-                    <constant name="water-warning">#dc2222</constant>
-                    <constant name="berry-progress">#42b9ff</constant>
-                    <constant name="berry-progress-warning">#dc2222</constant>
-                    <constant name="berry-progress-disabled">#42FFFFFF</constant>
-                    <constant name="reshiram-color">#1b2526</constant>
-                    <constant name="reshiram-aura">#cb4e03</constant>
-                    <constant name="zekrom-color">#070b0b</constant>
-                    <constant name="zekrom-aura">#00a5c9</constant>
-                    <constant name="counter-ball-color">#42b9ff</constant>
-                    <constant name="counter-ball-outline">#ffffff</constant>
-                    <constant name="counter-min-max-button-color">#ffffff</constant>
-                    <constant name="counter-main-color">#42b9ff</constant>
-                    <constant name="counter-sub-color">#1c2328</constant>
-                    <constant name="counter-font">#f1f2f3</constant>
-                    <constant name="counter-font-border">#233031</constant>
-                </constants_preset>
-                <constants_preset name="Red">
-                    <constant name="arch-login-background">backgrounds/Unova.xml</constant>
-                    <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Round.xml</constant>
-                    <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
-                    <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
-                    <constant name="main-color">#df0d35</constant>
-                    <constant name="sub-color">#1c2328</constant>
-                    <constant name="button-color">#263238</constant>
-                    <constant name="accent-color">#2d3b40</constant>
-                    <constant name="font-main-color">#ffffff</constant>
-                    <constant name="font-sub-color">#acb7b9</constant>
-                    <constant name="font-button-color">#84959b</constant>
-                    <constant name="font-disabled-color">#9984959b</constant>
-                    <constant name="hp-high-color">#82e026</constant>
-                    <constant name="hp-mid-color">#ecd031</constant>
-                    <constant name="hp-low-color">#dc2222</constant>
-                    <constant name="xp-color">#2eb2f8</constant>
-                    <constant name="friendship-color">#b61ae8</constant>
-                    <constant name="icon-color">#ffffff</constant>
-                    <constant name="water-background">#D91c2328</constant>
-                    <constant name="water-warning">#dc2222</constant>
-                    <constant name="berry-progress">#42b9ff</constant>
-                    <constant name="berry-progress-warning">#dc2222</constant>
-                    <constant name="berry-progress-disabled">#42FFFFFF</constant>
-                    <constant name="reshiram-color">#1b2526</constant>
-                    <constant name="reshiram-aura">#cb4e03</constant>
-                    <constant name="zekrom-color">#070b0b</constant>
-                    <constant name="zekrom-aura">#00a5c9</constant>
-                    <constant name="counter-ball-color">#df0d35</constant>
-                    <constant name="counter-ball-outline">#ffffff</constant>
-                    <constant name="counter-min-max-button-color">#ffffff</constant>
-                    <constant name="counter-main-color">#42b9ff</constant>
-                    <constant name="counter-sub-color">#1c2328</constant>
-                    <constant name="counter-font">#f1f2f3</constant>
-                    <constant name="counter-font-border">#233031</constant>
-                </constants_preset>
-                <constants_preset name="Green">
-                    <constant name="arch-login-background">backgrounds/Unova.xml</constant>
-                    <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Round.xml</constant>
-                    <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
-                    <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
-                    <constant name="main-color">#82d40c</constant>
-                    <constant name="sub-color">#1c2328</constant>
-                    <constant name="button-color">#263238</constant>
-                    <constant name="accent-color">#2d3b40</constant>
-                    <constant name="font-main-color">#ffffff</constant>
-                    <constant name="font-sub-color">#acb7b9</constant>
-                    <constant name="font-button-color">#84959b</constant>
-                    <constant name="font-disabled-color">#9984959b</constant>
-                    <constant name="hp-high-color">#82e026</constant>
-                    <constant name="hp-mid-color">#ecd031</constant>
-                    <constant name="hp-low-color">#dc2222</constant>
-                    <constant name="xp-color">#2eb2f8</constant>
-                    <constant name="friendship-color">#b61ae8</constant>
-                    <constant name="icon-color">#ffffff</constant>
-                    <constant name="water-background">#D91c2328</constant>
-                    <constant name="water-warning">#dc2222</constant>
-                    <constant name="berry-progress">#42b9ff</constant>
-                    <constant name="berry-progress-warning">#dc2222</constant>
-                    <constant name="berry-progress-disabled">#42FFFFFF</constant>
-                    <constant name="reshiram-color">#1b2526</constant>
-                    <constant name="reshiram-aura">#cb4e03</constant>
-                    <constant name="zekrom-color">#070b0b</constant>
-                    <constant name="zekrom-aura">#00a5c9</constant>
-                    <constant name="counter-ball-color">#82d40c</constant>
-                    <constant name="counter-ball-outline">#ffffff</constant>
-                    <constant name="counter-min-max-button-color">#ffffff</constant>
-                    <constant name="counter-main-color">#42b9ff</constant>
-                    <constant name="counter-sub-color">#1c2328</constant>
-                    <constant name="counter-font">#f1f2f3</constant>
-                    <constant name="counter-font-border">#233031</constant>
-                </constants_preset>
-                <constants_preset name="Yellow">
-                    <constant name="arch-login-background">backgrounds/Unova.xml</constant>
-                    <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Round.xml</constant>
-                    <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
-                    <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
-                    <constant name="main-color">#f6c328</constant>
-                    <constant name="sub-color">#1c2328</constant>
-                    <constant name="button-color">#263238</constant>
-                    <constant name="accent-color">#2d3b40</constant>
-                    <constant name="font-main-color">#ffffff</constant>
-                    <constant name="font-sub-color">#acb7b9</constant>
-                    <constant name="font-button-color">#84959b</constant>
-                    <constant name="font-disabled-color">#9984959b</constant>
-                    <constant name="hp-high-color">#82e026</constant>
-                    <constant name="hp-mid-color">#ecd031</constant>
-                    <constant name="hp-low-color">#dc2222</constant>
-                    <constant name="xp-color">#2eb2f8</constant>
-                    <constant name="friendship-color">#b61ae8</constant>
-                    <constant name="icon-color">#ffffff</constant>
-                    <constant name="water-background">#D91c2328</constant>
-                    <constant name="water-warning">#dc2222</constant>
-                    <constant name="berry-progress">#42b9ff</constant>
-                    <constant name="berry-progress-warning">#dc2222</constant>
-                    <constant name="berry-progress-disabled">#42FFFFFF</constant>
-                    <constant name="reshiram-color">#1b2526</constant>
-                    <constant name="reshiram-aura">#cb4e03</constant>
-                    <constant name="zekrom-color">#070b0b</constant>
-                    <constant name="zekrom-aura">#00a5c9</constant>
-                    <constant name="counter-ball-color">#f6c328</constant>
-                    <constant name="counter-ball-outline">#ffffff</constant>
-                    <constant name="counter-min-max-button-color">#ffffff</constant>
-                    <constant name="counter-main-color">#42b9ff</constant>
-                    <constant name="counter-sub-color">#1c2328</constant>
-                    <constant name="counter-font">#f1f2f3</constant>
-                    <constant name="counter-font-border">#233031</constant>
-                </constants_preset>
-                <constants_preset name="Purple">
-                    <constant name="arch-login-background">backgrounds/Unova.xml</constant>
-                    <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Round.xml</constant>
-                    <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
-                    <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
-                    <constant name="main-color">#7757ad</constant>
-                    <constant name="sub-color">#1c2328</constant>
-                    <constant name="button-color">#263238</constant>
-                    <constant name="accent-color">#2d3b40</constant>
-                    <constant name="font-main-color">#ffffff</constant>
-                    <constant name="font-sub-color">#acb7b9</constant>
-                    <constant name="font-button-color">#84959b</constant>
-                    <constant name="font-disabled-color">#9984959b</constant>
-                    <constant name="hp-high-color">#82e026</constant>
-                    <constant name="hp-mid-color">#ecd031</constant>
-                    <constant name="hp-low-color">#dc2222</constant>
-                    <constant name="xp-color">#2eb2f8</constant>
-                    <constant name="friendship-color">#b61ae8</constant>
-                    <constant name="icon-color">#ffffff</constant>
-                    <constant name="water-background">#D91c2328</constant>
-                    <constant name="water-warning">#dc2222</constant>
-                    <constant name="berry-progress">#42b9ff</constant>
-                    <constant name="berry-progress-warning">#dc2222</constant>
-                    <constant name="berry-progress-disabled">#42FFFFFF</constant>
-                    <constant name="reshiram-color">#1b2526</constant>
-                    <constant name="reshiram-aura">#cb4e03</constant>
-                    <constant name="zekrom-color">#070b0b</constant>
-                    <constant name="zekrom-aura">#00a5c9</constant>
-                    <constant name="counter-ball-color">#7757ad</constant>
-                    <constant name="counter-ball-outline">#ffffff</constant>
-                    <constant name="counter-min-max-button-color">#ffffff</constant>
-                    <constant name="counter-main-color">#42b9ff</constant>
-                    <constant name="counter-sub-color">#1c2328</constant>
-                    <constant name="counter-font">#f1f2f3</constant>
-                    <constant name="counter-font-border">#233031</constant>
-                </constants_preset>
-                <constants_preset name="Pink">
-                    <constant name="arch-login-background">backgrounds/Unova.xml</constant>
-                    <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Round.xml</constant>
-                    <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
-                    <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
-                    <constant name="main-color">#ff527b</constant>
-                    <constant name="sub-color">#1c2328</constant>
-                    <constant name="button-color">#263238</constant>
-                    <constant name="accent-color">#2d3b40</constant>
-                    <constant name="font-main-color">#ffffff</constant>
-                    <constant name="font-sub-color">#acb7b9</constant>
-                    <constant name="font-button-color">#84959b</constant>
-                    <constant name="font-disabled-color">#9984959b</constant>
-                    <constant name="hp-high-color">#82e026</constant>
-                    <constant name="hp-mid-color">#ecd031</constant>
-                    <constant name="hp-low-color">#dc2222</constant>
-                    <constant name="xp-color">#2eb2f8</constant>
-                    <constant name="friendship-color">#b61ae8</constant>
-                    <constant name="icon-color">#ffffff</constant>
-                    <constant name="water-background">#D91c2328</constant>
-                    <constant name="water-warning">#dc2222</constant>
-                    <constant name="berry-progress">#42b9ff</constant>
-                    <constant name="berry-progress-warning">#dc2222</constant>
-                    <constant name="berry-progress-disabled">#42FFFFFF</constant>
-                    <constant name="reshiram-color">#1b2526</constant>
-                    <constant name="reshiram-aura">#cb4e03</constant>
-                    <constant name="zekrom-color">#070b0b</constant>
-                    <constant name="zekrom-aura">#00a5c9</constant>
-                    <constant name="counter-ball-color">#ff527b</constant>
-                    <constant name="counter-ball-outline">#ffffff</constant>
-                    <constant name="counter-min-max-button-color">#ffffff</constant>
-                    <constant name="counter-main-color">#42b9ff</constant>
-                    <constant name="counter-sub-color">#1c2328</constant>
-                    <constant name="counter-font">#f1f2f3</constant>
-                    <constant name="counter-font-border">#233031</constant>
-                </constants_preset>
-            </constants_presets>
         </theme>
         <theme path="theme-mobile/" name="Archetype Mobile - Rounded" is_mobile="true" sprite_atlas="atlas/rounded/main.atlas">
             <constants>
@@ -1457,7 +382,7 @@
                     <whitelist_value public_name="Allstars">backgrounds/Allstars.xml</whitelist_value>
                     <whitelist_value public_name="Default">backgrounds/Default.xml</whitelist_value>
                 </constant>
-                <constant name="arch-cursors" public_name="Mouse Cursors" type="STRING" default_value="cursors/Cursors-Black.xml">
+                <constant name="arch-cursors" public_name="Mouse Cursors" type="STRING" default_value="cursors/Cursors-Black-Alt.xml">
                     <whitelist_value public_name="Black">cursors/Cursors-Black.xml</whitelist_value>
                     <whitelist_value public_name="White">cursors/Cursors-White.xml</whitelist_value>
                     <whitelist_value public_name="Black Alt">cursors/Cursors-Black-Alt.xml</whitelist_value>
@@ -1483,8 +408,17 @@
                     <whitelist_value public_name="Left">counters/Counter-Left.xml</whitelist_value>
                     <whitelist_value public_name="Vartiou (needs Vartiou's counter-theme.png)">counters/Counter-Vartiou.xml</whitelist_value>
                 </constant>
-                <constant name="main-color" public_name="Main Color" type="COLOR" default_value="#42b9ff"/>
-                <constant name="sub-color" public_name="Sub Color" type="COLOR" default_value="#1c2328"/>
+                <constant name="arch-accent" public_name="Accent Color" type="STRING" default_value="accents/Custom.xml">
+                    <whitelist_value public_name="Custom (Main Color setting)">accents/Custom.xml</whitelist_value>
+                    <whitelist_value public_name="Blue">accents/Blue.xml</whitelist_value>
+                    <whitelist_value public_name="Red">accents/Red.xml</whitelist_value>
+                    <whitelist_value public_name="Green">accents/Green.xml</whitelist_value>
+                    <whitelist_value public_name="Yellow">accents/Yellow.xml</whitelist_value>
+                    <whitelist_value public_name="Purple">accents/Purple.xml</whitelist_value>
+                    <whitelist_value public_name="Pink">accents/Pink.xml</whitelist_value>
+                </constant>
+                <constant name="arch-main-color" public_name="Main Color" type="COLOR" default_value="#42b9ff"/>
+                <constant name="arch-sub-color" public_name="Sub Color" type="COLOR" default_value="#1c2328"/>
                 <constant name="button-color" public_name="Button Color" type="COLOR" default_value="#263238"/>
                 <constant name="accent-color" public_name="Accent Color" type="COLOR" default_value="#2d3b40"/>
                 <constant name="font-main-color" public_name="Text: Main" type="COLOR" default_value="#ffffff"/>
@@ -1514,230 +448,6 @@
                 <constant name="counter-font" public_name="Encounter Tracker: Text" type="COLOR" default_value="#f1f2f3"/>
                 <constant name="counter-font-border" public_name="Encounter Tracker: Text Outline" type="COLOR" default_value="#233031"/>
             </constants>
-            <constants_presets>
-                <constants_preset name="Blue (Default)">
-                    <constant name="arch-login-background">backgrounds/Unova.xml</constant>
-                    <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Round.xml</constant>
-                    <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
-                    <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
-                    <constant name="main-color">#42b9ff</constant>
-                    <constant name="sub-color">#1c2328</constant>
-                    <constant name="button-color">#263238</constant>
-                    <constant name="accent-color">#2d3b40</constant>
-                    <constant name="font-main-color">#ffffff</constant>
-                    <constant name="font-sub-color">#acb7b9</constant>
-                    <constant name="font-button-color">#84959b</constant>
-                    <constant name="font-disabled-color">#9984959b</constant>
-                    <constant name="hp-high-color">#82e026</constant>
-                    <constant name="hp-mid-color">#ecd031</constant>
-                    <constant name="hp-low-color">#dc2222</constant>
-                    <constant name="xp-color">#2eb2f8</constant>
-                    <constant name="friendship-color">#b61ae8</constant>
-                    <constant name="icon-color">#ffffff</constant>
-                    <constant name="water-background">#D91c2328</constant>
-                    <constant name="water-warning">#dc2222</constant>
-                    <constant name="berry-progress">#42b9ff</constant>
-                    <constant name="berry-progress-warning">#dc2222</constant>
-                    <constant name="berry-progress-disabled">#42FFFFFF</constant>
-                    <constant name="reshiram-color">#1b2526</constant>
-                    <constant name="reshiram-aura">#cb4e03</constant>
-                    <constant name="zekrom-color">#070b0b</constant>
-                    <constant name="zekrom-aura">#00a5c9</constant>
-                    <constant name="counter-ball-color">#42b9ff</constant>
-                    <constant name="counter-ball-outline">#ffffff</constant>
-                    <constant name="counter-min-max-button-color">#ffffff</constant>
-                    <constant name="counter-main-color">#42b9ff</constant>
-                    <constant name="counter-sub-color">#1c2328</constant>
-                    <constant name="counter-font">#f1f2f3</constant>
-                    <constant name="counter-font-border">#233031</constant>
-                </constants_preset>
-                <constants_preset name="Red">
-                    <constant name="arch-login-background">backgrounds/Unova.xml</constant>
-                    <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Round.xml</constant>
-                    <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
-                    <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
-                    <constant name="main-color">#df0d35</constant>
-                    <constant name="sub-color">#1c2328</constant>
-                    <constant name="button-color">#263238</constant>
-                    <constant name="accent-color">#2d3b40</constant>
-                    <constant name="font-main-color">#ffffff</constant>
-                    <constant name="font-sub-color">#acb7b9</constant>
-                    <constant name="font-button-color">#84959b</constant>
-                    <constant name="font-disabled-color">#9984959b</constant>
-                    <constant name="hp-high-color">#82e026</constant>
-                    <constant name="hp-mid-color">#ecd031</constant>
-                    <constant name="hp-low-color">#dc2222</constant>
-                    <constant name="xp-color">#2eb2f8</constant>
-                    <constant name="friendship-color">#b61ae8</constant>
-                    <constant name="icon-color">#ffffff</constant>
-                    <constant name="water-background">#D91c2328</constant>
-                    <constant name="water-warning">#dc2222</constant>
-                    <constant name="berry-progress">#42b9ff</constant>
-                    <constant name="berry-progress-warning">#dc2222</constant>
-                    <constant name="berry-progress-disabled">#42FFFFFF</constant>
-                    <constant name="reshiram-color">#1b2526</constant>
-                    <constant name="reshiram-aura">#cb4e03</constant>
-                    <constant name="zekrom-color">#070b0b</constant>
-                    <constant name="zekrom-aura">#00a5c9</constant>
-                    <constant name="counter-ball-color">#df0d35</constant>
-                    <constant name="counter-ball-outline">#ffffff</constant>
-                    <constant name="counter-min-max-button-color">#ffffff</constant>
-                    <constant name="counter-main-color">#42b9ff</constant>
-                    <constant name="counter-sub-color">#1c2328</constant>
-                    <constant name="counter-font">#f1f2f3</constant>
-                    <constant name="counter-font-border">#233031</constant>
-                </constants_preset>
-                <constants_preset name="Green">
-                    <constant name="arch-login-background">backgrounds/Unova.xml</constant>
-                    <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Round.xml</constant>
-                    <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
-                    <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
-                    <constant name="main-color">#82d40c</constant>
-                    <constant name="sub-color">#1c2328</constant>
-                    <constant name="button-color">#263238</constant>
-                    <constant name="accent-color">#2d3b40</constant>
-                    <constant name="font-main-color">#ffffff</constant>
-                    <constant name="font-sub-color">#acb7b9</constant>
-                    <constant name="font-button-color">#84959b</constant>
-                    <constant name="font-disabled-color">#9984959b</constant>
-                    <constant name="hp-high-color">#82e026</constant>
-                    <constant name="hp-mid-color">#ecd031</constant>
-                    <constant name="hp-low-color">#dc2222</constant>
-                    <constant name="xp-color">#2eb2f8</constant>
-                    <constant name="friendship-color">#b61ae8</constant>
-                    <constant name="icon-color">#ffffff</constant>
-                    <constant name="water-background">#D91c2328</constant>
-                    <constant name="water-warning">#dc2222</constant>
-                    <constant name="berry-progress">#42b9ff</constant>
-                    <constant name="berry-progress-warning">#dc2222</constant>
-                    <constant name="berry-progress-disabled">#42FFFFFF</constant>
-                    <constant name="reshiram-color">#1b2526</constant>
-                    <constant name="reshiram-aura">#cb4e03</constant>
-                    <constant name="zekrom-color">#070b0b</constant>
-                    <constant name="zekrom-aura">#00a5c9</constant>
-                    <constant name="counter-ball-color">#82d40c</constant>
-                    <constant name="counter-ball-outline">#ffffff</constant>
-                    <constant name="counter-min-max-button-color">#ffffff</constant>
-                    <constant name="counter-main-color">#42b9ff</constant>
-                    <constant name="counter-sub-color">#1c2328</constant>
-                    <constant name="counter-font">#f1f2f3</constant>
-                    <constant name="counter-font-border">#233031</constant>
-                </constants_preset>
-                <constants_preset name="Yellow">
-                    <constant name="arch-login-background">backgrounds/Unova.xml</constant>
-                    <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Round.xml</constant>
-                    <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
-                    <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
-                    <constant name="main-color">#f6c328</constant>
-                    <constant name="sub-color">#1c2328</constant>
-                    <constant name="button-color">#263238</constant>
-                    <constant name="accent-color">#2d3b40</constant>
-                    <constant name="font-main-color">#ffffff</constant>
-                    <constant name="font-sub-color">#acb7b9</constant>
-                    <constant name="font-button-color">#84959b</constant>
-                    <constant name="font-disabled-color">#9984959b</constant>
-                    <constant name="hp-high-color">#82e026</constant>
-                    <constant name="hp-mid-color">#ecd031</constant>
-                    <constant name="hp-low-color">#dc2222</constant>
-                    <constant name="xp-color">#2eb2f8</constant>
-                    <constant name="friendship-color">#b61ae8</constant>
-                    <constant name="icon-color">#ffffff</constant>
-                    <constant name="water-background">#D91c2328</constant>
-                    <constant name="water-warning">#dc2222</constant>
-                    <constant name="berry-progress">#42b9ff</constant>
-                    <constant name="berry-progress-warning">#dc2222</constant>
-                    <constant name="berry-progress-disabled">#42FFFFFF</constant>
-                    <constant name="reshiram-color">#1b2526</constant>
-                    <constant name="reshiram-aura">#cb4e03</constant>
-                    <constant name="zekrom-color">#070b0b</constant>
-                    <constant name="zekrom-aura">#00a5c9</constant>
-                    <constant name="counter-ball-color">#f6c328</constant>
-                    <constant name="counter-ball-outline">#ffffff</constant>
-                    <constant name="counter-min-max-button-color">#ffffff</constant>
-                    <constant name="counter-main-color">#42b9ff</constant>
-                    <constant name="counter-sub-color">#1c2328</constant>
-                    <constant name="counter-font">#f1f2f3</constant>
-                    <constant name="counter-font-border">#233031</constant>
-                </constants_preset>
-                <constants_preset name="Purple">
-                    <constant name="arch-login-background">backgrounds/Unova.xml</constant>
-                    <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Round.xml</constant>
-                    <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
-                    <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
-                    <constant name="main-color">#7757ad</constant>
-                    <constant name="sub-color">#1c2328</constant>
-                    <constant name="button-color">#263238</constant>
-                    <constant name="accent-color">#2d3b40</constant>
-                    <constant name="font-main-color">#ffffff</constant>
-                    <constant name="font-sub-color">#acb7b9</constant>
-                    <constant name="font-button-color">#84959b</constant>
-                    <constant name="font-disabled-color">#9984959b</constant>
-                    <constant name="hp-high-color">#82e026</constant>
-                    <constant name="hp-mid-color">#ecd031</constant>
-                    <constant name="hp-low-color">#dc2222</constant>
-                    <constant name="xp-color">#2eb2f8</constant>
-                    <constant name="friendship-color">#b61ae8</constant>
-                    <constant name="icon-color">#ffffff</constant>
-                    <constant name="water-background">#D91c2328</constant>
-                    <constant name="water-warning">#dc2222</constant>
-                    <constant name="berry-progress">#42b9ff</constant>
-                    <constant name="berry-progress-warning">#dc2222</constant>
-                    <constant name="berry-progress-disabled">#42FFFFFF</constant>
-                    <constant name="reshiram-color">#1b2526</constant>
-                    <constant name="reshiram-aura">#cb4e03</constant>
-                    <constant name="zekrom-color">#070b0b</constant>
-                    <constant name="zekrom-aura">#00a5c9</constant>
-                    <constant name="counter-ball-color">#7757ad</constant>
-                    <constant name="counter-ball-outline">#ffffff</constant>
-                    <constant name="counter-min-max-button-color">#ffffff</constant>
-                    <constant name="counter-main-color">#42b9ff</constant>
-                    <constant name="counter-sub-color">#1c2328</constant>
-                    <constant name="counter-font">#f1f2f3</constant>
-                    <constant name="counter-font-border">#233031</constant>
-                </constants_preset>
-                <constants_preset name="Pink">
-                    <constant name="arch-login-background">backgrounds/Unova.xml</constant>
-                    <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Round.xml</constant>
-                    <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
-                    <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
-                    <constant name="main-color">#ff527b</constant>
-                    <constant name="sub-color">#1c2328</constant>
-                    <constant name="button-color">#263238</constant>
-                    <constant name="accent-color">#2d3b40</constant>
-                    <constant name="font-main-color">#ffffff</constant>
-                    <constant name="font-sub-color">#acb7b9</constant>
-                    <constant name="font-button-color">#84959b</constant>
-                    <constant name="font-disabled-color">#9984959b</constant>
-                    <constant name="hp-high-color">#82e026</constant>
-                    <constant name="hp-mid-color">#ecd031</constant>
-                    <constant name="hp-low-color">#dc2222</constant>
-                    <constant name="xp-color">#2eb2f8</constant>
-                    <constant name="friendship-color">#b61ae8</constant>
-                    <constant name="icon-color">#ffffff</constant>
-                    <constant name="water-background">#D91c2328</constant>
-                    <constant name="water-warning">#dc2222</constant>
-                    <constant name="berry-progress">#42b9ff</constant>
-                    <constant name="berry-progress-warning">#dc2222</constant>
-                    <constant name="berry-progress-disabled">#42FFFFFF</constant>
-                    <constant name="reshiram-color">#1b2526</constant>
-                    <constant name="reshiram-aura">#cb4e03</constant>
-                    <constant name="zekrom-color">#070b0b</constant>
-                    <constant name="zekrom-aura">#00a5c9</constant>
-                    <constant name="counter-ball-color">#ff527b</constant>
-                    <constant name="counter-ball-outline">#ffffff</constant>
-                    <constant name="counter-min-max-button-color">#ffffff</constant>
-                    <constant name="counter-main-color">#42b9ff</constant>
-                    <constant name="counter-sub-color">#1c2328</constant>
-                    <constant name="counter-font">#f1f2f3</constant>
-                    <constant name="counter-font-border">#233031</constant>
-                </constants_preset>
-            </constants_presets>
         </theme>
         <theme path="theme-mobile/" name="Archetype Mobile - Rounded Outline" is_mobile="true" sprite_atlas="atlas/rounded-outline/main.atlas">
             <constants>
@@ -1746,7 +456,7 @@
                     <whitelist_value public_name="Allstars">backgrounds/Allstars.xml</whitelist_value>
                     <whitelist_value public_name="Default">backgrounds/Default.xml</whitelist_value>
                 </constant>
-                <constant name="arch-cursors" public_name="Mouse Cursors" type="STRING" default_value="cursors/Cursors-Black.xml">
+                <constant name="arch-cursors" public_name="Mouse Cursors" type="STRING" default_value="cursors/Cursors-Black-Alt.xml">
                     <whitelist_value public_name="Black">cursors/Cursors-Black.xml</whitelist_value>
                     <whitelist_value public_name="White">cursors/Cursors-White.xml</whitelist_value>
                     <whitelist_value public_name="Black Alt">cursors/Cursors-Black-Alt.xml</whitelist_value>
@@ -1772,8 +482,17 @@
                     <whitelist_value public_name="Left">counters/Counter-Left.xml</whitelist_value>
                     <whitelist_value public_name="Vartiou (needs Vartiou's counter-theme.png)">counters/Counter-Vartiou.xml</whitelist_value>
                 </constant>
-                <constant name="main-color" public_name="Main Color" type="COLOR" default_value="#42b9ff"/>
-                <constant name="sub-color" public_name="Sub Color" type="COLOR" default_value="#1c2328"/>
+                <constant name="arch-accent" public_name="Accent Color" type="STRING" default_value="accents/Custom.xml">
+                    <whitelist_value public_name="Custom (Main Color setting)">accents/Custom.xml</whitelist_value>
+                    <whitelist_value public_name="Blue">accents/Blue.xml</whitelist_value>
+                    <whitelist_value public_name="Red">accents/Red.xml</whitelist_value>
+                    <whitelist_value public_name="Green">accents/Green.xml</whitelist_value>
+                    <whitelist_value public_name="Yellow">accents/Yellow.xml</whitelist_value>
+                    <whitelist_value public_name="Purple">accents/Purple.xml</whitelist_value>
+                    <whitelist_value public_name="Pink">accents/Pink.xml</whitelist_value>
+                </constant>
+                <constant name="arch-main-color" public_name="Main Color" type="COLOR" default_value="#42b9ff"/>
+                <constant name="arch-sub-color" public_name="Sub Color" type="COLOR" default_value="#1c2328"/>
                 <constant name="button-color" public_name="Button Color" type="COLOR" default_value="#263238"/>
                 <constant name="accent-color" public_name="Accent Color" type="COLOR" default_value="#2d3b40"/>
                 <constant name="font-main-color" public_name="Text: Main" type="COLOR" default_value="#ffffff"/>
@@ -1803,230 +522,6 @@
                 <constant name="counter-font" public_name="Encounter Tracker: Text" type="COLOR" default_value="#f1f2f3"/>
                 <constant name="counter-font-border" public_name="Encounter Tracker: Text Outline" type="COLOR" default_value="#233031"/>
             </constants>
-            <constants_presets>
-                <constants_preset name="Blue (Default)">
-                    <constant name="arch-login-background">backgrounds/Unova.xml</constant>
-                    <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Round.xml</constant>
-                    <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
-                    <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
-                    <constant name="main-color">#42b9ff</constant>
-                    <constant name="sub-color">#1c2328</constant>
-                    <constant name="button-color">#263238</constant>
-                    <constant name="accent-color">#2d3b40</constant>
-                    <constant name="font-main-color">#ffffff</constant>
-                    <constant name="font-sub-color">#acb7b9</constant>
-                    <constant name="font-button-color">#84959b</constant>
-                    <constant name="font-disabled-color">#9984959b</constant>
-                    <constant name="hp-high-color">#82e026</constant>
-                    <constant name="hp-mid-color">#ecd031</constant>
-                    <constant name="hp-low-color">#dc2222</constant>
-                    <constant name="xp-color">#2eb2f8</constant>
-                    <constant name="friendship-color">#b61ae8</constant>
-                    <constant name="icon-color">#ffffff</constant>
-                    <constant name="water-background">#D91c2328</constant>
-                    <constant name="water-warning">#dc2222</constant>
-                    <constant name="berry-progress">#42b9ff</constant>
-                    <constant name="berry-progress-warning">#dc2222</constant>
-                    <constant name="berry-progress-disabled">#42FFFFFF</constant>
-                    <constant name="reshiram-color">#1b2526</constant>
-                    <constant name="reshiram-aura">#cb4e03</constant>
-                    <constant name="zekrom-color">#070b0b</constant>
-                    <constant name="zekrom-aura">#00a5c9</constant>
-                    <constant name="counter-ball-color">#42b9ff</constant>
-                    <constant name="counter-ball-outline">#ffffff</constant>
-                    <constant name="counter-min-max-button-color">#ffffff</constant>
-                    <constant name="counter-main-color">#42b9ff</constant>
-                    <constant name="counter-sub-color">#1c2328</constant>
-                    <constant name="counter-font">#f1f2f3</constant>
-                    <constant name="counter-font-border">#233031</constant>
-                </constants_preset>
-                <constants_preset name="Red">
-                    <constant name="arch-login-background">backgrounds/Unova.xml</constant>
-                    <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Round.xml</constant>
-                    <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
-                    <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
-                    <constant name="main-color">#df0d35</constant>
-                    <constant name="sub-color">#1c2328</constant>
-                    <constant name="button-color">#263238</constant>
-                    <constant name="accent-color">#2d3b40</constant>
-                    <constant name="font-main-color">#ffffff</constant>
-                    <constant name="font-sub-color">#acb7b9</constant>
-                    <constant name="font-button-color">#84959b</constant>
-                    <constant name="font-disabled-color">#9984959b</constant>
-                    <constant name="hp-high-color">#82e026</constant>
-                    <constant name="hp-mid-color">#ecd031</constant>
-                    <constant name="hp-low-color">#dc2222</constant>
-                    <constant name="xp-color">#2eb2f8</constant>
-                    <constant name="friendship-color">#b61ae8</constant>
-                    <constant name="icon-color">#ffffff</constant>
-                    <constant name="water-background">#D91c2328</constant>
-                    <constant name="water-warning">#dc2222</constant>
-                    <constant name="berry-progress">#42b9ff</constant>
-                    <constant name="berry-progress-warning">#dc2222</constant>
-                    <constant name="berry-progress-disabled">#42FFFFFF</constant>
-                    <constant name="reshiram-color">#1b2526</constant>
-                    <constant name="reshiram-aura">#cb4e03</constant>
-                    <constant name="zekrom-color">#070b0b</constant>
-                    <constant name="zekrom-aura">#00a5c9</constant>
-                    <constant name="counter-ball-color">#df0d35</constant>
-                    <constant name="counter-ball-outline">#ffffff</constant>
-                    <constant name="counter-min-max-button-color">#ffffff</constant>
-                    <constant name="counter-main-color">#42b9ff</constant>
-                    <constant name="counter-sub-color">#1c2328</constant>
-                    <constant name="counter-font">#f1f2f3</constant>
-                    <constant name="counter-font-border">#233031</constant>
-                </constants_preset>
-                <constants_preset name="Green">
-                    <constant name="arch-login-background">backgrounds/Unova.xml</constant>
-                    <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Round.xml</constant>
-                    <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
-                    <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
-                    <constant name="main-color">#82d40c</constant>
-                    <constant name="sub-color">#1c2328</constant>
-                    <constant name="button-color">#263238</constant>
-                    <constant name="accent-color">#2d3b40</constant>
-                    <constant name="font-main-color">#ffffff</constant>
-                    <constant name="font-sub-color">#acb7b9</constant>
-                    <constant name="font-button-color">#84959b</constant>
-                    <constant name="font-disabled-color">#9984959b</constant>
-                    <constant name="hp-high-color">#82e026</constant>
-                    <constant name="hp-mid-color">#ecd031</constant>
-                    <constant name="hp-low-color">#dc2222</constant>
-                    <constant name="xp-color">#2eb2f8</constant>
-                    <constant name="friendship-color">#b61ae8</constant>
-                    <constant name="icon-color">#ffffff</constant>
-                    <constant name="water-background">#D91c2328</constant>
-                    <constant name="water-warning">#dc2222</constant>
-                    <constant name="berry-progress">#42b9ff</constant>
-                    <constant name="berry-progress-warning">#dc2222</constant>
-                    <constant name="berry-progress-disabled">#42FFFFFF</constant>
-                    <constant name="reshiram-color">#1b2526</constant>
-                    <constant name="reshiram-aura">#cb4e03</constant>
-                    <constant name="zekrom-color">#070b0b</constant>
-                    <constant name="zekrom-aura">#00a5c9</constant>
-                    <constant name="counter-ball-color">#82d40c</constant>
-                    <constant name="counter-ball-outline">#ffffff</constant>
-                    <constant name="counter-min-max-button-color">#ffffff</constant>
-                    <constant name="counter-main-color">#42b9ff</constant>
-                    <constant name="counter-sub-color">#1c2328</constant>
-                    <constant name="counter-font">#f1f2f3</constant>
-                    <constant name="counter-font-border">#233031</constant>
-                </constants_preset>
-                <constants_preset name="Yellow">
-                    <constant name="arch-login-background">backgrounds/Unova.xml</constant>
-                    <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Round.xml</constant>
-                    <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
-                    <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
-                    <constant name="main-color">#f6c328</constant>
-                    <constant name="sub-color">#1c2328</constant>
-                    <constant name="button-color">#263238</constant>
-                    <constant name="accent-color">#2d3b40</constant>
-                    <constant name="font-main-color">#ffffff</constant>
-                    <constant name="font-sub-color">#acb7b9</constant>
-                    <constant name="font-button-color">#84959b</constant>
-                    <constant name="font-disabled-color">#9984959b</constant>
-                    <constant name="hp-high-color">#82e026</constant>
-                    <constant name="hp-mid-color">#ecd031</constant>
-                    <constant name="hp-low-color">#dc2222</constant>
-                    <constant name="xp-color">#2eb2f8</constant>
-                    <constant name="friendship-color">#b61ae8</constant>
-                    <constant name="icon-color">#ffffff</constant>
-                    <constant name="water-background">#D91c2328</constant>
-                    <constant name="water-warning">#dc2222</constant>
-                    <constant name="berry-progress">#42b9ff</constant>
-                    <constant name="berry-progress-warning">#dc2222</constant>
-                    <constant name="berry-progress-disabled">#42FFFFFF</constant>
-                    <constant name="reshiram-color">#1b2526</constant>
-                    <constant name="reshiram-aura">#cb4e03</constant>
-                    <constant name="zekrom-color">#070b0b</constant>
-                    <constant name="zekrom-aura">#00a5c9</constant>
-                    <constant name="counter-ball-color">#f6c328</constant>
-                    <constant name="counter-ball-outline">#ffffff</constant>
-                    <constant name="counter-min-max-button-color">#ffffff</constant>
-                    <constant name="counter-main-color">#42b9ff</constant>
-                    <constant name="counter-sub-color">#1c2328</constant>
-                    <constant name="counter-font">#f1f2f3</constant>
-                    <constant name="counter-font-border">#233031</constant>
-                </constants_preset>
-                <constants_preset name="Purple">
-                    <constant name="arch-login-background">backgrounds/Unova.xml</constant>
-                    <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Round.xml</constant>
-                    <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
-                    <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
-                    <constant name="main-color">#7757ad</constant>
-                    <constant name="sub-color">#1c2328</constant>
-                    <constant name="button-color">#263238</constant>
-                    <constant name="accent-color">#2d3b40</constant>
-                    <constant name="font-main-color">#ffffff</constant>
-                    <constant name="font-sub-color">#acb7b9</constant>
-                    <constant name="font-button-color">#84959b</constant>
-                    <constant name="font-disabled-color">#9984959b</constant>
-                    <constant name="hp-high-color">#82e026</constant>
-                    <constant name="hp-mid-color">#ecd031</constant>
-                    <constant name="hp-low-color">#dc2222</constant>
-                    <constant name="xp-color">#2eb2f8</constant>
-                    <constant name="friendship-color">#b61ae8</constant>
-                    <constant name="icon-color">#ffffff</constant>
-                    <constant name="water-background">#D91c2328</constant>
-                    <constant name="water-warning">#dc2222</constant>
-                    <constant name="berry-progress">#42b9ff</constant>
-                    <constant name="berry-progress-warning">#dc2222</constant>
-                    <constant name="berry-progress-disabled">#42FFFFFF</constant>
-                    <constant name="reshiram-color">#1b2526</constant>
-                    <constant name="reshiram-aura">#cb4e03</constant>
-                    <constant name="zekrom-color">#070b0b</constant>
-                    <constant name="zekrom-aura">#00a5c9</constant>
-                    <constant name="counter-ball-color">#7757ad</constant>
-                    <constant name="counter-ball-outline">#ffffff</constant>
-                    <constant name="counter-min-max-button-color">#ffffff</constant>
-                    <constant name="counter-main-color">#42b9ff</constant>
-                    <constant name="counter-sub-color">#1c2328</constant>
-                    <constant name="counter-font">#f1f2f3</constant>
-                    <constant name="counter-font-border">#233031</constant>
-                </constants_preset>
-                <constants_preset name="Pink">
-                    <constant name="arch-login-background">backgrounds/Unova.xml</constant>
-                    <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Round.xml</constant>
-                    <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
-                    <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
-                    <constant name="main-color">#ff527b</constant>
-                    <constant name="sub-color">#1c2328</constant>
-                    <constant name="button-color">#263238</constant>
-                    <constant name="accent-color">#2d3b40</constant>
-                    <constant name="font-main-color">#ffffff</constant>
-                    <constant name="font-sub-color">#acb7b9</constant>
-                    <constant name="font-button-color">#84959b</constant>
-                    <constant name="font-disabled-color">#9984959b</constant>
-                    <constant name="hp-high-color">#82e026</constant>
-                    <constant name="hp-mid-color">#ecd031</constant>
-                    <constant name="hp-low-color">#dc2222</constant>
-                    <constant name="xp-color">#2eb2f8</constant>
-                    <constant name="friendship-color">#b61ae8</constant>
-                    <constant name="icon-color">#ffffff</constant>
-                    <constant name="water-background">#D91c2328</constant>
-                    <constant name="water-warning">#dc2222</constant>
-                    <constant name="berry-progress">#42b9ff</constant>
-                    <constant name="berry-progress-warning">#dc2222</constant>
-                    <constant name="berry-progress-disabled">#42FFFFFF</constant>
-                    <constant name="reshiram-color">#1b2526</constant>
-                    <constant name="reshiram-aura">#cb4e03</constant>
-                    <constant name="zekrom-color">#070b0b</constant>
-                    <constant name="zekrom-aura">#00a5c9</constant>
-                    <constant name="counter-ball-color">#ff527b</constant>
-                    <constant name="counter-ball-outline">#ffffff</constant>
-                    <constant name="counter-min-max-button-color">#ffffff</constant>
-                    <constant name="counter-main-color">#42b9ff</constant>
-                    <constant name="counter-sub-color">#1c2328</constant>
-                    <constant name="counter-font">#f1f2f3</constant>
-                    <constant name="counter-font-border">#233031</constant>
-                </constants_preset>
-            </constants_presets>
         </theme>
         <theme path="theme-mobile/" name="Archetype Mobile - Square" is_mobile="true" sprite_atlas="atlas/square/main.atlas">
             <constants>
@@ -2035,7 +530,7 @@
                     <whitelist_value public_name="Allstars">backgrounds/Allstars.xml</whitelist_value>
                     <whitelist_value public_name="Default">backgrounds/Default.xml</whitelist_value>
                 </constant>
-                <constant name="arch-cursors" public_name="Mouse Cursors" type="STRING" default_value="cursors/Cursors-Black.xml">
+                <constant name="arch-cursors" public_name="Mouse Cursors" type="STRING" default_value="cursors/Cursors-Black-Alt.xml">
                     <whitelist_value public_name="Black">cursors/Cursors-Black.xml</whitelist_value>
                     <whitelist_value public_name="White">cursors/Cursors-White.xml</whitelist_value>
                     <whitelist_value public_name="Black Alt">cursors/Cursors-Black-Alt.xml</whitelist_value>
@@ -2061,8 +556,17 @@
                     <whitelist_value public_name="Left">counters/Counter-Left.xml</whitelist_value>
                     <whitelist_value public_name="Vartiou (needs Vartiou's counter-theme.png)">counters/Counter-Vartiou.xml</whitelist_value>
                 </constant>
-                <constant name="main-color" public_name="Main Color" type="COLOR" default_value="#42b9ff"/>
-                <constant name="sub-color" public_name="Sub Color" type="COLOR" default_value="#1c2328"/>
+                <constant name="arch-accent" public_name="Accent Color" type="STRING" default_value="accents/Custom.xml">
+                    <whitelist_value public_name="Custom (Main Color setting)">accents/Custom.xml</whitelist_value>
+                    <whitelist_value public_name="Blue">accents/Blue.xml</whitelist_value>
+                    <whitelist_value public_name="Red">accents/Red.xml</whitelist_value>
+                    <whitelist_value public_name="Green">accents/Green.xml</whitelist_value>
+                    <whitelist_value public_name="Yellow">accents/Yellow.xml</whitelist_value>
+                    <whitelist_value public_name="Purple">accents/Purple.xml</whitelist_value>
+                    <whitelist_value public_name="Pink">accents/Pink.xml</whitelist_value>
+                </constant>
+                <constant name="arch-main-color" public_name="Main Color" type="COLOR" default_value="#42b9ff"/>
+                <constant name="arch-sub-color" public_name="Sub Color" type="COLOR" default_value="#1c2328"/>
                 <constant name="button-color" public_name="Button Color" type="COLOR" default_value="#263238"/>
                 <constant name="accent-color" public_name="Accent Color" type="COLOR" default_value="#2d3b40"/>
                 <constant name="font-main-color" public_name="Text: Main" type="COLOR" default_value="#ffffff"/>
@@ -2092,230 +596,6 @@
                 <constant name="counter-font" public_name="Encounter Tracker: Text" type="COLOR" default_value="#f1f2f3"/>
                 <constant name="counter-font-border" public_name="Encounter Tracker: Text Outline" type="COLOR" default_value="#233031"/>
             </constants>
-            <constants_presets>
-                <constants_preset name="Blue (Default)">
-                    <constant name="arch-login-background">backgrounds/Unova.xml</constant>
-                    <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Sharp.xml</constant>
-                    <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
-                    <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
-                    <constant name="main-color">#42b9ff</constant>
-                    <constant name="sub-color">#1c2328</constant>
-                    <constant name="button-color">#263238</constant>
-                    <constant name="accent-color">#2d3b40</constant>
-                    <constant name="font-main-color">#ffffff</constant>
-                    <constant name="font-sub-color">#acb7b9</constant>
-                    <constant name="font-button-color">#84959b</constant>
-                    <constant name="font-disabled-color">#9984959b</constant>
-                    <constant name="hp-high-color">#82e026</constant>
-                    <constant name="hp-mid-color">#ecd031</constant>
-                    <constant name="hp-low-color">#dc2222</constant>
-                    <constant name="xp-color">#2eb2f8</constant>
-                    <constant name="friendship-color">#b61ae8</constant>
-                    <constant name="icon-color">#ffffff</constant>
-                    <constant name="water-background">#D91c2328</constant>
-                    <constant name="water-warning">#dc2222</constant>
-                    <constant name="berry-progress">#42b9ff</constant>
-                    <constant name="berry-progress-warning">#dc2222</constant>
-                    <constant name="berry-progress-disabled">#42FFFFFF</constant>
-                    <constant name="reshiram-color">#1b2526</constant>
-                    <constant name="reshiram-aura">#cb4e03</constant>
-                    <constant name="zekrom-color">#070b0b</constant>
-                    <constant name="zekrom-aura">#00a5c9</constant>
-                    <constant name="counter-ball-color">#42b9ff</constant>
-                    <constant name="counter-ball-outline">#ffffff</constant>
-                    <constant name="counter-min-max-button-color">#ffffff</constant>
-                    <constant name="counter-main-color">#42b9ff</constant>
-                    <constant name="counter-sub-color">#1c2328</constant>
-                    <constant name="counter-font">#f1f2f3</constant>
-                    <constant name="counter-font-border">#233031</constant>
-                </constants_preset>
-                <constants_preset name="Red">
-                    <constant name="arch-login-background">backgrounds/Unova.xml</constant>
-                    <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Sharp.xml</constant>
-                    <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
-                    <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
-                    <constant name="main-color">#df0d35</constant>
-                    <constant name="sub-color">#1c2328</constant>
-                    <constant name="button-color">#263238</constant>
-                    <constant name="accent-color">#2d3b40</constant>
-                    <constant name="font-main-color">#ffffff</constant>
-                    <constant name="font-sub-color">#acb7b9</constant>
-                    <constant name="font-button-color">#84959b</constant>
-                    <constant name="font-disabled-color">#9984959b</constant>
-                    <constant name="hp-high-color">#82e026</constant>
-                    <constant name="hp-mid-color">#ecd031</constant>
-                    <constant name="hp-low-color">#dc2222</constant>
-                    <constant name="xp-color">#2eb2f8</constant>
-                    <constant name="friendship-color">#b61ae8</constant>
-                    <constant name="icon-color">#ffffff</constant>
-                    <constant name="water-background">#D91c2328</constant>
-                    <constant name="water-warning">#dc2222</constant>
-                    <constant name="berry-progress">#42b9ff</constant>
-                    <constant name="berry-progress-warning">#dc2222</constant>
-                    <constant name="berry-progress-disabled">#42FFFFFF</constant>
-                    <constant name="reshiram-color">#1b2526</constant>
-                    <constant name="reshiram-aura">#cb4e03</constant>
-                    <constant name="zekrom-color">#070b0b</constant>
-                    <constant name="zekrom-aura">#00a5c9</constant>
-                    <constant name="counter-ball-color">#df0d35</constant>
-                    <constant name="counter-ball-outline">#ffffff</constant>
-                    <constant name="counter-min-max-button-color">#ffffff</constant>
-                    <constant name="counter-main-color">#42b9ff</constant>
-                    <constant name="counter-sub-color">#1c2328</constant>
-                    <constant name="counter-font">#f1f2f3</constant>
-                    <constant name="counter-font-border">#233031</constant>
-                </constants_preset>
-                <constants_preset name="Green">
-                    <constant name="arch-login-background">backgrounds/Unova.xml</constant>
-                    <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Sharp.xml</constant>
-                    <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
-                    <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
-                    <constant name="main-color">#82d40c</constant>
-                    <constant name="sub-color">#1c2328</constant>
-                    <constant name="button-color">#263238</constant>
-                    <constant name="accent-color">#2d3b40</constant>
-                    <constant name="font-main-color">#ffffff</constant>
-                    <constant name="font-sub-color">#acb7b9</constant>
-                    <constant name="font-button-color">#84959b</constant>
-                    <constant name="font-disabled-color">#9984959b</constant>
-                    <constant name="hp-high-color">#82e026</constant>
-                    <constant name="hp-mid-color">#ecd031</constant>
-                    <constant name="hp-low-color">#dc2222</constant>
-                    <constant name="xp-color">#2eb2f8</constant>
-                    <constant name="friendship-color">#b61ae8</constant>
-                    <constant name="icon-color">#ffffff</constant>
-                    <constant name="water-background">#D91c2328</constant>
-                    <constant name="water-warning">#dc2222</constant>
-                    <constant name="berry-progress">#42b9ff</constant>
-                    <constant name="berry-progress-warning">#dc2222</constant>
-                    <constant name="berry-progress-disabled">#42FFFFFF</constant>
-                    <constant name="reshiram-color">#1b2526</constant>
-                    <constant name="reshiram-aura">#cb4e03</constant>
-                    <constant name="zekrom-color">#070b0b</constant>
-                    <constant name="zekrom-aura">#00a5c9</constant>
-                    <constant name="counter-ball-color">#82d40c</constant>
-                    <constant name="counter-ball-outline">#ffffff</constant>
-                    <constant name="counter-min-max-button-color">#ffffff</constant>
-                    <constant name="counter-main-color">#42b9ff</constant>
-                    <constant name="counter-sub-color">#1c2328</constant>
-                    <constant name="counter-font">#f1f2f3</constant>
-                    <constant name="counter-font-border">#233031</constant>
-                </constants_preset>
-                <constants_preset name="Yellow">
-                    <constant name="arch-login-background">backgrounds/Unova.xml</constant>
-                    <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Sharp.xml</constant>
-                    <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
-                    <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
-                    <constant name="main-color">#f6c328</constant>
-                    <constant name="sub-color">#1c2328</constant>
-                    <constant name="button-color">#263238</constant>
-                    <constant name="accent-color">#2d3b40</constant>
-                    <constant name="font-main-color">#ffffff</constant>
-                    <constant name="font-sub-color">#acb7b9</constant>
-                    <constant name="font-button-color">#84959b</constant>
-                    <constant name="font-disabled-color">#9984959b</constant>
-                    <constant name="hp-high-color">#82e026</constant>
-                    <constant name="hp-mid-color">#ecd031</constant>
-                    <constant name="hp-low-color">#dc2222</constant>
-                    <constant name="xp-color">#2eb2f8</constant>
-                    <constant name="friendship-color">#b61ae8</constant>
-                    <constant name="icon-color">#ffffff</constant>
-                    <constant name="water-background">#D91c2328</constant>
-                    <constant name="water-warning">#dc2222</constant>
-                    <constant name="berry-progress">#42b9ff</constant>
-                    <constant name="berry-progress-warning">#dc2222</constant>
-                    <constant name="berry-progress-disabled">#42FFFFFF</constant>
-                    <constant name="reshiram-color">#1b2526</constant>
-                    <constant name="reshiram-aura">#cb4e03</constant>
-                    <constant name="zekrom-color">#070b0b</constant>
-                    <constant name="zekrom-aura">#00a5c9</constant>
-                    <constant name="counter-ball-color">#f6c328</constant>
-                    <constant name="counter-ball-outline">#ffffff</constant>
-                    <constant name="counter-min-max-button-color">#ffffff</constant>
-                    <constant name="counter-main-color">#42b9ff</constant>
-                    <constant name="counter-sub-color">#1c2328</constant>
-                    <constant name="counter-font">#f1f2f3</constant>
-                    <constant name="counter-font-border">#233031</constant>
-                </constants_preset>
-                <constants_preset name="Purple">
-                    <constant name="arch-login-background">backgrounds/Unova.xml</constant>
-                    <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Sharp.xml</constant>
-                    <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
-                    <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
-                    <constant name="main-color">#7757ad</constant>
-                    <constant name="sub-color">#1c2328</constant>
-                    <constant name="button-color">#263238</constant>
-                    <constant name="accent-color">#2d3b40</constant>
-                    <constant name="font-main-color">#ffffff</constant>
-                    <constant name="font-sub-color">#acb7b9</constant>
-                    <constant name="font-button-color">#84959b</constant>
-                    <constant name="font-disabled-color">#9984959b</constant>
-                    <constant name="hp-high-color">#82e026</constant>
-                    <constant name="hp-mid-color">#ecd031</constant>
-                    <constant name="hp-low-color">#dc2222</constant>
-                    <constant name="xp-color">#2eb2f8</constant>
-                    <constant name="friendship-color">#b61ae8</constant>
-                    <constant name="icon-color">#ffffff</constant>
-                    <constant name="water-background">#D91c2328</constant>
-                    <constant name="water-warning">#dc2222</constant>
-                    <constant name="berry-progress">#42b9ff</constant>
-                    <constant name="berry-progress-warning">#dc2222</constant>
-                    <constant name="berry-progress-disabled">#42FFFFFF</constant>
-                    <constant name="reshiram-color">#1b2526</constant>
-                    <constant name="reshiram-aura">#cb4e03</constant>
-                    <constant name="zekrom-color">#070b0b</constant>
-                    <constant name="zekrom-aura">#00a5c9</constant>
-                    <constant name="counter-ball-color">#7757ad</constant>
-                    <constant name="counter-ball-outline">#ffffff</constant>
-                    <constant name="counter-min-max-button-color">#ffffff</constant>
-                    <constant name="counter-main-color">#42b9ff</constant>
-                    <constant name="counter-sub-color">#1c2328</constant>
-                    <constant name="counter-font">#f1f2f3</constant>
-                    <constant name="counter-font-border">#233031</constant>
-                </constants_preset>
-                <constants_preset name="Pink">
-                    <constant name="arch-login-background">backgrounds/Unova.xml</constant>
-                    <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Sharp.xml</constant>
-                    <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
-                    <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
-                    <constant name="main-color">#ff527b</constant>
-                    <constant name="sub-color">#1c2328</constant>
-                    <constant name="button-color">#263238</constant>
-                    <constant name="accent-color">#2d3b40</constant>
-                    <constant name="font-main-color">#ffffff</constant>
-                    <constant name="font-sub-color">#acb7b9</constant>
-                    <constant name="font-button-color">#84959b</constant>
-                    <constant name="font-disabled-color">#9984959b</constant>
-                    <constant name="hp-high-color">#82e026</constant>
-                    <constant name="hp-mid-color">#ecd031</constant>
-                    <constant name="hp-low-color">#dc2222</constant>
-                    <constant name="xp-color">#2eb2f8</constant>
-                    <constant name="friendship-color">#b61ae8</constant>
-                    <constant name="icon-color">#ffffff</constant>
-                    <constant name="water-background">#D91c2328</constant>
-                    <constant name="water-warning">#dc2222</constant>
-                    <constant name="berry-progress">#42b9ff</constant>
-                    <constant name="berry-progress-warning">#dc2222</constant>
-                    <constant name="berry-progress-disabled">#42FFFFFF</constant>
-                    <constant name="reshiram-color">#1b2526</constant>
-                    <constant name="reshiram-aura">#cb4e03</constant>
-                    <constant name="zekrom-color">#070b0b</constant>
-                    <constant name="zekrom-aura">#00a5c9</constant>
-                    <constant name="counter-ball-color">#ff527b</constant>
-                    <constant name="counter-ball-outline">#ffffff</constant>
-                    <constant name="counter-min-max-button-color">#ffffff</constant>
-                    <constant name="counter-main-color">#42b9ff</constant>
-                    <constant name="counter-sub-color">#1c2328</constant>
-                    <constant name="counter-font">#f1f2f3</constant>
-                    <constant name="counter-font-border">#233031</constant>
-                </constants_preset>
-            </constants_presets>
         </theme>
         <theme path="theme-mobile/" name="Archetype Mobile - Square Outline" is_mobile="true" sprite_atlas="atlas/square-outline/main.atlas">
             <constants>
@@ -2324,7 +604,7 @@
                     <whitelist_value public_name="Allstars">backgrounds/Allstars.xml</whitelist_value>
                     <whitelist_value public_name="Default">backgrounds/Default.xml</whitelist_value>
                 </constant>
-                <constant name="arch-cursors" public_name="Mouse Cursors" type="STRING" default_value="cursors/Cursors-Black.xml">
+                <constant name="arch-cursors" public_name="Mouse Cursors" type="STRING" default_value="cursors/Cursors-Black-Alt.xml">
                     <whitelist_value public_name="Black">cursors/Cursors-Black.xml</whitelist_value>
                     <whitelist_value public_name="White">cursors/Cursors-White.xml</whitelist_value>
                     <whitelist_value public_name="Black Alt">cursors/Cursors-Black-Alt.xml</whitelist_value>
@@ -2350,8 +630,17 @@
                     <whitelist_value public_name="Left">counters/Counter-Left.xml</whitelist_value>
                     <whitelist_value public_name="Vartiou (needs Vartiou's counter-theme.png)">counters/Counter-Vartiou.xml</whitelist_value>
                 </constant>
-                <constant name="main-color" public_name="Main Color" type="COLOR" default_value="#42b9ff"/>
-                <constant name="sub-color" public_name="Sub Color" type="COLOR" default_value="#1c2328"/>
+                <constant name="arch-accent" public_name="Accent Color" type="STRING" default_value="accents/Custom.xml">
+                    <whitelist_value public_name="Custom (Main Color setting)">accents/Custom.xml</whitelist_value>
+                    <whitelist_value public_name="Blue">accents/Blue.xml</whitelist_value>
+                    <whitelist_value public_name="Red">accents/Red.xml</whitelist_value>
+                    <whitelist_value public_name="Green">accents/Green.xml</whitelist_value>
+                    <whitelist_value public_name="Yellow">accents/Yellow.xml</whitelist_value>
+                    <whitelist_value public_name="Purple">accents/Purple.xml</whitelist_value>
+                    <whitelist_value public_name="Pink">accents/Pink.xml</whitelist_value>
+                </constant>
+                <constant name="arch-main-color" public_name="Main Color" type="COLOR" default_value="#42b9ff"/>
+                <constant name="arch-sub-color" public_name="Sub Color" type="COLOR" default_value="#1c2328"/>
                 <constant name="button-color" public_name="Button Color" type="COLOR" default_value="#263238"/>
                 <constant name="accent-color" public_name="Accent Color" type="COLOR" default_value="#2d3b40"/>
                 <constant name="font-main-color" public_name="Text: Main" type="COLOR" default_value="#ffffff"/>
@@ -2381,230 +670,6 @@
                 <constant name="counter-font" public_name="Encounter Tracker: Text" type="COLOR" default_value="#f1f2f3"/>
                 <constant name="counter-font-border" public_name="Encounter Tracker: Text Outline" type="COLOR" default_value="#233031"/>
             </constants>
-            <constants_presets>
-                <constants_preset name="Blue (Default)">
-                    <constant name="arch-login-background">backgrounds/Unova.xml</constant>
-                    <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Sharp.xml</constant>
-                    <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
-                    <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
-                    <constant name="main-color">#42b9ff</constant>
-                    <constant name="sub-color">#1c2328</constant>
-                    <constant name="button-color">#263238</constant>
-                    <constant name="accent-color">#2d3b40</constant>
-                    <constant name="font-main-color">#ffffff</constant>
-                    <constant name="font-sub-color">#acb7b9</constant>
-                    <constant name="font-button-color">#84959b</constant>
-                    <constant name="font-disabled-color">#9984959b</constant>
-                    <constant name="hp-high-color">#82e026</constant>
-                    <constant name="hp-mid-color">#ecd031</constant>
-                    <constant name="hp-low-color">#dc2222</constant>
-                    <constant name="xp-color">#2eb2f8</constant>
-                    <constant name="friendship-color">#b61ae8</constant>
-                    <constant name="icon-color">#ffffff</constant>
-                    <constant name="water-background">#D91c2328</constant>
-                    <constant name="water-warning">#dc2222</constant>
-                    <constant name="berry-progress">#42b9ff</constant>
-                    <constant name="berry-progress-warning">#dc2222</constant>
-                    <constant name="berry-progress-disabled">#42FFFFFF</constant>
-                    <constant name="reshiram-color">#1b2526</constant>
-                    <constant name="reshiram-aura">#cb4e03</constant>
-                    <constant name="zekrom-color">#070b0b</constant>
-                    <constant name="zekrom-aura">#00a5c9</constant>
-                    <constant name="counter-ball-color">#42b9ff</constant>
-                    <constant name="counter-ball-outline">#ffffff</constant>
-                    <constant name="counter-min-max-button-color">#ffffff</constant>
-                    <constant name="counter-main-color">#42b9ff</constant>
-                    <constant name="counter-sub-color">#1c2328</constant>
-                    <constant name="counter-font">#f1f2f3</constant>
-                    <constant name="counter-font-border">#233031</constant>
-                </constants_preset>
-                <constants_preset name="Red">
-                    <constant name="arch-login-background">backgrounds/Unova.xml</constant>
-                    <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Sharp.xml</constant>
-                    <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
-                    <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
-                    <constant name="main-color">#df0d35</constant>
-                    <constant name="sub-color">#1c2328</constant>
-                    <constant name="button-color">#263238</constant>
-                    <constant name="accent-color">#2d3b40</constant>
-                    <constant name="font-main-color">#ffffff</constant>
-                    <constant name="font-sub-color">#acb7b9</constant>
-                    <constant name="font-button-color">#84959b</constant>
-                    <constant name="font-disabled-color">#9984959b</constant>
-                    <constant name="hp-high-color">#82e026</constant>
-                    <constant name="hp-mid-color">#ecd031</constant>
-                    <constant name="hp-low-color">#dc2222</constant>
-                    <constant name="xp-color">#2eb2f8</constant>
-                    <constant name="friendship-color">#b61ae8</constant>
-                    <constant name="icon-color">#ffffff</constant>
-                    <constant name="water-background">#D91c2328</constant>
-                    <constant name="water-warning">#dc2222</constant>
-                    <constant name="berry-progress">#42b9ff</constant>
-                    <constant name="berry-progress-warning">#dc2222</constant>
-                    <constant name="berry-progress-disabled">#42FFFFFF</constant>
-                    <constant name="reshiram-color">#1b2526</constant>
-                    <constant name="reshiram-aura">#cb4e03</constant>
-                    <constant name="zekrom-color">#070b0b</constant>
-                    <constant name="zekrom-aura">#00a5c9</constant>
-                    <constant name="counter-ball-color">#df0d35</constant>
-                    <constant name="counter-ball-outline">#ffffff</constant>
-                    <constant name="counter-min-max-button-color">#ffffff</constant>
-                    <constant name="counter-main-color">#42b9ff</constant>
-                    <constant name="counter-sub-color">#1c2328</constant>
-                    <constant name="counter-font">#f1f2f3</constant>
-                    <constant name="counter-font-border">#233031</constant>
-                </constants_preset>
-                <constants_preset name="Green">
-                    <constant name="arch-login-background">backgrounds/Unova.xml</constant>
-                    <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Sharp.xml</constant>
-                    <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
-                    <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
-                    <constant name="main-color">#82d40c</constant>
-                    <constant name="sub-color">#1c2328</constant>
-                    <constant name="button-color">#263238</constant>
-                    <constant name="accent-color">#2d3b40</constant>
-                    <constant name="font-main-color">#ffffff</constant>
-                    <constant name="font-sub-color">#acb7b9</constant>
-                    <constant name="font-button-color">#84959b</constant>
-                    <constant name="font-disabled-color">#9984959b</constant>
-                    <constant name="hp-high-color">#82e026</constant>
-                    <constant name="hp-mid-color">#ecd031</constant>
-                    <constant name="hp-low-color">#dc2222</constant>
-                    <constant name="xp-color">#2eb2f8</constant>
-                    <constant name="friendship-color">#b61ae8</constant>
-                    <constant name="icon-color">#ffffff</constant>
-                    <constant name="water-background">#D91c2328</constant>
-                    <constant name="water-warning">#dc2222</constant>
-                    <constant name="berry-progress">#42b9ff</constant>
-                    <constant name="berry-progress-warning">#dc2222</constant>
-                    <constant name="berry-progress-disabled">#42FFFFFF</constant>
-                    <constant name="reshiram-color">#1b2526</constant>
-                    <constant name="reshiram-aura">#cb4e03</constant>
-                    <constant name="zekrom-color">#070b0b</constant>
-                    <constant name="zekrom-aura">#00a5c9</constant>
-                    <constant name="counter-ball-color">#82d40c</constant>
-                    <constant name="counter-ball-outline">#ffffff</constant>
-                    <constant name="counter-min-max-button-color">#ffffff</constant>
-                    <constant name="counter-main-color">#42b9ff</constant>
-                    <constant name="counter-sub-color">#1c2328</constant>
-                    <constant name="counter-font">#f1f2f3</constant>
-                    <constant name="counter-font-border">#233031</constant>
-                </constants_preset>
-                <constants_preset name="Yellow">
-                    <constant name="arch-login-background">backgrounds/Unova.xml</constant>
-                    <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Sharp.xml</constant>
-                    <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
-                    <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
-                    <constant name="main-color">#f6c328</constant>
-                    <constant name="sub-color">#1c2328</constant>
-                    <constant name="button-color">#263238</constant>
-                    <constant name="accent-color">#2d3b40</constant>
-                    <constant name="font-main-color">#ffffff</constant>
-                    <constant name="font-sub-color">#acb7b9</constant>
-                    <constant name="font-button-color">#84959b</constant>
-                    <constant name="font-disabled-color">#9984959b</constant>
-                    <constant name="hp-high-color">#82e026</constant>
-                    <constant name="hp-mid-color">#ecd031</constant>
-                    <constant name="hp-low-color">#dc2222</constant>
-                    <constant name="xp-color">#2eb2f8</constant>
-                    <constant name="friendship-color">#b61ae8</constant>
-                    <constant name="icon-color">#ffffff</constant>
-                    <constant name="water-background">#D91c2328</constant>
-                    <constant name="water-warning">#dc2222</constant>
-                    <constant name="berry-progress">#42b9ff</constant>
-                    <constant name="berry-progress-warning">#dc2222</constant>
-                    <constant name="berry-progress-disabled">#42FFFFFF</constant>
-                    <constant name="reshiram-color">#1b2526</constant>
-                    <constant name="reshiram-aura">#cb4e03</constant>
-                    <constant name="zekrom-color">#070b0b</constant>
-                    <constant name="zekrom-aura">#00a5c9</constant>
-                    <constant name="counter-ball-color">#f6c328</constant>
-                    <constant name="counter-ball-outline">#ffffff</constant>
-                    <constant name="counter-min-max-button-color">#ffffff</constant>
-                    <constant name="counter-main-color">#42b9ff</constant>
-                    <constant name="counter-sub-color">#1c2328</constant>
-                    <constant name="counter-font">#f1f2f3</constant>
-                    <constant name="counter-font-border">#233031</constant>
-                </constants_preset>
-                <constants_preset name="Purple">
-                    <constant name="arch-login-background">backgrounds/Unova.xml</constant>
-                    <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Sharp.xml</constant>
-                    <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
-                    <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
-                    <constant name="main-color">#7757ad</constant>
-                    <constant name="sub-color">#1c2328</constant>
-                    <constant name="button-color">#263238</constant>
-                    <constant name="accent-color">#2d3b40</constant>
-                    <constant name="font-main-color">#ffffff</constant>
-                    <constant name="font-sub-color">#acb7b9</constant>
-                    <constant name="font-button-color">#84959b</constant>
-                    <constant name="font-disabled-color">#9984959b</constant>
-                    <constant name="hp-high-color">#82e026</constant>
-                    <constant name="hp-mid-color">#ecd031</constant>
-                    <constant name="hp-low-color">#dc2222</constant>
-                    <constant name="xp-color">#2eb2f8</constant>
-                    <constant name="friendship-color">#b61ae8</constant>
-                    <constant name="icon-color">#ffffff</constant>
-                    <constant name="water-background">#D91c2328</constant>
-                    <constant name="water-warning">#dc2222</constant>
-                    <constant name="berry-progress">#42b9ff</constant>
-                    <constant name="berry-progress-warning">#dc2222</constant>
-                    <constant name="berry-progress-disabled">#42FFFFFF</constant>
-                    <constant name="reshiram-color">#1b2526</constant>
-                    <constant name="reshiram-aura">#cb4e03</constant>
-                    <constant name="zekrom-color">#070b0b</constant>
-                    <constant name="zekrom-aura">#00a5c9</constant>
-                    <constant name="counter-ball-color">#7757ad</constant>
-                    <constant name="counter-ball-outline">#ffffff</constant>
-                    <constant name="counter-min-max-button-color">#ffffff</constant>
-                    <constant name="counter-main-color">#42b9ff</constant>
-                    <constant name="counter-sub-color">#1c2328</constant>
-                    <constant name="counter-font">#f1f2f3</constant>
-                    <constant name="counter-font-border">#233031</constant>
-                </constants_preset>
-                <constants_preset name="Pink">
-                    <constant name="arch-login-background">backgrounds/Unova.xml</constant>
-                    <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Sharp.xml</constant>
-                    <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
-                    <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
-                    <constant name="main-color">#ff527b</constant>
-                    <constant name="sub-color">#1c2328</constant>
-                    <constant name="button-color">#263238</constant>
-                    <constant name="accent-color">#2d3b40</constant>
-                    <constant name="font-main-color">#ffffff</constant>
-                    <constant name="font-sub-color">#acb7b9</constant>
-                    <constant name="font-button-color">#84959b</constant>
-                    <constant name="font-disabled-color">#9984959b</constant>
-                    <constant name="hp-high-color">#82e026</constant>
-                    <constant name="hp-mid-color">#ecd031</constant>
-                    <constant name="hp-low-color">#dc2222</constant>
-                    <constant name="xp-color">#2eb2f8</constant>
-                    <constant name="friendship-color">#b61ae8</constant>
-                    <constant name="icon-color">#ffffff</constant>
-                    <constant name="water-background">#D91c2328</constant>
-                    <constant name="water-warning">#dc2222</constant>
-                    <constant name="berry-progress">#42b9ff</constant>
-                    <constant name="berry-progress-warning">#dc2222</constant>
-                    <constant name="berry-progress-disabled">#42FFFFFF</constant>
-                    <constant name="reshiram-color">#1b2526</constant>
-                    <constant name="reshiram-aura">#cb4e03</constant>
-                    <constant name="zekrom-color">#070b0b</constant>
-                    <constant name="zekrom-aura">#00a5c9</constant>
-                    <constant name="counter-ball-color">#ff527b</constant>
-                    <constant name="counter-ball-outline">#ffffff</constant>
-                    <constant name="counter-min-max-button-color">#ffffff</constant>
-                    <constant name="counter-main-color">#42b9ff</constant>
-                    <constant name="counter-sub-color">#1c2328</constant>
-                    <constant name="counter-font">#f1f2f3</constant>
-                    <constant name="counter-font-border">#233031</constant>
-                </constants_preset>
-            </constants_presets>
         </theme>
         <theme path="theme-mobile/" name="Archetype Mobile - Game Icons" is_mobile="true">
             <constants>
@@ -2613,7 +678,7 @@
                     <whitelist_value public_name="Allstars">backgrounds/Allstars.xml</whitelist_value>
                     <whitelist_value public_name="Default">backgrounds/Default.xml</whitelist_value>
                 </constant>
-                <constant name="arch-cursors" public_name="Mouse Cursors" type="STRING" default_value="cursors/Cursors-Black.xml">
+                <constant name="arch-cursors" public_name="Mouse Cursors" type="STRING" default_value="cursors/Cursors-Black-Alt.xml">
                     <whitelist_value public_name="Black">cursors/Cursors-Black.xml</whitelist_value>
                     <whitelist_value public_name="White">cursors/Cursors-White.xml</whitelist_value>
                     <whitelist_value public_name="Black Alt">cursors/Cursors-Black-Alt.xml</whitelist_value>
@@ -2639,8 +704,17 @@
                     <whitelist_value public_name="Left">counters/Counter-Left.xml</whitelist_value>
                     <whitelist_value public_name="Vartiou (needs Vartiou's counter-theme.png)">counters/Counter-Vartiou.xml</whitelist_value>
                 </constant>
-                <constant name="main-color" public_name="Main Color" type="COLOR" default_value="#42b9ff"/>
-                <constant name="sub-color" public_name="Sub Color" type="COLOR" default_value="#1c2328"/>
+                <constant name="arch-accent" public_name="Accent Color" type="STRING" default_value="accents/Custom.xml">
+                    <whitelist_value public_name="Custom (Main Color setting)">accents/Custom.xml</whitelist_value>
+                    <whitelist_value public_name="Blue">accents/Blue.xml</whitelist_value>
+                    <whitelist_value public_name="Red">accents/Red.xml</whitelist_value>
+                    <whitelist_value public_name="Green">accents/Green.xml</whitelist_value>
+                    <whitelist_value public_name="Yellow">accents/Yellow.xml</whitelist_value>
+                    <whitelist_value public_name="Purple">accents/Purple.xml</whitelist_value>
+                    <whitelist_value public_name="Pink">accents/Pink.xml</whitelist_value>
+                </constant>
+                <constant name="arch-main-color" public_name="Main Color" type="COLOR" default_value="#42b9ff"/>
+                <constant name="arch-sub-color" public_name="Sub Color" type="COLOR" default_value="#1c2328"/>
                 <constant name="button-color" public_name="Button Color" type="COLOR" default_value="#263238"/>
                 <constant name="accent-color" public_name="Accent Color" type="COLOR" default_value="#2d3b40"/>
                 <constant name="font-main-color" public_name="Text: Main" type="COLOR" default_value="#ffffff"/>
@@ -2670,230 +744,6 @@
                 <constant name="counter-font" public_name="Encounter Tracker: Text" type="COLOR" default_value="#f1f2f3"/>
                 <constant name="counter-font-border" public_name="Encounter Tracker: Text Outline" type="COLOR" default_value="#233031"/>
             </constants>
-            <constants_presets>
-                <constants_preset name="Blue (Default)">
-                    <constant name="arch-login-background">backgrounds/Unova.xml</constant>
-                    <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Round.xml</constant>
-                    <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
-                    <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
-                    <constant name="main-color">#42b9ff</constant>
-                    <constant name="sub-color">#1c2328</constant>
-                    <constant name="button-color">#263238</constant>
-                    <constant name="accent-color">#2d3b40</constant>
-                    <constant name="font-main-color">#ffffff</constant>
-                    <constant name="font-sub-color">#acb7b9</constant>
-                    <constant name="font-button-color">#84959b</constant>
-                    <constant name="font-disabled-color">#9984959b</constant>
-                    <constant name="hp-high-color">#82e026</constant>
-                    <constant name="hp-mid-color">#ecd031</constant>
-                    <constant name="hp-low-color">#dc2222</constant>
-                    <constant name="xp-color">#2eb2f8</constant>
-                    <constant name="friendship-color">#b61ae8</constant>
-                    <constant name="icon-color">#ffffff</constant>
-                    <constant name="water-background">#D91c2328</constant>
-                    <constant name="water-warning">#dc2222</constant>
-                    <constant name="berry-progress">#42b9ff</constant>
-                    <constant name="berry-progress-warning">#dc2222</constant>
-                    <constant name="berry-progress-disabled">#42FFFFFF</constant>
-                    <constant name="reshiram-color">#1b2526</constant>
-                    <constant name="reshiram-aura">#cb4e03</constant>
-                    <constant name="zekrom-color">#070b0b</constant>
-                    <constant name="zekrom-aura">#00a5c9</constant>
-                    <constant name="counter-ball-color">#42b9ff</constant>
-                    <constant name="counter-ball-outline">#ffffff</constant>
-                    <constant name="counter-min-max-button-color">#ffffff</constant>
-                    <constant name="counter-main-color">#42b9ff</constant>
-                    <constant name="counter-sub-color">#1c2328</constant>
-                    <constant name="counter-font">#f1f2f3</constant>
-                    <constant name="counter-font-border">#233031</constant>
-                </constants_preset>
-                <constants_preset name="Red">
-                    <constant name="arch-login-background">backgrounds/Unova.xml</constant>
-                    <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Round.xml</constant>
-                    <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
-                    <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
-                    <constant name="main-color">#df0d35</constant>
-                    <constant name="sub-color">#1c2328</constant>
-                    <constant name="button-color">#263238</constant>
-                    <constant name="accent-color">#2d3b40</constant>
-                    <constant name="font-main-color">#ffffff</constant>
-                    <constant name="font-sub-color">#acb7b9</constant>
-                    <constant name="font-button-color">#84959b</constant>
-                    <constant name="font-disabled-color">#9984959b</constant>
-                    <constant name="hp-high-color">#82e026</constant>
-                    <constant name="hp-mid-color">#ecd031</constant>
-                    <constant name="hp-low-color">#dc2222</constant>
-                    <constant name="xp-color">#2eb2f8</constant>
-                    <constant name="friendship-color">#b61ae8</constant>
-                    <constant name="icon-color">#ffffff</constant>
-                    <constant name="water-background">#D91c2328</constant>
-                    <constant name="water-warning">#dc2222</constant>
-                    <constant name="berry-progress">#42b9ff</constant>
-                    <constant name="berry-progress-warning">#dc2222</constant>
-                    <constant name="berry-progress-disabled">#42FFFFFF</constant>
-                    <constant name="reshiram-color">#1b2526</constant>
-                    <constant name="reshiram-aura">#cb4e03</constant>
-                    <constant name="zekrom-color">#070b0b</constant>
-                    <constant name="zekrom-aura">#00a5c9</constant>
-                    <constant name="counter-ball-color">#df0d35</constant>
-                    <constant name="counter-ball-outline">#ffffff</constant>
-                    <constant name="counter-min-max-button-color">#ffffff</constant>
-                    <constant name="counter-main-color">#42b9ff</constant>
-                    <constant name="counter-sub-color">#1c2328</constant>
-                    <constant name="counter-font">#f1f2f3</constant>
-                    <constant name="counter-font-border">#233031</constant>
-                </constants_preset>
-                <constants_preset name="Green">
-                    <constant name="arch-login-background">backgrounds/Unova.xml</constant>
-                    <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Round.xml</constant>
-                    <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
-                    <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
-                    <constant name="main-color">#82d40c</constant>
-                    <constant name="sub-color">#1c2328</constant>
-                    <constant name="button-color">#263238</constant>
-                    <constant name="accent-color">#2d3b40</constant>
-                    <constant name="font-main-color">#ffffff</constant>
-                    <constant name="font-sub-color">#acb7b9</constant>
-                    <constant name="font-button-color">#84959b</constant>
-                    <constant name="font-disabled-color">#9984959b</constant>
-                    <constant name="hp-high-color">#82e026</constant>
-                    <constant name="hp-mid-color">#ecd031</constant>
-                    <constant name="hp-low-color">#dc2222</constant>
-                    <constant name="xp-color">#2eb2f8</constant>
-                    <constant name="friendship-color">#b61ae8</constant>
-                    <constant name="icon-color">#ffffff</constant>
-                    <constant name="water-background">#D91c2328</constant>
-                    <constant name="water-warning">#dc2222</constant>
-                    <constant name="berry-progress">#42b9ff</constant>
-                    <constant name="berry-progress-warning">#dc2222</constant>
-                    <constant name="berry-progress-disabled">#42FFFFFF</constant>
-                    <constant name="reshiram-color">#1b2526</constant>
-                    <constant name="reshiram-aura">#cb4e03</constant>
-                    <constant name="zekrom-color">#070b0b</constant>
-                    <constant name="zekrom-aura">#00a5c9</constant>
-                    <constant name="counter-ball-color">#82d40c</constant>
-                    <constant name="counter-ball-outline">#ffffff</constant>
-                    <constant name="counter-min-max-button-color">#ffffff</constant>
-                    <constant name="counter-main-color">#42b9ff</constant>
-                    <constant name="counter-sub-color">#1c2328</constant>
-                    <constant name="counter-font">#f1f2f3</constant>
-                    <constant name="counter-font-border">#233031</constant>
-                </constants_preset>
-                <constants_preset name="Yellow">
-                    <constant name="arch-login-background">backgrounds/Unova.xml</constant>
-                    <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Round.xml</constant>
-                    <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
-                    <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
-                    <constant name="main-color">#f6c328</constant>
-                    <constant name="sub-color">#1c2328</constant>
-                    <constant name="button-color">#263238</constant>
-                    <constant name="accent-color">#2d3b40</constant>
-                    <constant name="font-main-color">#ffffff</constant>
-                    <constant name="font-sub-color">#acb7b9</constant>
-                    <constant name="font-button-color">#84959b</constant>
-                    <constant name="font-disabled-color">#9984959b</constant>
-                    <constant name="hp-high-color">#82e026</constant>
-                    <constant name="hp-mid-color">#ecd031</constant>
-                    <constant name="hp-low-color">#dc2222</constant>
-                    <constant name="xp-color">#2eb2f8</constant>
-                    <constant name="friendship-color">#b61ae8</constant>
-                    <constant name="icon-color">#ffffff</constant>
-                    <constant name="water-background">#D91c2328</constant>
-                    <constant name="water-warning">#dc2222</constant>
-                    <constant name="berry-progress">#42b9ff</constant>
-                    <constant name="berry-progress-warning">#dc2222</constant>
-                    <constant name="berry-progress-disabled">#42FFFFFF</constant>
-                    <constant name="reshiram-color">#1b2526</constant>
-                    <constant name="reshiram-aura">#cb4e03</constant>
-                    <constant name="zekrom-color">#070b0b</constant>
-                    <constant name="zekrom-aura">#00a5c9</constant>
-                    <constant name="counter-ball-color">#f6c328</constant>
-                    <constant name="counter-ball-outline">#ffffff</constant>
-                    <constant name="counter-min-max-button-color">#ffffff</constant>
-                    <constant name="counter-main-color">#42b9ff</constant>
-                    <constant name="counter-sub-color">#1c2328</constant>
-                    <constant name="counter-font">#f1f2f3</constant>
-                    <constant name="counter-font-border">#233031</constant>
-                </constants_preset>
-                <constants_preset name="Purple">
-                    <constant name="arch-login-background">backgrounds/Unova.xml</constant>
-                    <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Round.xml</constant>
-                    <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
-                    <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
-                    <constant name="main-color">#7757ad</constant>
-                    <constant name="sub-color">#1c2328</constant>
-                    <constant name="button-color">#263238</constant>
-                    <constant name="accent-color">#2d3b40</constant>
-                    <constant name="font-main-color">#ffffff</constant>
-                    <constant name="font-sub-color">#acb7b9</constant>
-                    <constant name="font-button-color">#84959b</constant>
-                    <constant name="font-disabled-color">#9984959b</constant>
-                    <constant name="hp-high-color">#82e026</constant>
-                    <constant name="hp-mid-color">#ecd031</constant>
-                    <constant name="hp-low-color">#dc2222</constant>
-                    <constant name="xp-color">#2eb2f8</constant>
-                    <constant name="friendship-color">#b61ae8</constant>
-                    <constant name="icon-color">#ffffff</constant>
-                    <constant name="water-background">#D91c2328</constant>
-                    <constant name="water-warning">#dc2222</constant>
-                    <constant name="berry-progress">#42b9ff</constant>
-                    <constant name="berry-progress-warning">#dc2222</constant>
-                    <constant name="berry-progress-disabled">#42FFFFFF</constant>
-                    <constant name="reshiram-color">#1b2526</constant>
-                    <constant name="reshiram-aura">#cb4e03</constant>
-                    <constant name="zekrom-color">#070b0b</constant>
-                    <constant name="zekrom-aura">#00a5c9</constant>
-                    <constant name="counter-ball-color">#7757ad</constant>
-                    <constant name="counter-ball-outline">#ffffff</constant>
-                    <constant name="counter-min-max-button-color">#ffffff</constant>
-                    <constant name="counter-main-color">#42b9ff</constant>
-                    <constant name="counter-sub-color">#1c2328</constant>
-                    <constant name="counter-font">#f1f2f3</constant>
-                    <constant name="counter-font-border">#233031</constant>
-                </constants_preset>
-                <constants_preset name="Pink">
-                    <constant name="arch-login-background">backgrounds/Unova.xml</constant>
-                    <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Round.xml</constant>
-                    <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
-                    <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
-                    <constant name="main-color">#ff527b</constant>
-                    <constant name="sub-color">#1c2328</constant>
-                    <constant name="button-color">#263238</constant>
-                    <constant name="accent-color">#2d3b40</constant>
-                    <constant name="font-main-color">#ffffff</constant>
-                    <constant name="font-sub-color">#acb7b9</constant>
-                    <constant name="font-button-color">#84959b</constant>
-                    <constant name="font-disabled-color">#9984959b</constant>
-                    <constant name="hp-high-color">#82e026</constant>
-                    <constant name="hp-mid-color">#ecd031</constant>
-                    <constant name="hp-low-color">#dc2222</constant>
-                    <constant name="xp-color">#2eb2f8</constant>
-                    <constant name="friendship-color">#b61ae8</constant>
-                    <constant name="icon-color">#ffffff</constant>
-                    <constant name="water-background">#D91c2328</constant>
-                    <constant name="water-warning">#dc2222</constant>
-                    <constant name="berry-progress">#42b9ff</constant>
-                    <constant name="berry-progress-warning">#dc2222</constant>
-                    <constant name="berry-progress-disabled">#42FFFFFF</constant>
-                    <constant name="reshiram-color">#1b2526</constant>
-                    <constant name="reshiram-aura">#cb4e03</constant>
-                    <constant name="zekrom-color">#070b0b</constant>
-                    <constant name="zekrom-aura">#00a5c9</constant>
-                    <constant name="counter-ball-color">#ff527b</constant>
-                    <constant name="counter-ball-outline">#ffffff</constant>
-                    <constant name="counter-min-max-button-color">#ffffff</constant>
-                    <constant name="counter-main-color">#42b9ff</constant>
-                    <constant name="counter-sub-color">#1c2328</constant>
-                    <constant name="counter-font">#f1f2f3</constant>
-                    <constant name="counter-font-border">#233031</constant>
-                </constants_preset>
-            </constants_presets>
         </theme>
     </themes>
 </resource>
