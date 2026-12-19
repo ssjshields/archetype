@@ -23,7 +23,7 @@ Theme shape:
 1. Sharp.xml
 2. Round.xml
 
-Note: Move, type, and other sprite icons are distributed as separate Archetype icon overlay mods. Select one icon mod in Mod Management; no info.xml edit is required.
+Note: Move, type, and other sprite icons are chosen by picking an Archetype theme entry (Rounded, Rounded Outline, Square, Square Outline or Game Icons) in Settings -> Interface. No separate icon mod is needed.
 -->
 <include filename="shapes/Round.xml"/>
 

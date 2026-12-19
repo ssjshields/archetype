@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Archetype ships as one mod. Clone or unzip this folder into PokeMMO\data\mods\archetype. -->
+<!-- Icon styles are separate theme entries; each one points at its own icon atlas under atlas/. -->
+<!-- Rounded is the default style, so its entries are listed first. -->
+<resource name="Archetype Theme" version="2.0" description="Total PokeMMO visual overhaul including animations, icon styles and customizable options." author="nurver, realmadrid1809,&#10;AnonymousPoke, DucksAreBad,&#10;juanlatorre, Ryukotsuki, Cruzi" weblink="https://forums.pokemmo.com/index.php?/topic/149494-gui-archetype">
+    <themes theme_revision="12">
+        <!-- Desktop -->
+        <theme path="theme/" name="Archetype - Rounded" is_mobile="false" sprite_atlas="atlas/rounded/main.atlas"/>
+        <theme path="theme/" name="Archetype - Rounded Outline" is_mobile="false" sprite_atlas="atlas/rounded-outline/main.atlas"/>
+        <theme path="theme/" name="Archetype - Square" is_mobile="false" sprite_atlas="atlas/square/main.atlas"/>
+        <theme path="theme/" name="Archetype - Square Outline" is_mobile="false" sprite_atlas="atlas/square-outline/main.atlas"/>
+        <theme path="theme/" name="Archetype - Game Icons" is_mobile="false"/>
+        <!-- Mobile -->
+        <theme path="theme-mobile/" name="Archetype Mobile - Rounded" is_mobile="true" sprite_atlas="atlas/rounded/main.atlas"/>
+        <theme path="theme-mobile/" name="Archetype Mobile - Rounded Outline" is_mobile="true" sprite_atlas="atlas/rounded-outline/main.atlas"/>
+        <theme path="theme-mobile/" name="Archetype Mobile - Square" is_mobile="true" sprite_atlas="atlas/square/main.atlas"/>
+        <theme path="theme-mobile/" name="Archetype Mobile - Square Outline" is_mobile="true" sprite_atlas="atlas/square-outline/main.atlas"/>
+        <theme path="theme-mobile/" name="Archetype Mobile - Game Icons" is_mobile="true"/>
+    </themes>
+</resource>
