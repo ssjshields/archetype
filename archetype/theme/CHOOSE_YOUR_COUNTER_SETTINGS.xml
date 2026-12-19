@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?><themes>
+<!-- CHOOSE YOUR COUNTER: the Encounter Tracker style is a theme setting now (Theme Settings in the game). Its colors are settings too.
+Note: For Vartiou Counters, also place the "counter-theme.png" from Vartiou's zip mod "data\themes\default\res\" into Archetype's "theme\res\counter\vartiou\" -->
+<include filename="arch-counter"/>
+</themes>

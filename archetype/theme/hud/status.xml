@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<themes>
+  <images>
+    <alias name="arch.counter.other" ref="ui.icon.others.22" tint="#FFFFFF"/>
+    <composed name="arch.info">
+      <alias ref="alert-background-fade" inset="-7,-11,-6,-42"/>
+      <alias ref="arch.left" inset="-7,-12,-6,0"/>
+    </composed>
+    <alias name="arch.money" ref="Money-Alert-Icon" tint="icon-color"/>
+    <alias name="arch.pin" ref="ui.icon.pin.10" tint="main-color"/>
+    <alias name="arch.vip" ref="Donator-Alert-Icon" tint="icon-color"/>
+    <select name="arch.counter.button">
+      <alias ref="arch.lit" if="hover | cursor | open | pressed | keyboardFocus"/>
+      <alias ref="ui-button.default"/>
+    </select>
+    <alias name="arch.counter.expand" ref="ui.icon.expand.12" tint="counter-min-max-button-color"/>
+    <alias name="arch.counter.close" ref="ui.icon.close.12" tint="counter-min-max-button-color"/>
+    <alias name="arch.counter.up" ref="ui.icon.chevron-up.12" tint="counter-min-max-button-color"/>
+    <alias name="arch.counter.down" ref="ui.icon.chevron-down.12" tint="counter-min-max-button-color"/>
+    <alias name="arch.counter.pill.up" ref="ui.icon.chevron-up.10" tint="counter-min-max-button-color"/>
+    <alias name="arch.counter.pill.down" ref="ui.icon.chevron-down.10" tint="counter-min-max-button-color"/>
+    <alias name="arch.counter.row" ref="ui-inputbox.background" inset="1,0"/>
+    <!-- A small share can be narrower than the standard button corners. -->
+    <composed name="arch.counter.meter" inset="2,1">
+      <alias ref="Gradient-Pure" tint="counter-main-color"/>
+      <alias ref="hud-encounter-species.flash" if="flash"/>
+    </composed>
+    <select name="arch.name">
+      <alias ref="Sub-Color-Pure-Edge" if="pill"/>
+    </select>
+  </images>
+  <theme name="hud-info" ref="hud-info" overwrite="true">
+    <param name="background"><image>arch.info</image></param>
+    <param name="rowGap"><int>4</int></param>
+    <param name="moneyGap"><int>5</int></param>
+  </theme>
+  <theme name="hud-encounter-panel" ref="hud-encounter-panel" overwrite="true">
+    <param name="background"><image>arch.counter.frame</image></param>
+    <param name="shadowImage"><image>none</image></param>
+    <param name="fillImage"><image>none</image></param>
+    <param name="edgeImage"><image>none</image></param>
+    <param name="awakeOpacity"><float>1.0</float></param>
+    <param name="restOpacity"><float>1.0</float></param>
+    <theme name="face" ref="face">
+      <theme name="icon" ref="icon">
+        <param name="image"><image>arch.counter.icon</image></param>
+      </theme>
+      <theme name="title" ref="title">
+        <param name="font"><font>alphabeta-border-enc</font></param>
+      </theme>
+    </theme>
+    <theme name="body" ref="body">
+      <theme name="pill" ref="pill">
+        <param name="background"><image>arch.counter.button</image></param>
+        <theme name="label" ref="label">
+          <param name="font"><font>title-font</font></param>
+        </theme>
+        <theme name="up" ref="up">
+          <param name="background"><image>arch.counter.pill.up</image></param>
+        </theme>
+        <theme name="down" ref="down">
+          <param name="background"><image>arch.counter.pill.down</image></param>
+        </theme>
+      </theme>
+    </theme>
+    <theme name="open" ref="open">
+      <param name="background"><image>arch.counter.button</image></param>
+      <theme name="icon" ref="icon">
+        <param name="image"><image>arch.counter.expand</image></param>
+        <param name="shadowColor"><color>#00000000</color></param>
+      </theme>
+    </theme>
+    <theme name="close" ref="close">
+      <param name="background"><image>arch.counter.button</image></param>
+      <theme name="icon" ref="icon">
+        <param name="image"><image>arch.counter.close</image></param>
+        <param name="shadowColor"><color>#00000000</color></param>
+      </theme>
+    </theme>
+    <theme name="fold" ref="fold">
+      <param name="background"><image>arch.counter.button</image></param>
+      <theme name="up" ref="up">
+        <param name="background"><image>arch.counter.up</image></param>
+      </theme>
+      <theme name="down" ref="down">
+        <param name="background"><image>arch.counter.down</image></param>
+      </theme>
+    </theme>
+  </theme>
+  <theme name="hud-encounter-species" ref="hud-encounter-species" overwrite="true">
+    <param name="background"><image>arch.counter.row</image></param>
+    <theme name="other" ref="other">
+      <param name="image"><image>arch.counter.other</image></param>
+    </theme>
+    <theme name="pin" ref="pin">
+      <param name="image"><image>arch.pin</image></param>
+    </theme>
+    <theme name="share" ref="share">
+      <param name="background"><image>arch.counter.meter</image></param>
+    </theme>
+    <theme name="name" ref="name">
+      <param name="font"><font>alphabeta-border-enc</font></param>
+    </theme>
+    <theme name="label" ref="label">
+      <param name="font"><font>alphabeta-border-enc</font></param>
+    </theme>
+  </theme>
+  <theme name="hud-nameplate" ref="hud-nameplate" overwrite="true">
+    <param name="background"><image>arch.name</image></param>
+  </theme>
+  <theme name="hud-chat-bubble" ref="hud-chat-bubble" overwrite="true">
+    <param name="background"><image>chat-bubble.background</image></param>
+  </theme>
+  <theme name="hud-chat-bubble-sender" ref="hud-chat-bubble-sender" overwrite="true">
+    <param name="font"><font>alphabeta-border-HUD</font></param>
+  </theme>
+  <theme name="hud-chat-bubble-text" ref="hud-chat-bubble-text" overwrite="true">
+    <param name="font"><font>chat-default</font></param>
+  </theme>
+</themes>

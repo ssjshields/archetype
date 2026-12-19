@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<themes>
+	<!-- Mobile-only overrides. Loaded last by theme-mobile/theme.xml, so anything here wins on mobile only. -->
+	<!-- Desktop is not affected by this file. -->
+</themes>

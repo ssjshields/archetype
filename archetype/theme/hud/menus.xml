@@ -1,0 +1,488 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<themes>
+  <images>
+    <grid name="arch.dock.heading" weightsX="1" weightsY="1,0" inset="0,6,1,6">
+      <alias ref="none"/>
+      <alias ref="Pure-Bottom-Edge-2px" tint="main-color" sizeOverwriteV="2"/>
+    </grid>
+    <alias name="arch.menu.rule" ref="Fade-Right" tint="main-color" inset="3,6,3,6"/>
+    <!-- Original Archetype popup buttons, including controller focus states. -->
+    <select name="arch.popup.button">
+      <alias ref="arch.lit" if="!disabled + !dimmed + (hover | keyHighlight | pressed | picked | open | keyboardFocus)"/>
+      <alias ref="ui-button.default"/>
+    </select>
+    <composed name="arch.warning.focus">
+      <alias ref="ui-button.default"/>
+      <alias ref="Pure-Edge" tint="#30FC6A78" inset="2"/>
+      <alias ref="Pure-Bottom-Edge-2px" tint="#FC6A78" inset="1"/>
+    </composed>
+    <select name="arch.danger">
+      <alias ref="arch.warning.focus" if="hover | keyHighlight | pressed | picked"/>
+      <alias ref="ui-button.default"/>
+    </select>
+  </images>
+  <theme name="hud-info-tip" ref="hud-info-tip" overwrite="true">
+    <param name="background"><image>arch.tip</image></param>
+  </theme>
+  <theme name="hud-dock-label" ref="hud-dock-label" overwrite="true">
+    <param name="background"><image>arch.tip</image></param>
+  </theme>
+  <theme name="hud-hotbar-tip" ref="hud-hotbar-tip" overwrite="true">
+    <param name="background"><image>arch.tip</image></param>
+  </theme>
+  <theme name="hud-party-bar-tip" ref="hud-party-bar-tip" overwrite="true">
+    <theme name="label" ref="label">
+      <param name="font"><font>tooltip-font</font></param>
+    </theme>
+    <param name="background"><image>arch.tip</image></param>
+  </theme>
+  <theme name="hud-party-bar-tip-column" ref="hud-party-bar-tip" overwrite="true">
+    <param name="gap"><int>8</int></param>
+  </theme>
+  <theme name="hud-buff-tip" ref="hud-buff-tip" overwrite="true">
+    <param name="background"><image>arch.tip</image></param>
+  </theme>
+  <theme name="hud-buff-handle-tip" ref="hud-buff-handle-tip" overwrite="true">
+    <theme name="label" ref="label">
+      <param name="font"><font>tooltip-font</font></param>
+    </theme>
+    <param name="background"><image>arch.tip</image></param>
+  </theme>
+  <theme name="hud-dock-egg" ref="hud-dock-egg" overwrite="true">
+    <param name="background"><image>arch.popup</image></param>
+  </theme>
+  <theme name="hud-dock-menu" ref="hud-dock-menu" overwrite="true">
+    <param name="background"><image>ui-popup.background</image></param>
+    <theme name="scrollpane" ref="scrollpane">
+      <theme name="base-menu-header" ref="base-menu-header">
+        <param name="background"><image>arch.dock.heading</image></param>
+        <!-- Mute only the lettering so the divider receives the full theme color. -->
+        <param name="tint"><select><color>ui.color.white@100</color></select></param>
+        <param name="font"><font>hud.font.caps10-muted</font></param>
+        <param name="textAlignment"><enum type="alignment">CENTER</enum></param>
+      </theme>
+    </theme>
+  </theme>
+  <theme name="hud-dock-submenu" ref="hud-dock-submenu" overwrite="true">
+    <param name="background"><image>ui-popup.background</image></param>
+    <theme name="scrollpane" ref="scrollpane">
+      <theme name="base-menu-header" ref="base-menu-header">
+        <param name="background"><image>arch.dock.heading</image></param>
+        <!-- Mute only the lettering so the divider receives the full theme color. -->
+        <param name="tint"><select><color>ui.color.white@100</color></select></param>
+        <param name="font"><font>hud.font.caps10-muted</font></param>
+        <param name="textAlignment"><enum type="alignment">CENTER</enum></param>
+      </theme>
+    </theme>
+  </theme>
+  <theme name="hud-encounter-menu" ref="hud-encounter-menu" overwrite="true">
+    <param name="background"><image>ui-popup.background</image></param>
+  </theme>
+  <theme name="hud-player-menu" ref="hud-player-menu" overwrite="true">
+    <param name="background"><image>ui-popup.background</image></param>
+    <theme name="base-menu-header" ref="base-menu-header">
+      <param name="background"><image>arch.dock.heading</image></param>
+      <param name="tint"><select><color>ui.color.white@100</color></select></param>
+      <param name="font"><font>hud.font.caps10-muted</font></param>
+      <param name="textAlignment"><enum type="alignment">CENTER</enum></param>
+    </theme>
+  </theme>
+  <theme name="hud-player-menu-submenu" ref="hud-player-menu-submenu" overwrite="true">
+    <param name="background"><image>ui-popup.background</image></param>
+    <theme name="base-menu-header" ref="base-menu-header">
+      <param name="background"><image>arch.dock.heading</image></param>
+      <param name="tint"><select><color>ui.color.white@100</color></select></param>
+      <param name="font"><font>hud.font.caps10-muted</font></param>
+      <param name="textAlignment"><enum type="alignment">CENTER</enum></param>
+    </theme>
+    <theme name="scrollpane" ref="scrollpane">
+    <theme name="base-menu-header" ref="base-menu-header">
+      <param name="background"><image>arch.dock.heading</image></param>
+      <param name="tint"><select><color>ui.color.white@100</color></select></param>
+      <param name="font"><font>hud.font.caps10-muted</font></param>
+      <param name="textAlignment"><enum type="alignment">CENTER</enum></param>
+    </theme>
+    </theme>
+  </theme>
+  <theme name="hud-group-menu" ref="hud-group-menu" overwrite="true">
+    <param name="background"><image>ui-popup.background</image></param>
+  </theme>
+  <!-- Share the dock submenu header while retaining the Escape menu placement. -->
+  <theme name="hud-esc-follower-menu" ref="hud-dock-submenu" overwrite="true">
+    <param name="maxWidth"><int>208</int></param>
+    <param name="alignOffset"><int>-38</int></param>
+  </theme>
+  <theme name="hud-goal-card" ref="hud-goal-card" overwrite="true">
+    <param name="background"><image>arch.popup</image></param>
+  </theme>
+  <theme name="hud-hints" ref="hud-hints" overwrite="true">
+    <theme name="plate" ref="plate">
+      <param name="background"><image>arch.tip</image></param>
+    </theme>
+    <theme name="key" ref="key">
+      <param name="background"><image>ui-button.default</image></param>
+    </theme>
+  </theme>
+  <theme name="hud-esc-panel" ref="hud-esc-panel" overwrite="true">
+    <param name="columnGap"><int>12</int></param>
+    <param name="background"><image>Menu-HUD</image></param>
+  </theme>
+  <theme name="hud-esc-divider" ref="hud-esc-divider" overwrite="true">
+    <param name="background"><image>Main-Color-Pure</image></param>
+  </theme>
+  <theme name="hud-esc-vip-icon" ref="hud-esc-vip-icon" overwrite="true">
+    <param name="image"><image>arch.vip</image></param>
+  </theme>
+  <theme name="hud-esc-settings" ref="hud-esc-settings" overwrite="true">
+    <param name="background"><image>arch.button</image></param>
+  </theme>
+  <theme name="hud-esc-return" ref="hud-esc-return" overwrite="true">
+    <param name="background"><image>arch.lit</image></param>
+  </theme>
+  <theme name="hud-confirm-panel" ref="hud-confirm-panel" overwrite="true">
+    <param name="background"><image>Menu-HUD</image></param>
+  </theme>
+  <theme name="hud-confirm-tile" ref="hud-confirm-tile" overwrite="true">
+    <param name="background"><image>ui-button.default</image></param>
+  </theme>
+  <theme name="hud-confirm-no" ref="hud-confirm-no" overwrite="true">
+    <param name="background"><image>arch.button</image></param>
+  </theme>
+  <theme name="hud-confirm-no-large" ref="hud-confirm-no-large" overwrite="true">
+    <param name="background"><image>arch.button</image></param>
+  </theme>
+  <theme name="hud-esc-row" ref="hud-esc-row" overwrite="true">
+    <theme name="value" ref="value">
+      <param name="tint"><select>
+        <color if="disabled | dimmed">ui.color.dim@35</color>
+        <color if="hover | keyHighlight | pressed | picked | open | keyboardFocus">ui.color.white@100</color>
+        <color>ui.color.dim@100</color>
+      </select></param>
+    </theme>
+    <theme name="key" ref="key">
+      <param name="tint"><select>
+        <color if="disabled | dimmed">ui.color.muted@35</color>
+        <color if="hover | keyHighlight | pressed | picked | open | keyboardFocus">ui.color.white@100</color>
+        <color>ui.color.muted@100</color>
+      </select></param>
+    </theme>
+    <param name="endGap"><int>5</int></param>
+    <param name="border"><border>7,0</border></param>
+    <theme name="text" ref="text">
+      <param name="font"><font>title-font</font></param>
+      <param name="autoFitMinScale"><float>0.85</float></param>
+    </theme>
+    <theme name="chip" ref="chip">
+      <param name="background"><image>arch.key</image></param>
+      <param name="font"><font>alphabeta-border-HUD</font></param>
+    </theme>
+    <param name="background"><image>arch.button</image></param>
+  </theme>
+  <theme name="hud-esc-row-quiet" ref="hud-esc-row" overwrite="true"/>
+  <theme name="hud-esc-row-event" ref="hud-esc-row-event" overwrite="true">
+    <theme name="value" ref="value">
+      <param name="tint"><select>
+        <color if="disabled | dimmed">ui.color.dim@35</color>
+        <color if="hover | keyHighlight | pressed | picked | open | keyboardFocus">ui.color.white@100</color>
+        <color>ui.color.dim@100</color>
+      </select></param>
+    </theme>
+    <theme name="key" ref="key">
+      <param name="tint"><select>
+        <color if="disabled | dimmed">ui.color.muted@35</color>
+        <color if="hover | keyHighlight | pressed | picked | open | keyboardFocus">ui.color.white@100</color>
+        <color>ui.color.muted@100</color>
+      </select></param>
+    </theme>
+    <param name="endGap"><int>5</int></param>
+    <param name="border"><border>7,0</border></param>
+    <theme name="text" ref="text">
+      <param name="font"><font>title-font</font></param>
+      <param name="autoFitMinScale"><float>0.85</float></param>
+    </theme>
+    <param name="background"><image>arch.button</image></param>
+  </theme>
+  <theme name="hud-esc-row-member" ref="hud-esc-row-member" overwrite="true">
+    <theme name="text" ref="text">
+      <param name="font"><font>pb-dark-highlight-button</font></param>
+    </theme>
+    <theme name="value" ref="value">
+      <param name="font"><font>alphabeta-border-HUD</font></param>
+      <param name="tint"><select>
+        <color if="disabled | dimmed">ui.color.dim@35</color>
+        <color if="hover | keyHighlight | pressed | picked | open | keyboardFocus">ui.color.white@100</color>
+        <color>ui.color.dim@100</color>
+      </select></param>
+    </theme>
+    <param name="background"><image>arch.button</image></param>
+  </theme>
+  <theme name="hud-esc-row-unsummon" ref="hud-esc-row-unsummon" overwrite="true">
+    <theme name="text" ref="text">
+      <param name="font"><font>pb-dark-highlight-button</font></param>
+    </theme>
+    <param name="background"><image>arch.button</image></param>
+  </theme>
+  <theme name="hud-confirm-icon" ref="hud-confirm-icon" overwrite="true">
+    <param name="tint"><select><color>main-color</color></select></param>
+  </theme>
+  <theme name="hud-confirm-icon-danger" ref="hud-confirm-icon" overwrite="true"/>
+  <theme name="hud-confirm-yes" ref="hud-confirm-no" overwrite="true"/>
+  <theme name="hud-confirm-yes-large" ref="hud-confirm-no-large" overwrite="true"/>
+  <theme name="hud-confirm-yes-danger" ref="hud-confirm-no" overwrite="true"/>
+  <theme name="hud-confirm-yes-danger-large" ref="hud-confirm-no-large" overwrite="true"/>
+  <theme name="hud-confirm-key-yes" ref="hud-key-edge" overwrite="true"/>
+  <theme name="hud-confirm-key-yes-danger" ref="hud-key-edge" overwrite="true"/>
+  <theme name="hud-esc-row-danger" ref="hud-esc-row" overwrite="true"/>
+  <theme name="hud-menu-divider" ref="hud-menu-divider" overwrite="true">
+    <param name="background"><image>arch.menu.rule</image></param>
+  </theme>
+  <theme name="hud-menu-row" ref="hud-menu-row" overwrite="true">
+    <theme name="text" ref="text">
+      <param name="font"><font>pb-dark-highlight-button</font></param>
+    </theme>
+    <param name="background"><image>arch.popup.button</image></param>
+  </theme>
+  <theme name="hud-party-divider" ref="hud-party-divider" overwrite="true">
+    <param name="background"><image>arch.party.menu-rule</image></param>
+  </theme>
+  <theme name="hud-party-row" ref="hud-party-row" overwrite="true">
+    <theme name="text" ref="text">
+      <param name="font"><font>tooltip-font</font></param>
+    </theme>
+    <param name="background"><image>arch.party.action</image></param>
+  </theme>
+  <theme name="hud-party-row-bare" ref="hud-party-row-bare" overwrite="true">
+    <theme name="text" ref="text">
+      <param name="font"><font>tooltip-font</font></param>
+    </theme>
+    <param name="background"><image>arch.popup.button</image></param>
+  </theme>
+  <theme name="hud-party-row-box" ref="hud-party-row-box" overwrite="true">
+    <!-- Center the 18 px checkbox in the 24 px well while keeping the label aligned. -->
+    <param name="border"><border>0,7,0,8</border></param>
+    <param name="leadGap"><int>8</int></param>
+    <theme name="text" ref="text">
+      <param name="font"><font>tooltip-font</font></param>
+    </theme>
+    <param name="background"><image>arch.party.filter</image></param>
+  </theme>
+  <theme name="hud-party-row-more" ref="hud-party-row-more" overwrite="true">
+    <theme name="text" ref="text">
+      <param name="font"><font>tooltip-font</font></param>
+    </theme>
+    <param name="background"><image>arch.party.action</image></param>
+  </theme>
+  <theme name="hud-party-row-field" ref="hud-party-row-field" overwrite="true">
+    <theme name="text" ref="text">
+      <param name="font"><font>tooltip-font</font></param>
+    </theme>
+    <param name="background"><image>arch.party.action</image></param>
+  </theme>
+  <theme name="hud-dock-row" ref="hud-dock-row" overwrite="true">
+    <theme name="value" ref="value">
+      <param name="font"><font>alphabeta-border-HUD</font></param>
+      <param name="tint"><select transition="motion.menuHover">
+        <color if="disabled | dimmed">ui.color.dim@35</color>
+        <color if="hover | keyHighlight | pressed | picked | open | keyboardFocus">ui.color.white@100</color>
+        <color>ui.color.dim@100</color>
+      </select></param>
+    </theme>
+    <theme name="chip" ref="chip">
+      <param name="background"><image>arch.key</image></param>
+      <param name="font"><font>alphabeta-border-HUD</font></param>
+    </theme>
+    <theme name="text" ref="text">
+      <param name="font"><font>dock-menu-label</font></param>
+    </theme>
+    <param name="background"><image>arch.popup.button</image></param>
+  </theme>
+  <theme name="hud-dock-row-quiet" ref="hud-dock-row" overwrite="true"/>
+  <theme name="hud-dock-row-event" ref="hud-dock-row-event" overwrite="true">
+    <theme name="text" ref="text">
+      <param name="font"><font>pb-dark-highlight-button</font></param>
+    </theme>
+    <param name="background"><image>arch.popup.button</image></param>
+  </theme>
+  <theme name="hud-dock-row-member" ref="hud-dock-row-member" overwrite="true">
+    <theme name="value" ref="value">
+      <param name="font"><font>alphabeta-border-HUD</font></param>
+      <param name="tint"><select transition="motion.menuHover">
+        <color if="disabled | dimmed">ui.color.dim@35</color>
+        <color if="hover | keyHighlight | pressed | picked | open | keyboardFocus">ui.color.white@100</color>
+        <color>ui.color.dim@100</color>
+      </select></param>
+    </theme>
+    <theme name="text" ref="text">
+      <param name="font"><font>dock-menu-label</font></param>
+    </theme>
+    <param name="background"><image>arch.popup.button</image></param>
+  </theme>
+  <theme name="hud-group-menu-row" ref="hud-group-menu-row" overwrite="true">
+    <theme name="text" ref="text">
+      <param name="font"><font>pb-dark-highlight-button</font></param>
+    </theme>
+    <param name="background"><image>arch.popup.button</image></param>
+  </theme>
+  <theme name="hud-group-menu-row-box-off" ref="hud-group-menu-row-box-off" overwrite="true">
+    <theme name="text" ref="text">
+      <param name="font"><font>pb-dark-highlight-button</font></param>
+    </theme>
+    <param name="background"><image>arch.popup.button</image></param>
+  </theme>
+  <theme name="hud-group-menu-row-box-on" ref="hud-group-menu-row-box-on" overwrite="true">
+    <theme name="text" ref="text">
+      <param name="font"><font>pb-dark-highlight-button</font></param>
+    </theme>
+    <param name="background"><image>arch.popup.button</image></param>
+  </theme>
+  <theme name="hud-player-menu-row" ref="hud-player-menu-row" overwrite="true">
+    <theme name="text" ref="text">
+      <param name="font"><font>pb-dark-highlight-button</font></param>
+    </theme>
+    <param name="background"><image>arch.popup.button</image></param>
+  </theme>
+  <theme name="hud-player-menu-row-bare" ref="hud-player-menu-row-bare" overwrite="true">
+    <theme name="text" ref="text">
+      <param name="font"><font>pb-dark-highlight-button</font></param>
+    </theme>
+    <param name="background"><image>arch.popup.button</image></param>
+  </theme>
+  <theme name="hud-player-menu-row-player" ref="hud-player-menu-row-player" overwrite="true">
+    <theme name="text" ref="text">
+      <param name="font"><font>pb-dark-highlight-button</font></param>
+    </theme>
+    <param name="background"><image>arch.popup.button</image></param>
+  </theme>
+  <theme name="hud-player-menu-row-follower" ref="hud-player-menu-row-follower" overwrite="true">
+    <theme name="text" ref="text">
+      <param name="font"><font>pb-dark-highlight-button</font></param>
+    </theme>
+    <param name="background"><image>arch.popup.button</image></param>
+  </theme>
+  <theme name="hud-player-menu-row-submenu" ref="hud-player-menu-row-submenu" overwrite="true">
+    <theme name="text" ref="text">
+      <param name="font"><font>pb-dark-highlight-button</font></param>
+    </theme>
+    <param name="background"><image>arch.popup.button</image></param>
+  </theme>
+  <theme name="hud-player-menu-row-follower-submenu" ref="hud-player-menu-row-follower-submenu" overwrite="true">
+    <theme name="text" ref="text">
+      <param name="font"><font>pb-dark-highlight-button</font></param>
+    </theme>
+    <param name="background"><image>arch.popup.button</image></param>
+  </theme>
+  <theme name="hud-encounter-row" ref="hud-encounter-row" overwrite="true">
+    <theme name="text" ref="text">
+      <param name="font"><font>pb-dark-highlight-button</font></param>
+    </theme>
+    <param name="background"><image>arch.popup.button</image></param>
+  </theme>
+  <theme name="hud-encounter-row-checked" ref="hud-encounter-row-checked" overwrite="true">
+    <theme name="text" ref="text">
+      <param name="font"><font>pb-dark-highlight-button</font></param>
+    </theme>
+    <param name="background"><image>arch.popup.button</image></param>
+  </theme>
+  <theme name="hud-encounter-row-box-off" ref="hud-encounter-row-box-off" overwrite="true">
+    <theme name="text" ref="text">
+      <param name="font"><font>pb-dark-highlight-button</font></param>
+    </theme>
+    <param name="background"><image>arch.popup.button</image></param>
+  </theme>
+  <theme name="hud-encounter-row-box-on" ref="hud-encounter-row-box-on" overwrite="true">
+    <theme name="text" ref="text">
+      <param name="font"><font>pb-dark-highlight-button</font></param>
+    </theme>
+    <param name="background"><image>arch.popup.button</image></param>
+  </theme>
+  <theme name="hud-encounter-row-trip" ref="hud-encounter-row-trip" overwrite="true">
+    <theme name="text" ref="text">
+      <param name="font"><font>pb-dark-highlight-button</font></param>
+    </theme>
+    <param name="background"><image>arch.popup.button</image></param>
+  </theme>
+  <theme name="hud-esc-caption" ref="hud-esc-caption" overwrite="true">
+    <param name="font"><font>alphabeta-border-HUD</font></param>
+  </theme>
+  <theme name="hud-esc-place-name" ref="hud-esc-place-name" overwrite="true">
+    <param name="font"><font>alphabeta-border-overworld</font></param>
+  </theme>
+  <theme name="hud-dock-egg-cell" ref="hud-dock-egg-cell" overwrite="true">
+    <param name="background"><image>ui-button.default</image></param>
+  </theme>
+  <theme name="hud-dock-egg-key" ref="hud-dock-egg-key" overwrite="true">
+    <param name="background"><image>arch.key</image></param>
+    <param name="font"><font>alphabeta-border-HUD</font></param>
+  </theme>
+  <theme name="hud-dock-label-key" ref="hud-dock-label-key" overwrite="true">
+    <param name="background"><image>arch.key</image></param>
+    <param name="font"><font>alphabeta-border-HUD</font></param>
+  </theme>
+  <theme name="hud-hotbar-tip-key" ref="hud-hotbar-tip-key" overwrite="true">
+    <param name="background"><image>arch.key</image></param>
+    <param name="font"><font>alphabeta-border-HUD</font></param>
+  </theme>
+  <theme name="hud-dock-egg-title" ref="hud-dock-egg-title" overwrite="true">
+    <param name="font"><font>title-font</font></param>
+  </theme>
+  <theme name="hud-dock-label-name" ref="hud-dock-label-name" overwrite="true">
+    <param name="font"><font>title-font</font></param>
+  </theme>
+  <theme name="hud-dock-egg-count" ref="hud-dock-egg-count" overwrite="true">
+    <param name="font"><font>tooltip-font</font></param>
+  </theme>
+  <theme name="hud-hotbar-tip-note" ref="hud-hotbar-tip-note" overwrite="true">
+    <param name="font"><font>tooltip-font</font></param>
+  </theme>
+  <theme name="hud-dock-egg-hint" ref="hud-dock-egg-hint" overwrite="true">
+    <param name="font"><font>tooltip-font</font></param>
+  </theme>
+  <theme name="hud-buff-tip-time" ref="hud-buff-tip-time" overwrite="true">
+    <param name="font"><font>tooltip-font</font></param>
+  </theme>
+  <theme name="hud-info-tip-head" ref="hud-info-tip-head" overwrite="true">
+    <theme name="title" ref="title">
+      <param name="font"><font>title-font</font></param>
+    </theme>
+    <theme name="sub" ref="sub">
+      <param name="font"><font>pb-dark</font></param>
+    </theme>
+  </theme>
+  <theme name="hud-hotbar-tip-column" ref="hud-hotbar-tip-column" overwrite="true">
+    <param name="background"><image>arch.tip</image></param>
+  </theme>
+  <theme name="hud-party-row-cancel" ref="hud-party-row-cancel" overwrite="true">
+    <param name="background"><image>arch.row</image></param>
+  </theme>
+  <theme name="hud-party-row-reorder" ref="hud-party-row-reorder" overwrite="true">
+    <theme name="text" ref="text">
+      <param name="font"><font>pb-dark-highlight-button</font></param>
+    </theme>
+    <param name="background"><image>arch.popup.button</image></param>
+  </theme>
+  <theme name="hud-party-row-radio" ref="hud-party-row-radio" overwrite="true">
+    <theme name="text" ref="text">
+      <param name="font"><font>pb-dark-highlight-button</font></param>
+    </theme>
+    <param name="background"><image>arch.popup.button</image></param>
+  </theme>
+  <theme name="hud-group-menu-row-danger" ref="hud-group-menu-row-danger" overwrite="true">
+    <param name="background"><image>arch.danger</image></param>
+  </theme>
+  <theme name="hud-dock-row-danger" ref="hud-dock-row" overwrite="true"/>
+  <theme name="hud-party-row-radio-on" ref="hud-party-row-radio-on" overwrite="true">
+    <param name="background"><image>arch.row</image></param>
+  </theme>
+  <theme name="hud-party-row-chip" ref="hud-party-row-chip" overwrite="true">
+    <theme name="text" ref="text">
+      <param name="font"><font>pb-dark-highlight-button</font></param>
+    </theme>
+    <param name="background"><image>arch.popup.button</image></param>
+  </theme>
+  <theme name="hud-esc-vip-caption" ref="hud-esc-vip-caption" overwrite="true">
+    <param name="font"><font>pb-dark</font></param>
+  </theme>
+  <theme name="hud-esc-vip-value" ref="hud-esc-vip-value" overwrite="true">
+    <param name="font"><font>alphabeta-border-HUD</font></param>
+  </theme>
+</themes>

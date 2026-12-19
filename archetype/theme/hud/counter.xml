@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<themes>
+  <images file="../res/custom/counter/Pokeball-Icon2.png" filter="linear">
+    <area name="arch.ball.fill" xywh="*" tint="counter-ball-color"/>
+  </images>
+  <images file="../res/custom/counter/Pokeball-Icon.png" filter="linear">
+    <area name="arch.ball.edge" xywh="*" tint="counter-ball-outline"/>
+  </images>
+  <images>
+    <composed name="arch.ball">
+      <alias ref="arch.ball.fill"/>
+      <alias ref="arch.ball.edge"/>
+    </composed>
+  </images>
+</themes>

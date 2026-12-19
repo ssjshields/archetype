@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<themes>
+  <theme name="advanced-search-dialog" ref="dialoglayout">
+    <param name="border">
+      <border>0,0,0,0</border>
+    </param>
+
+    <!-- adv search -->
+    <theme name="mark-button" ref="button">
+      <param name="background">
+        <image>none</image>
+      </param>
+    </theme>
+    <theme name="label-button-small2-centered" ref="button">
+      <param name="minWidth">
+        <int>100</int>
+      </param>
+    </theme>
+    <theme name="label-title-medium2" ref="label">
+      <param name="minHeight"><int>29</int></param>
+      <param name="background">
+        <image>ui-header.background</image>
+      </param>
+      <param name="textAlignment">
+        <enum type="alignment">CENTER</enum>
+      </param>
+      <param name="minWidth">
+        <int>238</int>
+      </param>
+    </theme>
+    <theme name="valueadjuster" ref="valueadjuster">
+      <param name="minWidth">
+        <int>191</int>
+      </param>
+    </theme>
+    <theme name="combobox" ref="combobox">
+      <param name="minWidth">
+        <int>191</int>
+      </param>
+    </theme>
+    <theme name="editfield" ref="editfield">
+      <param name="maxWidth">
+        <int>191</int>
+      </param>
+    </theme>
+    <theme name="togglebutton" ref="togglebutton">
+      <param name="minWidth"><int>191</int></param>
+    </theme>
+  </theme>
+
+  <theme name="advanced-search-dex" ref="advanced-search-dialog">
+    <param name="border"><border>24,0,0,0</border></param>
+    <theme name="togglebutton" ref="togglebutton"><param name="minWidth"><int>184</int></param></theme>
+    <theme name="label-title-medium2" ref="label-title-medium2">
+      <param name="minWidth"><int>140</int></param>
+    </theme>
+    <theme name="valueadjuster" ref="valueadjuster">
+      <param name="minWidth"><int>150</int></param>
+    </theme>
+    <theme name="combobox" ref="combobox">
+      <param name="minWidth"><int>150</int></param>
+    </theme>
+    <theme name="editfield" ref="editfield">
+      <param name="minWidth"><int>150</int></param>
+    </theme>
+  </theme>
+
+  <theme name="advanced-search-frame" ref="resizableframe">
+    <param name="minHeight"><int>600</int></param>
+  </theme>
+</themes>

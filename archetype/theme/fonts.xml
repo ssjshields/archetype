@@ -1,0 +1,335 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<themes>
+
+	<fontDef name="battle" filename="fonts/NotoSansCJK-Medium.ttc" color="icon-color" border_width="1.0" border_color="#A6000000" shadow_offset_x="1" shadow_offset_y="1" shadow_color="#A6000000" size="28" hinting="Medium" offsetY="4"/>
+	<fontDef name="battle-map" ref="battle" color="#ffffff" offsetY="4"/>
+    <fontDef name="battle-name" filename="fonts/NotoSansCJK-Medium.ttc" color="#ffffff" border_width="1.1" border_color="#000000" size="18" hinting="Full" offsetY="-3"/>
+	<fontDef name="battle-hp-text" filename="fonts/NotoSansCJK-Medium.ttc" color="icon-color" border_width="0.9" border_color="#40000000" shadow_offset_x="1" shadow_offset_y="1" shadow_color="#80000000" size="16" hinting="Medium" offsetY="0" offsetX="-12"/>
+	<fontDef name="battle-item" filename="fonts/NotoSansCJK-Medium.ttc" color="icon-color" border_width="1.0" border_color="#80000000" shadow_offset_x="1" shadow_offset_y="1" shadow_color="#80000000" size="16" hinting="Medium" offsetY="6"/>
+	<fontDef name="braille" ref="battle" color="#000000"/>
+	<fontDef name="marquee" ref="battle" markup="true"/>
+	<fontDef name="move-name" filename="fonts/NotoSansCJK-Medium.ttc" faces="sc,tc,jp" color="font-button-color" kerning="true" hinting="AutoSlight" size="12" size_cjk="12">
+		<fontParam if="disabled" color="font-disabled-color"/>
+		<fontParam if="hover" color="font-main-color"/>
+		<fontParam if="selected" color="font-main-color"/>
+		<fontParam if="keyboardFocus" color="font-main-color"/>
+	</fontDef>
+	<fontDef name="move-pp" filename="fonts/NotoSansCJK-Medium.ttc" faces="sc,tc,jp" color="font-sub-color" kerning="true" hinting="AutoSlight" size="12" size_cjk="12">
+		<fontParam if="disabled" color="font-disabled-color"/>
+		<fontParam if="hover" color="font-main-color"/>
+		<fontParam if="selected" color="font-main-color"/>
+		<fontParam if="keyboardFocus" color="font-main-color"/>
+	</fontDef>
+
+	<fontDef name="alphabeta-highlight-button" filename="fonts/NotoSansCJK-Medium.ttc" faces="sc,tc,jp" color="font-button-color" kerning="true" hinting="AutoSlight" size="11" size_cjk="11">
+		<fontParam if="disabled" color="font-disabled-color"/>
+		<fontParam if="hover" color="font-main-color"/>
+		<fontParam if="selected" color="font-main-color"/>
+		<fontParam if="keyboardFocus" color="font-main-color"/>
+	</fontDef>
+	
+	<fontDef name="alphabeta-highlight-button-pc" filename="fonts/NotoSansCJK-Medium.ttc" faces="sc,tc,jp" color="font-button-color" kerning="true" hinting="AutoSlight" size="9" size_cjk="9">
+		<fontParam if="disabled" color="font-disabled-color"/>
+		<fontParam if="hover" color="font-main-color"/>
+		<fontParam if="selected" color="font-main-color"/>
+		<fontParam if="keyboardFocus" color="font-main-color"/>
+	</fontDef>
+	
+	<fontDef name="battle-label-highlight-new" filename="fonts/NotoSansCJK-Medium.ttc" faces="sc,tc,jp" color="font-button-color" kerning="true" hinting="AutoSlight" shadow_offset_x="1" shadow_offset_y="1" shadow_color="#26000000" size="12" size_cjk="12">
+        <fontParam if="disabled" color="font-disabled-color"/>
+        <fontParam if="hover" color="font-main-color"/>
+        <fontParam if="selected" color="font-main-color"/>
+        <fontParam if="keyboardFocus" color="font-main-color"/>
+    </fontDef>
+	
+	<fontDef name="battle-label-highlight-safari" filename="fonts/NotoSansCJK-Medium.ttc" faces="sc,tc,jp" color="font-button-color" kerning="true" hinting="AutoSlight" shadow_offset_x="1" shadow_offset_y="1" shadow_color="#26000000" size="12" size_cjk="12" offsetX="-20" offsetY="-8" incremental="false" characters="1234567890">
+        <fontParam if="disabled" color="font-disabled-color"/>
+        <fontParam if="hover" color="font-main-color"/>
+        <fontParam if="selected" color="font-main-color"/>
+        <fontParam if="keyboardFocus" color="font-main-color"/>
+    </fontDef>
+
+	<fontDef name="alphabeta-highlight-button-battle" filename="fonts/NotoSansCJK-Medium.ttc" faces="sc,tc,jp" color="font-button-color" kerning="true" hinting="AutoSlight" size="16" size_cjk="16">
+		<fontParam if="disabled" color="font-disabled-color"/>
+		<fontParam if="hover" color="font-main-color"/>
+		<fontParam if="selected" color="font-main-color"/>
+		<fontParam if="keyboardFocus" color="font-main-color"/>
+	</fontDef>
+
+	<fontDef name="alphabeta-highlight-tm-button" ref="move-name" color="font-button-color">
+        <fontParam if="disabled" color="font-disabled-color"/>
+        <fontParam if="hover" color="font-main-color"/>
+        <fontParam if="selected" color="font-main-color"/>
+        <fontParam if="keyboardFocus" color="font-main-color"/>
+    </fontDef>
+
+	<fontDef name="alphabeta-highlight-tm-move-button" ref="move-name" color="font-button-color">
+        <fontParam if="disabled" color="hp-high-color"/>
+        <fontParam if="hover" color="font-main-color"/>
+        <fontParam if="selected" color="font-main-color"/>
+        <fontParam if="keyboardFocus" color="font-main-color"/>
+    </fontDef>
+
+	<fontDef name="alphabeta-highlight-tm-move-button2" ref="move-pp" color="font-sub-color">
+        <fontParam if="disabled" color="hp-high-color"/>
+        <fontParam if="hover" color="font-main-color"/>
+        <fontParam if="selected" color="font-main-color"/>
+        <fontParam if="keyboardFocus" color="font-main-color"/>
+    </fontDef>
+	
+	<fontDef name="alphabeta-chat-highlight-button" filename="fonts/NotoSansCJK-Medium.ttc" faces="sc,tc,jp" color="font-sub-color" kerning="true" hinting="AutoSlight" size="11" size_cjk="11">
+		<fontParam if="disabled" color="font-disabled-color"/>
+		<fontParam if="hover" color="font-main-color"/>
+		<fontParam if="selected" color="font-main-color"/>
+		<fontParam if="keyboardFocus" color="font-main-color"/>
+	</fontDef>
+
+	<fontDef name="alphabeta-highlight-button-summary-move" ref="alphabeta-chat-highlight-button" color="font-button-color">
+		<fontParam if="disabled" color="font-disabled-color"/>
+		<fontParam if="hover" color="font-main-color"/>
+	</fontDef>
+	
+	<fontDef name="pb-dark-highlight-button" ref="alphabeta-chat-highlight-button" color="font-button-color">
+		<fontParam if="disabled" color="font-disabled-color"/>
+		<fontParam if="hover" color="font-main-color"/>
+		<fontParam if="selected" color="font-main-color"/>
+		<fontParam if="keyboardFocus" color="font-main-color"/>
+	</fontDef>
+	
+	<fontDef name="dock-menu-label" ref="alphabeta-chat-highlight-button" color="font-button-color">
+		<fontParam if="disabled" color="font-disabled-color"/>
+		<fontParam if="hover | selected | open | picked | pressed | keyHighlight | keyboardFocus" color="font-main-color"/>
+	</fontDef>
+	<fontDef name="pb-dark-disabled-button" ref="pb-dark-highlight-button" color="font-disabled-color"/>
+	
+	<fontDef name="mechabold-battle-ability-fix" filename="fonts/NotoSansCJK-Medium.ttc" faces="sc,tc,jp" color="icon-color" kerning="true" hinting="AutoSlight" size="14" size_cjk="14" border_width="1" border_color="#A6000000" offsetX="-77" offsetY="-69"/>
+	<fontDef name="mechabold-battle-ability-fix-enemy" ref="mechabold-battle-ability-fix" color="icon-color" border_color="#A6000000" offsetX="-24" offsetY="79"/>
+	
+	<fontDef name="hotkey-button" ref="alphabeta-chat-highlight-button" color="font-button-color"/>
+	<fontDef name="hotkey-button2" ref="hotkey-button"  color="font-sub-color"/>
+	
+	<fontDef name="title-font-black-bag" filename="fonts/NotoSansCJK-Bold.ttc" faces="sc,tc,jp" color="icon-color" border_width="0.9" border_color="#80000000" kerning="true" hinting="AutoSlight" size="14" size_cjk="14"/>
+	
+	<fontDef name="alphabeta" filename="fonts/NotoSansCJK-Medium.ttc" faces="sc,tc,jp" color="font-button-color" kerning="true" hinting="AutoSlight" hinting_cjk="Slight" size="11" size_cjk="11" default="true" unique_atlas="true">
+		<fontParam if="disabled" color="font-disabled-color"/>
+	</fontDef>
+	<fontDef name="alphabeta-markup" filename="fonts/NotoSansCJK-Medium.ttc" faces="sc,tc,jp" color="font-sub-color" kerning="true" hinting="AutoSlight" hinting_cjk="Slight" size="11" size_cjk="11" default="true" unique_atlas="true" markup="true"/>
+	<fontDef name="alphabeta-white-chat" ref="alphabeta" color="font-main-color"/>
+	<fontDef name="alphabeta-main-system" ref="alphabeta" color="font-sub-color"/>
+	<fontDef name="alphabeta-main-battle" ref="alphabeta" color="font-sub-color"/>
+	<fontDef name="alphabeta-main-system-2" ref="move-pp" color="font-sub-color"/>
+	<fontDef name="alphabeta-white" ref="alphabeta" color="icon-color"/>
+	<fontDef name="alphabeta-shiny" ref="alphabeta" color="#fef340"/>
+	<fontDef name="alphabeta-chat" ref="alphabeta" color="font-sub-color"/>
+	<fontDef name="alphabeta-gray" ref="alphabeta" color="#484848"/>
+	<fontDef name="alphabeta-black" ref="alphabeta" color="black"/>
+	<fontDef name="alphabeta-green" ref="alphabeta" color="#7fc937"/>
+	<fontDef name="alphabeta-darkgreen" ref="alphabeta" color="#56d245"/>
+	<fontDef name="alphabeta-blue" ref="alphabeta" color="#AACFFF"/>
+	<fontDef name="alphabeta-orange-shadow" ref="alphabeta" color="#FF9900"/>
+	<fontDef name="alphabeta-orange" ref="alphabeta" color="#FF9900"/>
+	<fontDef name="alphabeta-lightgreen" ref="alphabeta" color="hp-high-color"/>
+	<fontDef name="alphabeta-purple" ref="alphabeta" color="#FF99FF"/>
+	<fontDef name="alphabeta-teal" ref="alphabeta" color="#81ddf1"/>
+	<fontDef name="alphabeta-red" ref="alphabeta" color="hp-low-color"/>
+	<fontDef name="alphabeta-yellow" ref="alphabeta" color="#e2c57e"/>
+	<fontDef name="alphabeta-hidden-ability" ref="alphabeta" color="#fffc01"/>
+	<fontDef name="alphabeta-brown" ref="alphabeta" color="#ff8484"/>
+	<fontDef name="alphabeta-gm" ref="alphabeta" color="#5e98ff"/>
+	<fontDef name="alphabeta-cm" ref="alphabeta" color="#58ff64"/>
+	<fontDef name="alphabeta-hgm" ref="alphabeta" color="#ff5858"/>
+	<fontDef name="alphabeta-dev" ref="alphabeta" color="#d575ff"/>
+	<fontDef name="alphabeta-admin" ref="alphabeta" color="#ff63cb"/>
+	<fontDef name="alphabeta-friend" ref="alphabeta" color="#58ff64"/>
+	<fontDef name="alphabeta-team" ref="alphabeta" color="#00ffff"/>
+	<fontDef name="alphabeta-link" ref="alphabeta" color="#00e6b8"/>
+	<fontDef name="alphabeta-gtl-red" ref="alphabeta" color="hp-low-color"/>
+	<fontDef name="alphabeta-gtl-yellow" ref="alphabeta" color="hp-mid-color"/>
+	<fontDef name="alphabeta-pokename" filename="fonts/NotoSansCJK-Medium.ttc" faces="sc,tc,jp" color="font-sub-color" kerning="true" hinting="AutoSlight" size="11" size_cjk="11" border_width="1.2" border_color="#3d4d55"/>
+	<fontDef name="alphabeta-trainer-card" filename="fonts/NotoSansCJK-Bold.ttc" faces="sc,tc,jp" color="font-main-color" kerning="true" hinting="AutoSlight" size="14" size_cjk="14" offsetX="51" offsetY="18"/>
+	<fontDef name="alphabeta-trainer-issue" ref="move-pp" color="font-main-color" offsetY="-4"/>
+	<fontDef name="alphabeta-border-overworld" filename="fonts/NotoSansCJK-Medium.ttc" faces="sc,tc,jp" color="#ffffff" kerning="true" hinting="AutoSlight" size="14" size_cjk="14" border_width="1.1" border_color="#3c4c50"/>
+	<fontDef name="alphabeta-border-HUD" filename="fonts/NotoSansCJK-Bold.ttc" faces="sc,tc,jp" color="icon-color" shadow_offset_x="1" shadow_offset_y="1" shadow_color="#80000000" kerning="true" hinting="AutoSlight" size="11" size_cjk="11"/>
+	<fontDef name="alphabeta-border-time" ref="alphabeta-border-HUD" offsetY="-1" color="font-main-color"/>
+	<fontDef name="alphabeta-border-active-item" ref="alphabeta-border-HUD" offsetY="-20" color="icon-color"/>
+	<fontDef name="alphabeta-border-TC" filename="fonts/NotoSansCJK-Bold.ttc" faces="sc,tc,jp" color="font-sub-color" kerning="true" hinting="AutoSlight" size="11" size_cjk="11" border_width="0.3" border_color="#80000000"/>
+	<fontDef name="alphabeta-border" filename="fonts/NotoSansCJK-Medium.ttc" faces="sc,tc,jp" color="font-sub-color" kerning="true" hinting="AutoSlight" size="11" size_cjk="11" border_width="1.2" border_color="#233031"/>
+	<fontDef name="alphabeta-border-enc" filename="fonts/NotoSansCJK-Medium.ttc" faces="sc,tc,jp" color="counter-font" kerning="true" hinting="AutoSlight" size="11" size_cjk="11" border_width="1.2" border_color="counter-font-border"/>
+	<fontDef name="alphabeta-pc" filename="fonts/NotoSansCJK-Medium.ttc" faces="sc,tc,jp" color="font-sub-color" kerning="true" hinting="AutoSlight" size="10" size_cjk="10"/>
+	<fontDef name="alphabeta-border-red" ref="alphabeta-border-overworld" color="#f09999"/>
+	<fontDef name="alphabeta-border-friend" ref="alphabeta-border-overworld" color="#58ff64"/>
+	<fontDef name="alphabeta-border-team" ref="alphabeta-border-overworld" color="#00ffff"/>
+	<fontDef name="alphabeta-border-yellow" ref="alphabeta-border-overworld" color="#e2c57e"/>
+	<fontDef name="alphabeta-pc-title" ref="alphabeta-highlight-button-battle" color="icon-color"></fontDef>
+	<fontDef name="alphabeta-pc-level" ref="alphabeta" color="font-sub-color" offsetX="51"></fontDef>
+	
+
+	<fontDef name="alphabeta-dex" ref="alphabeta" color="font-sub-color">
+		<fontParam if="hover" color="font-main-color"/>
+		<fontParam if="selected" color="font-main-color"/>
+		<fontParam if="keyboardFocus" color="font-main-color"/>
+	</fontDef>
+
+	<fontDef name="chat-default" renderer="text" filename="fonts/NotoSansCJK-Medium.ttc" faces="sc,tc,jp" color="font-sub-color" kerning="true" hinting="AutoSlight" hinting_cjk="Slight" size="14" size_cjk="14" default="true" unique_atlas="true"/>
+	<fontDef name="chat-green" ref="chat-default" color="#7fc937"/>
+	<fontDef name="chat-link" ref="chat-default" color="#00e6b8"/>
+	<fontDef name="chat-white" ref="chat-default" color="font-main-color"/>
+	<fontDef name="chat-orange" ref="chat-default" color="#FF9900"/>
+	<fontDef name="chat-lightgreen" ref="chat-default" color="hp-high-color"/>
+	<fontDef name="chat-purple" ref="chat-default" color="#FF99FF"/>
+	<fontDef name="chat-teal" ref="chat-default" color="#81ddf1"/>
+	<fontDef name="chat-yellow" ref="chat-default" color="#e2c57e"/>
+	<fontDef name="chat-brown" ref="chat-default" color="#ff8484"/>
+	<fontDef name="chat-main-system" ref="chat-default" color="font-sub-color"/>
+	<fontDef name="chat-blue" ref="chat-default" color="#AACFFF"/>
+	<fontDef name="chat-shiny" ref="chat-default" color="#fef340"/>
+
+
+	<fontDef name="pb-dark" ref="alphabeta" color="font-sub-color">
+		<fontParam if="disabled" color="font-disabled-color"/>
+	</fontDef>
+	<fontDef name="pb-dark-red" ref="pb-dark" color="#fc6a78"/>
+	<fontDef name="tooltip-font" filename="fonts/NotoSansCJK-Medium.ttc" faces="sc,tc,jp" color="font-main-color" kerning="true" hinting="AutoSlight" size="11" size_cjk="11" shadow_color="#20FFFFFF" shadow_offset_x="1" shadow_offset_y="1"/>
+	<fontDef name="tooltip-font-markup" filename="fonts/NotoSansCJK-Medium.ttc" faces="sc,tc,jp" color="font-main-color" kerning="true" hinting="AutoSlight" size="11" size_cjk="11" shadow_color="#20FFFFFF" shadow_offset_x="1" shadow_offset_y="1" markup="true"/>
+	<fontDef name="pb-dark-link" ref="pb-dark" color="#434343"/>
+	<fontDef name="pb-tab" ref="alphabeta" color="font-button-color">
+		<fontParam if="disabled" color="font-disabled-color"/>
+		<fontParam if="hover" color="font-main-color"/>
+		<fontParam if="keyboardFocus" color="font-main-color"/>
+		<fontParam if="selected" color="font-main-color"/>
+	</fontDef>
+	<fontDef name="pb-dark-green" ref="pb-dark" color="#56d245"/>
+	<fontDef name="listbox-display" ref="pb-dark" color="font-sub-color"/>
+	<fontDef name="pb-dark-orange" ref="pb-dark" color="#BBBBBB"/>
+	<fontDef name="noto-8pt" filename="fonts/NotoSansCJK-Medium.ttc" faces="sc,tc,jp" color="font-button-color" border_width="1" border_color="#3f4449" kerning="true" hinting="AutoSlight" size="8" incremental="false" characters="0123456789ABCDEF"/>
+	<fontDef name="mechabold" filename="fonts/NotoSansCJK-Medium.ttc" faces="sc,tc,jp" color="font-button-color" kerning="true" hinting="AutoSlight" size="11.7" size_cjk="11.7"/>
+	<fontDef name="battle-self-hp" ref="mechabold" color="font-button-color" offsetY="1"/>
+	<fontDef name="mechabold-red" ref="mechabold" color="#F09999" />
+	<fontDef name="mechabold-orange" ref="mechabold" color="#FF9900"/>
+	<fontDef name="mechabold-green" ref="mechabold" color="#9BFF9B" />
+	<fontDef name="mechabold-blue" ref="mechabold" color="#87ceeb" />
+	<fontDef name="mechabold-yellow" ref="mechabold" color="#e2c57e"/>
+	<fontDef name="mechabold-tm" ref="mechabold" color="#ffffff">
+      <fontParam if="disabled" color="#CCC"/>
+	</fontDef>
+	
+	<fontDef name="title-font" filename="fonts/NotoSansCJK-Bold.ttc" faces="sc,tc,jp" color="font-main-color" kerning="true" hinting="AutoSlight" size="11" size_cjk="11"/>
+	<fontDef name="title-font-summary" ref="title-font"/>
+	<fontDef name="trainer-name" filename="fonts/NotoSansCJK-Medium.ttc" color="font-button-color" kerning="true" hinting="AutoSlight" size="17" size_cjk="17" incremental="false" characters="AaBbCcDdEeFfGgHhIiJjKkLlMmNnOoPpQqRrSsTtUuVvWwXxYyZz"/>
+
+	<fontDef name="console-green" ref="alphabeta" color="#7CB147"/>
+	<fontDef name="console-red" ref="alphabeta" color="#FF0000"/>
+	<fontDef name="console-blue" ref="alphabeta" color="#AACFFF"/>
+	<fontDef name="console-purple" ref="alphabeta" color="#FF99FF"/>
+	<fontDef name="console-orange" ref="alphabeta" color="#FF9900"/>
+	<fontDef name="console" ref="alphabeta" color="font-main-color"/>
+
+	<fontDef name="symbols-white-no-highlight" filename="fonts/DejaVuLGCSans.ttf" color="font-sub-color" kerning="true" hinting="AutoSlight" size="14" incremental="false" characters="┌├└─←→↑↓▸◂↖↗↙↘☒➤↻☒⇲"/>
+	<fontDef name="symbols-white" ref="symbols-white-no-highlight" color="font-button-color" kerning="true" hinting="AutoSlight" size="14" incremental="false" characters="┌├└─←→↑↓▸◂↖↗↙↘☒➤↻☒⇲">
+		<fontParam if="disabled" color="font-disabled-color"/>
+		<fontParam if="hover" color="font-main-color"/>
+		<fontParam if="selected" color="font-main-color"/>
+		<fontParam if="keyboardFocus" color="font-main-color"/>
+	</fontDef>
+	<fontDef name="symbols-black" ref="symbols-white" color="font-button-color"/>
+
+	<!-- Shared text fonts for the UI kit and revision 12 widgets. -->
+	<fontDef name="main" filename="../data/themes/default/res/fonts/NotoSansCJK-Medium.ttc" faces="sc,tc,jp" color="#FFFFFF" size="12" size_cjk="14" hinting="Full" hinting_cjk="Slight" renderer="text">
+		<fallbackFontDef filename="../data/themes/default/res/fonts/NotoSans-Medium.ttf"/>
+		<fontParam if="disabled" color="#A9A9A9"/>
+		<fontParam if="pressed" offsetX="1" offsetY="1"/>
+	</fontDef>
+	<fontDef name="main-markup" markup="true" filename="../data/themes/default/res/fonts/NotoSansCJK-Medium.ttc" faces="sc,tc,jp" color="#FFFFFF" size="12" size_cjk="14" hinting="Full" hinting_cjk="Slight" renderer="text">
+		<fallbackFontDef filename="../data/themes/default/res/fonts/NotoSans-Medium.ttf"/>
+		<fontParam if="disabled" color="#A9A9A9"/>
+		<fontParam if="pressed" offsetX="1" offsetY="1"/>
+	</fontDef>
+	<fontDef name="main-markup-iv" ref="main-markup" color="#FFFFFF">
+		<fontParam if="positive" color="#6fb76f"/>
+		<fontParam if="danger" color="#ff6666"/>
+		<fontParam if="disabled" color="#A9A9A9"/>
+		<fontParam if="pressed" offsetX="1" offsetY="1"/>
+	</fontDef>
+	<fontDef name="main-gray" ref="main" color="#484848"/>
+	<fontDef name="main-lightgray" ref="main" color="font-sub-color"/>
+	<fontDef name="main-black" ref="main" color="black"/>
+	<fontDef name="main-green" ref="main" color="#7CB147"/>
+	<fontDef name="main-blue" ref="main" color="#AACFFF"/>
+	<fontDef name="main-orange-shadow" ref="main" color="#FF9900"/>
+	<fontDef name="main-battle" ref="main" color="#FFFF00"/>
+	<fontDef name="main-orange" ref="main" color="#FF9900"/>
+	<fontDef name="main-lightgreen" ref="main" color="#66FF66"/>
+	<fontDef name="main-purple" ref="main" color="#FF99FF"/>
+	<fontDef name="main-teal" ref="main" color="#81ddf1"/>
+	<fontDef name="main-red" ref="main" color="#f09999"/>
+	<fontDef name="main-yellow" ref="main" color="#e2c57e"/>
+	<fontDef name="main-brown" ref="main" color="#ff8484"/>
+	<fontDef name="main-gm" ref="main" color="#5e98ff"/>
+	<fontDef name="main-cm" ref="main" color="#58ff64"/>
+	<fontDef name="main-hgm" ref="main" color="#ff5858"/>
+	<fontDef name="main-dev" ref="main" color="#d575ff"/>
+	<fontDef name="main-admin" ref="main" color="#ff63cb"/>
+	<fontDef name="main-friend" ref="main" color="#58ff64"/>
+	<fontDef name="main-team" ref="main" color="#00ffff"/>
+	<fontDef name="main-link" ref="main" color="#00e6b8"/>
+	<fontDef name="chatfont" filename="../data/themes/default/res/fonts/NotoSansCJK-Medium.ttc" faces="sc,tc,jp" color="#FFFFFF" size="12" size_cjk="14" hinting="Full" hinting_cjk="Slight" renderer="text">
+		<fallbackFontDef filename="../data/themes/default/res/fonts/NotoSans-Medium.ttf"/>
+		<fontParam if="disabled" color="#A9A9A9"/>
+		<fontParam if="pressed" offsetX="1" offsetY="1"/>
+	</fontDef>
+	<fontDef name="chatfont-green" ref="chatfont" color="#7CB147"/>
+	<fontDef name="chatfont-orange" ref="chatfont" color="#FF9900"/>
+	<fontDef name="chatfont-yellow" ref="chatfont" color="#e2c57e"/>
+	<fontDef name="chatfont-link" ref="chatfont" color="#00e6b8"/>
+	<fontDef name="chatfont-blue" ref="chatfont" color="#AACFFF"/>
+	<fontDef name="chatfont-battle" ref="chatfont" color="#F0857C"/>
+	<fontDef name="chatfont-whisper" ref="chatfont" color="#FFD7A6F0"/>
+	<fontDef name="chatfont-trade" ref="chatfont" color="#FFE8C46A"/>
+	<fontDef name="chatfont-global" ref="chatfont" color="#FF8FB8E8"/>
+	<fontDef name="chatfont-team" ref="chatfont" color="#FF7FD48B"/>
+	<fontDef name="chatfont-shiny" ref="chatfont" color="#FFFF00"/>
+	<fontDef name="chatfont-highlight" ref="chatfont" color="#FF9900"/>
+	<fontDef name="main-border" filename="../data/themes/default/res/fonts/NotoSansCJK-Medium.ttc" faces="sc,tc,jp" kerning="true" color="white" size="12" size_cjk="14" hinting="AutoSlight" hinting_cjk="Full" border_width="1" border_color="#434343" renderer="text">
+		<fallbackFontDef filename="../data/themes/default/res/fonts/NotoSans-Medium.ttf"/>
+		<fontParam if="pressed" offsetX="1" offsetY="1"/>
+	</fontDef>
+	<fontDef name="main-border-thick" ref="main-border" border_width="2" border_widens="false" border_color="#80000000"/>
+	<fontDef name="main-border-red" ref="main-border" color="#f09999"/>
+	<fontDef name="main-border-friend" ref="main-border" color="#58ff64"/>
+	<fontDef name="main-border-team" ref="main-border" color="#00ffff"/>
+	<fontDef name="main-border-yellow" ref="main-border" color="#e2c57e"/>
+	<fontDef name="main-small" filename="../data/themes/default/res/fonts/NotoSansCJK-Medium.ttc" faces="sc,tc,jp" color="#FFFFFF" size="12" size_cjk="13" hinting="Full" hinting_cjk="Slight" renderer="text">
+		<fallbackFontDef filename="../data/themes/default/res/fonts/NotoSans-Medium.ttf"/>
+	</fontDef>
+	<fontDef name="poll-option-font" ref="pb-dark">
+		<fontParam if="selected" color="#5db1ff"/>
+	</fontDef>
+	<fontDef name="chat-bubble-emoji" filename="../data/themes/default/res/fonts/NotoSansCJK-Medium.ttc" faces="sc,tc,jp" color="#535353" size="30" size_cjk="30" hinting="Full" hinting_cjk="Full" shadow_color="#20FFFFFF" shadow_offset_x="1" shadow_offset_y="1" renderer="text">
+		<fallbackFontDef filename="../data/themes/default/res/fonts/NotoSans-Medium.ttf"/>
+	</fontDef>
+	<fontDef name="pb-dark-yellow" ref="pb-dark" color="#FFD800"/>
+	<fontDef name="pb-dark-tone" ref="pb-dark" color="#FFFFFF">
+		<fontParam if="positive + selected" color="white"/>
+		<fontParam if="positive" color="#56d245"/>
+		<fontParam if="warn" color="#FFD800"/>
+		<fontParam if="danger" color="#fc6a78"/>
+		<fontParam if="disabled" color="#A9A9A9"/>
+		<fontParam if="pressed" offsetX="1" offsetY="1"/>
+	</fontDef>
+	<fontDef name="noto-bold-large-white" filename="../data/themes/default/res/fonts/NotoSansCJK-Bold.ttc" faces="sc,tc,jp" color="#FFFFFF" hinting="Medium" kerning="false" size="16" shadow_color="#40000000" shadow_offset_x="1" shadow_offset_y="1" border_width="1" border_color="#282828" renderer="text">
+		<fallbackFontDef filename="../data/themes/default/res/fonts/NotoSans-Bold.ttf"/>
+	</fontDef>
+	<!-- The selected speech-bubbles preset supplies messagebox and its foreground color. -->
+	<fontDef name="mechabold-small" filename="../data/themes/default/res/fonts/NotoSansCJK-Bold.ttc" faces="sc,tc,jp" color="#FFFFFF" hinting="Medium" kerning="false" size="11" border_width="1" border_color="#484848" renderer="text">
+		<fallbackFontDef filename="../data/themes/default/res/fonts/NotoSans-Bold.ttf"/>
+	</fontDef>
+	<fontDef name="mechabold-large" filename="../data/themes/default/res/fonts/NotoSansCJK-Bold.ttc" faces="sc,tc,jp" color="#FFFFFF" hinting="Medium" kerning="false" size="18" border_width="1" border_color="#484848" renderer="text">
+		<fallbackFontDef filename="../data/themes/default/res/fonts/NotoSans-Bold.ttf"/>
+	</fontDef>
+	<fontDef name="mechabold-very-large" filename="../data/themes/default/res/fonts/NotoSansCJK-Bold.ttc" faces="sc,tc,jp" color="#FFFFFF" hinting="Medium" kerning="false" size="24" border_width="1" border_color="#484848" renderer="text">
+		<fallbackFontDef filename="../data/themes/default/res/fonts/NotoSans-Bold.ttf"/>
+	</fontDef>
+	<fontDef name="title-font-black" filename="../data/themes/default/res/fonts/NotoSansCJK-Bold.ttc" faces="sc,tc,jp" color="#252525" size="12" size_cjk="15" hinting="AutoMedium" hinting_cjk="Slight" renderer="text">
+		<fallbackFontDef filename="../data/themes/default/res/fonts/NotoSans-Bold.ttf"/>
+	</fontDef>
+</themes>
