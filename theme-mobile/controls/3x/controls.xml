@@ -1,5 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<themes>
-	<!-- Mobile scale sheet: use the game's own mobile version. -->
-	<include filename="../../../data/themes/android/controls/3x/controls.xml"/>
-</themes>

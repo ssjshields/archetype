@@ -1,14 +1,20 @@
 ## Theme
 
->**AnonymousPoke**: Lead dev, legacy Electric Blue / Exemplar themes
-
->**Realmadrid1809**: System-wide theme rework, including animations 
-
->**DucksAreBad**: Encounter Tracker theming and testing
-
->**Cruzi**: Outlined atlas main.png variants
-
 >**Starnacle**: Concept art which inspired this project
+
+>**AnonymousPoke**: Original developer of legacy Electric Blue / Exemplar themes
+
+>**Realmadrid1809**: System-wide theme rework, including animations
+
+>**Ryukotsuki**: System-wide theme rework, maintenance  
+
+>**OrangeKnight**: In-game encounter tracker rework
+
+>**DucksAreBad**: Encounter tracker theming and testing
+
+>**Cruzi**: Outlined atlas icon variants
+
+>**juanlatorre**: Website and theme maintenance
 
 &nbsp;
 
