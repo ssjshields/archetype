@@ -20,7 +20,7 @@
                 </constant>
                 <constant name="arch-shape" public_name="Theme Shape" type="STRING" default_value="shapes/Round.xml">
                     <whitelist_value public_name="Round">shapes/Round.xml</whitelist_value>
-                    <whitelist_value public_name="Sharp">shapes/Sharp.xml</whitelist_value>
+                    <whitelist_value public_name="Square">shapes/Sharp.xml</whitelist_value>
                 </constant>
                 <constant name="arch-speech-bubbles" public_name="Speech Bubbles" type="STRING" default_value="speech-bubbles/Archetype.xml">
                     <whitelist_value public_name="Archetype">speech-bubbles/Archetype.xml</whitelist_value>
@@ -309,7 +309,7 @@
                 </constant>
                 <constant name="arch-shape" public_name="Theme Shape" type="STRING" default_value="shapes/Round.xml">
                     <whitelist_value public_name="Round">shapes/Round.xml</whitelist_value>
-                    <whitelist_value public_name="Sharp">shapes/Sharp.xml</whitelist_value>
+                    <whitelist_value public_name="Square">shapes/Sharp.xml</whitelist_value>
                 </constant>
                 <constant name="arch-speech-bubbles" public_name="Speech Bubbles" type="STRING" default_value="speech-bubbles/Archetype.xml">
                     <whitelist_value public_name="Archetype">speech-bubbles/Archetype.xml</whitelist_value>
@@ -596,9 +596,9 @@
                     <whitelist_value public_name="Black Alt">cursors/Cursors-Black-Alt.xml</whitelist_value>
                     <whitelist_value public_name="White Alt">cursors/Cursors-White-Alt.xml</whitelist_value>
                 </constant>
-                <constant name="arch-shape" public_name="Theme Shape" type="STRING" default_value="shapes/Round.xml">
+                <constant name="arch-shape" public_name="Theme Shape" type="STRING" default_value="shapes/Sharp.xml">
                     <whitelist_value public_name="Round">shapes/Round.xml</whitelist_value>
-                    <whitelist_value public_name="Sharp">shapes/Sharp.xml</whitelist_value>
+                    <whitelist_value public_name="Square">shapes/Sharp.xml</whitelist_value>
                 </constant>
                 <constant name="arch-speech-bubbles" public_name="Speech Bubbles" type="STRING" default_value="speech-bubbles/Archetype.xml">
                     <whitelist_value public_name="Archetype">speech-bubbles/Archetype.xml</whitelist_value>
@@ -651,7 +651,7 @@
                 <constants_preset name="Blue (Default)">
                     <constant name="arch-login-background">backgrounds/Unova.xml</constant>
                     <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Round.xml</constant>
+                    <constant name="arch-shape">shapes/Sharp.xml</constant>
                     <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
                     <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
                     <constant name="main-color">#42b9ff</constant>
@@ -688,7 +688,7 @@
                 <constants_preset name="Red">
                     <constant name="arch-login-background">backgrounds/Unova.xml</constant>
                     <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Round.xml</constant>
+                    <constant name="arch-shape">shapes/Sharp.xml</constant>
                     <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
                     <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
                     <constant name="main-color">#df0d35</constant>
@@ -725,7 +725,7 @@
                 <constants_preset name="Green">
                     <constant name="arch-login-background">backgrounds/Unova.xml</constant>
                     <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Round.xml</constant>
+                    <constant name="arch-shape">shapes/Sharp.xml</constant>
                     <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
                     <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
                     <constant name="main-color">#82d40c</constant>
@@ -762,7 +762,7 @@
                 <constants_preset name="Yellow">
                     <constant name="arch-login-background">backgrounds/Unova.xml</constant>
                     <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Round.xml</constant>
+                    <constant name="arch-shape">shapes/Sharp.xml</constant>
                     <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
                     <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
                     <constant name="main-color">#f6c328</constant>
@@ -799,7 +799,7 @@
                 <constants_preset name="Purple">
                     <constant name="arch-login-background">backgrounds/Unova.xml</constant>
                     <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Round.xml</constant>
+                    <constant name="arch-shape">shapes/Sharp.xml</constant>
                     <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
                     <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
                     <constant name="main-color">#7757ad</constant>
@@ -836,7 +836,7 @@
                 <constants_preset name="Pink">
                     <constant name="arch-login-background">backgrounds/Unova.xml</constant>
                     <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Round.xml</constant>
+                    <constant name="arch-shape">shapes/Sharp.xml</constant>
                     <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
                     <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
                     <constant name="main-color">#ff527b</constant>
@@ -885,9 +885,9 @@
                     <whitelist_value public_name="Black Alt">cursors/Cursors-Black-Alt.xml</whitelist_value>
                     <whitelist_value public_name="White Alt">cursors/Cursors-White-Alt.xml</whitelist_value>
                 </constant>
-                <constant name="arch-shape" public_name="Theme Shape" type="STRING" default_value="shapes/Round.xml">
+                <constant name="arch-shape" public_name="Theme Shape" type="STRING" default_value="shapes/Sharp.xml">
                     <whitelist_value public_name="Round">shapes/Round.xml</whitelist_value>
-                    <whitelist_value public_name="Sharp">shapes/Sharp.xml</whitelist_value>
+                    <whitelist_value public_name="Square">shapes/Sharp.xml</whitelist_value>
                 </constant>
                 <constant name="arch-speech-bubbles" public_name="Speech Bubbles" type="STRING" default_value="speech-bubbles/Archetype.xml">
                     <whitelist_value public_name="Archetype">speech-bubbles/Archetype.xml</whitelist_value>
@@ -940,7 +940,7 @@
                 <constants_preset name="Blue (Default)">
                     <constant name="arch-login-background">backgrounds/Unova.xml</constant>
                     <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Round.xml</constant>
+                    <constant name="arch-shape">shapes/Sharp.xml</constant>
                     <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
                     <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
                     <constant name="main-color">#42b9ff</constant>
@@ -977,7 +977,7 @@
                 <constants_preset name="Red">
                     <constant name="arch-login-background">backgrounds/Unova.xml</constant>
                     <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Round.xml</constant>
+                    <constant name="arch-shape">shapes/Sharp.xml</constant>
                     <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
                     <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
                     <constant name="main-color">#df0d35</constant>
@@ -1014,7 +1014,7 @@
                 <constants_preset name="Green">
                     <constant name="arch-login-background">backgrounds/Unova.xml</constant>
                     <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Round.xml</constant>
+                    <constant name="arch-shape">shapes/Sharp.xml</constant>
                     <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
                     <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
                     <constant name="main-color">#82d40c</constant>
@@ -1051,7 +1051,7 @@
                 <constants_preset name="Yellow">
                     <constant name="arch-login-background">backgrounds/Unova.xml</constant>
                     <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Round.xml</constant>
+                    <constant name="arch-shape">shapes/Sharp.xml</constant>
                     <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
                     <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
                     <constant name="main-color">#f6c328</constant>
@@ -1088,7 +1088,7 @@
                 <constants_preset name="Purple">
                     <constant name="arch-login-background">backgrounds/Unova.xml</constant>
                     <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Round.xml</constant>
+                    <constant name="arch-shape">shapes/Sharp.xml</constant>
                     <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
                     <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
                     <constant name="main-color">#7757ad</constant>
@@ -1125,7 +1125,7 @@
                 <constants_preset name="Pink">
                     <constant name="arch-login-background">backgrounds/Unova.xml</constant>
                     <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Round.xml</constant>
+                    <constant name="arch-shape">shapes/Sharp.xml</constant>
                     <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
                     <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
                     <constant name="main-color">#ff527b</constant>
@@ -1176,7 +1176,7 @@
                 </constant>
                 <constant name="arch-shape" public_name="Theme Shape" type="STRING" default_value="shapes/Round.xml">
                     <whitelist_value public_name="Round">shapes/Round.xml</whitelist_value>
-                    <whitelist_value public_name="Sharp">shapes/Sharp.xml</whitelist_value>
+                    <whitelist_value public_name="Square">shapes/Sharp.xml</whitelist_value>
                 </constant>
                 <constant name="arch-speech-bubbles" public_name="Speech Bubbles" type="STRING" default_value="speech-bubbles/Archetype.xml">
                     <whitelist_value public_name="Archetype">speech-bubbles/Archetype.xml</whitelist_value>
@@ -1465,7 +1465,7 @@
                 </constant>
                 <constant name="arch-shape" public_name="Theme Shape" type="STRING" default_value="shapes/Round.xml">
                     <whitelist_value public_name="Round">shapes/Round.xml</whitelist_value>
-                    <whitelist_value public_name="Sharp">shapes/Sharp.xml</whitelist_value>
+                    <whitelist_value public_name="Square">shapes/Sharp.xml</whitelist_value>
                 </constant>
                 <constant name="arch-speech-bubbles" public_name="Speech Bubbles" type="STRING" default_value="speech-bubbles/Archetype.xml">
                     <whitelist_value public_name="Archetype">speech-bubbles/Archetype.xml</whitelist_value>
@@ -1754,7 +1754,7 @@
                 </constant>
                 <constant name="arch-shape" public_name="Theme Shape" type="STRING" default_value="shapes/Round.xml">
                     <whitelist_value public_name="Round">shapes/Round.xml</whitelist_value>
-                    <whitelist_value public_name="Sharp">shapes/Sharp.xml</whitelist_value>
+                    <whitelist_value public_name="Square">shapes/Sharp.xml</whitelist_value>
                 </constant>
                 <constant name="arch-speech-bubbles" public_name="Speech Bubbles" type="STRING" default_value="speech-bubbles/Archetype.xml">
                     <whitelist_value public_name="Archetype">speech-bubbles/Archetype.xml</whitelist_value>
@@ -2041,9 +2041,9 @@
                     <whitelist_value public_name="Black Alt">cursors/Cursors-Black-Alt.xml</whitelist_value>
                     <whitelist_value public_name="White Alt">cursors/Cursors-White-Alt.xml</whitelist_value>
                 </constant>
-                <constant name="arch-shape" public_name="Theme Shape" type="STRING" default_value="shapes/Round.xml">
+                <constant name="arch-shape" public_name="Theme Shape" type="STRING" default_value="shapes/Sharp.xml">
                     <whitelist_value public_name="Round">shapes/Round.xml</whitelist_value>
-                    <whitelist_value public_name="Sharp">shapes/Sharp.xml</whitelist_value>
+                    <whitelist_value public_name="Square">shapes/Sharp.xml</whitelist_value>
                 </constant>
                 <constant name="arch-speech-bubbles" public_name="Speech Bubbles" type="STRING" default_value="speech-bubbles/Archetype.xml">
                     <whitelist_value public_name="Archetype">speech-bubbles/Archetype.xml</whitelist_value>
@@ -2096,7 +2096,7 @@
                 <constants_preset name="Blue (Default)">
                     <constant name="arch-login-background">backgrounds/Unova.xml</constant>
                     <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Round.xml</constant>
+                    <constant name="arch-shape">shapes/Sharp.xml</constant>
                     <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
                     <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
                     <constant name="main-color">#42b9ff</constant>
@@ -2133,7 +2133,7 @@
                 <constants_preset name="Red">
                     <constant name="arch-login-background">backgrounds/Unova.xml</constant>
                     <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Round.xml</constant>
+                    <constant name="arch-shape">shapes/Sharp.xml</constant>
                     <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
                     <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
                     <constant name="main-color">#df0d35</constant>
@@ -2170,7 +2170,7 @@
                 <constants_preset name="Green">
                     <constant name="arch-login-background">backgrounds/Unova.xml</constant>
                     <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Round.xml</constant>
+                    <constant name="arch-shape">shapes/Sharp.xml</constant>
                     <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
                     <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
                     <constant name="main-color">#82d40c</constant>
@@ -2207,7 +2207,7 @@
                 <constants_preset name="Yellow">
                     <constant name="arch-login-background">backgrounds/Unova.xml</constant>
                     <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Round.xml</constant>
+                    <constant name="arch-shape">shapes/Sharp.xml</constant>
                     <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
                     <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
                     <constant name="main-color">#f6c328</constant>
@@ -2244,7 +2244,7 @@
                 <constants_preset name="Purple">
                     <constant name="arch-login-background">backgrounds/Unova.xml</constant>
                     <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Round.xml</constant>
+                    <constant name="arch-shape">shapes/Sharp.xml</constant>
                     <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
                     <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
                     <constant name="main-color">#7757ad</constant>
@@ -2281,7 +2281,7 @@
                 <constants_preset name="Pink">
                     <constant name="arch-login-background">backgrounds/Unova.xml</constant>
                     <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Round.xml</constant>
+                    <constant name="arch-shape">shapes/Sharp.xml</constant>
                     <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
                     <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
                     <constant name="main-color">#ff527b</constant>
@@ -2330,9 +2330,9 @@
                     <whitelist_value public_name="Black Alt">cursors/Cursors-Black-Alt.xml</whitelist_value>
                     <whitelist_value public_name="White Alt">cursors/Cursors-White-Alt.xml</whitelist_value>
                 </constant>
-                <constant name="arch-shape" public_name="Theme Shape" type="STRING" default_value="shapes/Round.xml">
+                <constant name="arch-shape" public_name="Theme Shape" type="STRING" default_value="shapes/Sharp.xml">
                     <whitelist_value public_name="Round">shapes/Round.xml</whitelist_value>
-                    <whitelist_value public_name="Sharp">shapes/Sharp.xml</whitelist_value>
+                    <whitelist_value public_name="Square">shapes/Sharp.xml</whitelist_value>
                 </constant>
                 <constant name="arch-speech-bubbles" public_name="Speech Bubbles" type="STRING" default_value="speech-bubbles/Archetype.xml">
                     <whitelist_value public_name="Archetype">speech-bubbles/Archetype.xml</whitelist_value>
@@ -2385,7 +2385,7 @@
                 <constants_preset name="Blue (Default)">
                     <constant name="arch-login-background">backgrounds/Unova.xml</constant>
                     <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Round.xml</constant>
+                    <constant name="arch-shape">shapes/Sharp.xml</constant>
                     <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
                     <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
                     <constant name="main-color">#42b9ff</constant>
@@ -2422,7 +2422,7 @@
                 <constants_preset name="Red">
                     <constant name="arch-login-background">backgrounds/Unova.xml</constant>
                     <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Round.xml</constant>
+                    <constant name="arch-shape">shapes/Sharp.xml</constant>
                     <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
                     <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
                     <constant name="main-color">#df0d35</constant>
@@ -2459,7 +2459,7 @@
                 <constants_preset name="Green">
                     <constant name="arch-login-background">backgrounds/Unova.xml</constant>
                     <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Round.xml</constant>
+                    <constant name="arch-shape">shapes/Sharp.xml</constant>
                     <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
                     <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
                     <constant name="main-color">#82d40c</constant>
@@ -2496,7 +2496,7 @@
                 <constants_preset name="Yellow">
                     <constant name="arch-login-background">backgrounds/Unova.xml</constant>
                     <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Round.xml</constant>
+                    <constant name="arch-shape">shapes/Sharp.xml</constant>
                     <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
                     <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
                     <constant name="main-color">#f6c328</constant>
@@ -2533,7 +2533,7 @@
                 <constants_preset name="Purple">
                     <constant name="arch-login-background">backgrounds/Unova.xml</constant>
                     <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Round.xml</constant>
+                    <constant name="arch-shape">shapes/Sharp.xml</constant>
                     <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
                     <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
                     <constant name="main-color">#7757ad</constant>
@@ -2570,7 +2570,7 @@
                 <constants_preset name="Pink">
                     <constant name="arch-login-background">backgrounds/Unova.xml</constant>
                     <constant name="arch-cursors">cursors/Cursors-Black.xml</constant>
-                    <constant name="arch-shape">shapes/Round.xml</constant>
+                    <constant name="arch-shape">shapes/Sharp.xml</constant>
                     <constant name="arch-speech-bubbles">speech-bubbles/Archetype.xml</constant>
                     <constant name="arch-counter">counters/Counter-Minimal-Right-Icon.xml</constant>
                     <constant name="main-color">#ff527b</constant>
@@ -2621,7 +2621,7 @@
                 </constant>
                 <constant name="arch-shape" public_name="Theme Shape" type="STRING" default_value="shapes/Round.xml">
                     <whitelist_value public_name="Round">shapes/Round.xml</whitelist_value>
-                    <whitelist_value public_name="Sharp">shapes/Sharp.xml</whitelist_value>
+                    <whitelist_value public_name="Square">shapes/Sharp.xml</whitelist_value>
                 </constant>
                 <constant name="arch-speech-bubbles" public_name="Speech Bubbles" type="STRING" default_value="speech-bubbles/Archetype.xml">
                     <whitelist_value public_name="Archetype">speech-bubbles/Archetype.xml</whitelist_value>
