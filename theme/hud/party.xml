@@ -19,27 +19,18 @@
       <alias ref="hud-party-slot.accent-ring"/>
       <alias ref="hud-party-slot.drop-look"/>
     </composed>
-    <animation name="arch.hp.low" timeSource="low" reducedMotion="start" tint="hp-low-color">
-      <frame ref="Pure" duration="700"/>
-      <frame ref="Pure" duration="700" tint="#80FFFFFF"/>
-    </animation>
-    <select name="arch.hp" transition="300">
-      <alias ref="arch.hp.low" if="low"/>
-      <alias ref="Pure" tint="hp-mid-color" if="mid"/>
-      <alias ref="Pure" tint="hp-high-color"/>
-    </select>
-    <alias name="arch.xp" ref="Pure" tint="xp-color"/>
+    <alias name="arch.xp" ref="ui.shape.r2.fill" tint="xp-color"/>
     <animation name="arch.card.hp.low" timeSource="low" reducedMotion="start" tint="hp-low-color">
-      <frame ref="Pure" duration="700"/>
-      <frame ref="Pure" duration="700" tint="#80FFFFFF"/>
+      <frame ref="ui.shape.r3.fill" duration="700"/>
+      <frame ref="ui.shape.r3.fill" duration="700" tint="#80FFFFFF"/>
     </animation>
     <select name="arch.card.hp" transition="300">
       <alias ref="arch.card.hp.low" if="low"/>
-      <alias ref="Pure" tint="hp-mid-color" if="mid"/>
-      <alias ref="Pure" tint="hp-high-color"/>
+      <alias ref="ui.shape.r3.fill" tint="hp-mid-color" if="mid"/>
+      <alias ref="ui.shape.r3.fill" tint="hp-high-color"/>
     </select>
-    <alias name="arch.card.track" ref="Pure" tint="button-color"/>
-    <alias name="arch.card.exp-track" ref="Pure" tint="ui.color.exp@20"/>
+    <alias name="arch.card.track" ref="ui.shape.r3.fill" tint="button-color"/>
+    <alias name="arch.card.exp-track" ref="ui.shape.r2.fill" tint="ui.color.exp@20"/>
     <composed name="arch.party.header">
       <alias ref="Button-Color-Pure-Edge"/>
       <alias ref="Pure-Bottom-Edge-2px" tint="main-color"/>
@@ -85,10 +76,18 @@
         <alias ref="none"/>
       </grid>
     </composed>
-    <!-- Keep HP bars inside the shared row and column slot bounds. -->
-    <alias name="arch.party.trail" ref="hud-party-slot.hp-trail" inset="0,-2,0,-2"/>
-    <alias name="arch.party.track" ref="Pure" tint="button-color" inset="0,-2,0,-2"/>
-    <alias name="arch.party.fill" ref="arch.hp" inset="0,-2,0,-2"/>
+    <!-- Stock rounded party bars with Archetype HP colors. -->
+    <alias name="arch.party.track" ref="ui.shape.r2.fill" tint="button-color"/>
+    <animation name="arch.party.low" timeSource="low" reducedMotion="start" tint="hp-low-color">
+      <frame ref="ui.shape.r2.fill" duration="700"/>
+      <frame ref="ui.shape.r2.fill" duration="700" tint="#80FFFFFF"/>
+    </animation>
+    <select name="arch.party.fill" transition="300">
+      <alias ref="arch.party.low" if="low"/>
+      <alias ref="ui.shape.r2.fill" tint="hp-mid-color" if="mid"/>
+      <alias ref="ui.shape.r2.fill" tint="hp-high-color"/>
+    </select>
+    <alias name="arch.party.trail" ref="hud-party-slot.hp-trail"/>
   </images>
   <theme name="hud-party-bar-panel" ref="hud-party-bar-panel" overwrite="true">
     <param name="background"><image>Sub-Color-Pure-Edge</image></param>
