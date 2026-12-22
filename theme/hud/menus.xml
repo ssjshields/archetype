@@ -52,6 +52,7 @@
     <param name="background"><image>arch.popup</image></param>
   </theme>
   <theme name="hud-dock-menu" ref="hud-dock-menu" overwrite="true">
+    <param name="arrowDown"><image>ui.style.popover.arrow.down</image></param>
     <param name="background"><image>ui-popup.background</image></param>
     <theme name="scrollpane" ref="scrollpane">
       <theme name="base-menu-header" ref="base-menu-header">

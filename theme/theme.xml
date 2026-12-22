@@ -34,6 +34,17 @@
 	<include filename="gfx.xml"/>
 	<include filename="init.xml"/>
 	<include filename="ui_kit"/>
+	<!-- Accent both directions before the stock popover and HUD themes load. -->
+	<images>
+		<composed name="ui.style.popover.arrow.up" sizeOverwriteH="10" sizeOverwriteV="5">
+			<alias ref="ui.arrow.up.fill" tint="main-color" inset="1,1,0,1"/>
+			<alias ref="ui.arrow.up.edge" tint="main-color" inset="1,1,0,1"/>
+		</composed>
+		<composed name="ui.style.popover.arrow.down" sizeOverwriteH="10" sizeOverwriteV="5">
+			<alias ref="ui.arrow.down.fill" tint="main-color" inset="0,1,1,1"/>
+			<alias ref="ui.arrow.down.edge" tint="main-color" inset="0,1,1,1"/>
+		</composed>
+	</images>
 	<include filename="../data/themes/default/hud/hud-widgets.xml"/>
 	<include filename="ui/main.xml"/>
 	<include filename="ui/battle.xml"/>
