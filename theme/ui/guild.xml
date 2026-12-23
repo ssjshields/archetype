@@ -150,7 +150,6 @@
 
 								<theme name="label-title-small3" ref="label" allowWildcard="true">
 									<param name="background"><image>ui-header.background</image></param>
-									<param name="textAlignment"><enum type="alignment">left</enum></param>
 									<param name="border"><border>1</border></param>
 									<param name="minWidth"><int>90</int></param>
 									<param name="font"><font>pb-dark</font></param>
@@ -159,7 +158,6 @@
 
 								<theme name="label-title-small4" ref="label" allowWildcard="true">
 									<param name="background"><image>ui-header.background</image></param>
-									<param name="textAlignment"><enum type="alignment">left</enum></param>
 									<param name="border"><border>1</border></param>
 									<param name="minWidth"><int>60</int></param>
 									<param name="font"><font>pb-dark</font></param>

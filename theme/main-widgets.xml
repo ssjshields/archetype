@@ -962,7 +962,6 @@
 		<param name="titleAreaLeft"><int>11</int></param>
 		<param name="titleAreaRight"><int>-14</int></param>
 		<param name="titleAreaBottom"><int>-6</int></param>
-		<param name="background"><image>none</image></param>
 		<param name="closeButtonX"><int>-43</int></param>
 		<param name="closeButtonY"><int>69</int></param>
 		<param name="background"><image>Trainer-Card-Window</image></param>
@@ -1285,13 +1284,6 @@
 		</theme>
 	</theme>
 
-	<!-- deprecated
-	<theme name="changelog-frame" ref="resizableframe">
-		<param name="background"><image>none</image></param>
-		<theme name="title" ref="-defaults">
-			<param name="textAlignment"><enum type="alignment">center</enum></param>
-			<param name="font"><font>title-font</font></param>
-		</theme>-->
 		
 	<theme name="changelog-frame" ref="resizableframe">
 		<param name="background"><image>none</image></param>
@@ -1507,7 +1499,6 @@
 		<param name="textAlignment"><enum type="alignment">CENTER</enum></param>
 		<param name="minWidth"><int>250</int></param>
 		<param name="minHeight"><int>30</int></param>
-		<param name="background"><image>none</image></param>
 		<param name="background"><image>ui-status-success.default</image></param>
 		<param name="font"><font>alphabeta-border</font></param>
 	</theme>

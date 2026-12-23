@@ -6,7 +6,6 @@
       <alias ref="alert-background-fade" inset="-7,-11,-6,-42"/>
       <alias ref="arch.left" inset="-7,-12,-6,0"/>
     </composed>
-    <alias name="arch.money" ref="Money-Alert-Icon" tint="icon-color"/>
     <alias name="arch.pin" ref="ui.icon.pin.10" tint="main-color"/>
     <alias name="arch.vip" ref="Donator-Alert-Icon" tint="icon-color"/>
     <select name="arch.counter.button">

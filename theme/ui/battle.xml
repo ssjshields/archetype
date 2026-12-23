@@ -185,7 +185,6 @@
 	<theme name="xp-progressbar" ref="-defaults" allowWildcard="true">
 		<param name=""><image>xp-progressbar.*</image></param>
 		<param name="overlay"><image>EXP-Overlay</image></param>
-		<param name="border"><border>3,0,0,0</border></param>
 		<param name="border"><border>0,0,0,0</border></param>
 		<param name="minWidth"><int>100</int></param>
 	</theme>

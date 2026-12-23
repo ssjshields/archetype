@@ -86,7 +86,6 @@
   </theme>
 
   <theme name="encounter-counter-frame" ref="base-tabbed-frame">
-	<param name="background"><image>Tabbed-Window-Background-Highlight</image></param>
 	<param name="background"><image>Counter-Window</image></param>
     <theme name="title" ref="title">
       <param name="border"><border>0,38,0,0</border></param>

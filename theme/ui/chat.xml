@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <themes>
 	<images>
+		<!-- The expanded frame supplies its own fill. -->
+		<alias name="ui.style.panel.chat.rest" ref="none"/>
 		<!-- Align frames to the fixed centers of the client sprites. -->
 		<alias name="arch.chat.control" ref="chat-tab.background" inset="0,0,-0,-0"/>
 		<alias name="arch.chat.toolbar" ref="chat-tab.background" inset="1,1,-1,-1"/>
@@ -50,6 +52,7 @@
 	</theme>
 
 	<theme name="chatframe-locked" ref="chatresizableframe">
+		<param name="background"><image>arch.chat.frame.locked</image></param>
 		<param name="fadeColorInactive"><color>white</color></param>
 		<param name="fadeDurationActivate"><int>0</int></param>
 		<param name="fadeDurationDeactivate"><int>0</int></param>
@@ -57,7 +60,7 @@
 		<theme name="content" ref="-dialog">
 			<param name="defaultGap"><dimension>0,0</dimension></param>
 			<theme name="scrollpane" ref="scrollpane">
-				<param name="background"><image>chat-middle-locked.background</image></param>
+				<param name="background"><image>none</image></param>
 				<theme name="vscrollbar" ref="hud-chat-scrollbar"/>
 				<param name="border"><border>0</border></param>
 				<theme name="textarea" ref="-defaults">
@@ -106,7 +109,7 @@
 				</theme>
 			</theme>
 			<theme name="top" ref="-dialog">	
-				<param name="background"><image>chat-top-locked.background</image></param>
+				<param name="background"><image>none</image></param>
 				<param name="border"><border>0,0,3,0</border></param>
 				<theme name="togglebutton-normal" ref="button" allowWildcard="true">
 					<param name="background"><image>arch.chat.control</image></param>
@@ -134,7 +137,7 @@
 			</theme>
 
 			<theme name="bottom" ref="-dialog">
-				<param name="background"><image>chat-bottom-locked.background</image></param>
+				<param name="background"><image>none</image></param>
 				<param name="border"><border>5,0,0,0</border></param>
 				<theme name="button" ref="button" allowWildcard="true">
 					<param name="background"><image>special-ui-button.background</image></param>
@@ -164,39 +167,23 @@
 	</theme>
 
 	<theme name="chatframe" ref="chatframe-locked">
+		<param name="background"><image>arch.chat.frame</image></param>
 		<param name="fadeColorInactive"><color>white</color></param>
 		<param name="fadeDurationActivate"><int>300</int></param>
 		<param name="fadeDurationDeactivate"><int>300</int></param>
-		<theme name="content" ref="content">
-			<theme name="scrollpane" ref="scrollpane">
-				<param name="background"><image>chat-middle.background</image></param>
-			</theme>
-			<theme name="top" ref="top">
-				<param name="background"><image>chat-top.background</image></param>
-			</theme>
-			<theme name="bottom" ref="bottom">
-				<param name="background"><image>chat-bottom.background</image></param>
-			</theme>
-		</theme>
 	</theme>
 
 	<theme name="chatframe-hidden" ref="-defaults">
+		<!-- The client paints its hover surface after the background. Draw the compact face last. -->
+		<param name="background"><image>none</image></param>
 		<param name="overlay"><image>Chat-Minimized-Bar</image></param>
 		<param name="minWidth"><int>68</int></param>
 		<param name="minHeight"><int>50</int></param>
 	</theme>
 
-	<theme name="chatframe-hidden-whisper" ref="chatframe-hidden" overwrite="true">
-		<param name="overlay"><image>Chat-Minimized-Bar</image></param>
-	</theme>
-  
-	<theme name="chatframe-hidden-team" ref="chatframe-hidden" overwrite="true">
-		<param name="overlay"><image>Chat-Minimized-Bar</image></param>
-	</theme>
-  
-	<theme name="chatframe-hidden-whisper-team" ref="chatframe-hidden" overwrite="true">
-		<param name="overlay"><image>Chat-Minimized-Bar</image></param>
-	</theme>
+	<theme name="chatframe-hidden-whisper" ref="chatframe-hidden" overwrite="true"/>
+	<theme name="chatframe-hidden-team" ref="chatframe-hidden" overwrite="true"/>
+	<theme name="chatframe-hidden-whisper-team" ref="chatframe-hidden" overwrite="true"/>
 
 	<theme name="chat-tab-settings" ref="base-frame-vertical-tabs">
 		<param name="background"><image>Chat-Window</image></param>

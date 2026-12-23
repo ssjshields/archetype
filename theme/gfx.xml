@@ -16,10 +16,6 @@
     </composed>
   </images>
 
-  <images file="res/custom/shapes/sharp/Window-Accent.png" filter="nearest">
-    <area name="Window-Accent" xywh="*" splitx="L5,R5" splity="T5,B5" sizeOverwriteH="12" sizeOverwriteV="12"/>
-  </images>
-
   <images>
     <grid name="Tabbox-Background" weightsX="1" weightsY="0,1" inset="34,5,5,5">
       <alias ref="Pure-Top-Edge" tint="button-color" sizeOverwriteV="27"/>
@@ -140,10 +136,6 @@
 
     <composed name="button-toggle.background" sizeOverwriteH="27" sizeOverwriteV="30">
       <alias ref="ui-button.background" inset="1,-1,2,-1"/>
-    </composed>
-
-    <composed name="pc-arrows.background" sizeOverwriteH="29" sizeOverwriteV="29">
-      <alias ref="ui-button.background" inset="1,0,2,0"/>
     </composed>
 
     <composed name="hotkey-summary.background">
@@ -280,27 +272,23 @@
       </grid>
     </select>
 
-    <grid name="chat-top-locked.background" weightsX="1" weightsY="0,1" inset="-5,-5,0,-5">
+    <!-- Match the tab and input rows, letting the message area grow with the frame. -->
+    <grid name="arch.chat.header" weightsX="1" weightsY="0,1">
       <alias ref="Pure-Top-Edge-3px" tint="main-color"/>
       <alias ref="Button-Color-Pure"/>
     </grid>
-    <composed name="chat-top.background">
-      <alias ref="chat-top-locked.background" tint="#e0ffffff"/>
-    </composed>
-
-    <composed name="chat-middle-locked.background" inset="0,-5,0,-5">
+    <grid name="arch.chat.frame.locked" weightsX="1" weightsY="0,1,0">
+      <alias ref="arch.chat.header" sizeOverwriteV="37"/>
       <alias ref="Sub-Color-Pure"/>
-    </composed>
-    <composed name="chat-middle.background">
-      <alias ref="chat-middle-locked.background" tint="#c0ffffff"/>
-    </composed>
-
-    <composed name="chat-bottom-locked.background" inset="0,-5,-5,-5">
-      <alias ref="Pure-Bottom-Edge" tint="button-color"/>
-    </composed>
-    <composed name="chat-bottom.background">
-      <alias ref="chat-bottom-locked.background" tint="#e0ffffff"/>
-    </composed>
+      <alias ref="Pure-Bottom-Edge" tint="button-color" sizeOverwriteV="41"/>
+    </grid>
+    <grid name="arch.chat.frame" weightsX="1" weightsY="0,1,0">
+      <alias ref="arch.chat.header" sizeOverwriteV="37" tint="#e0ffffff"/>
+      <alias ref="Sub-Color-Pure" tint="#c0ffffff"/>
+      <composed sizeOverwriteV="41" tint="#e0ffffff">
+        <alias ref="Pure-Bottom-Edge" tint="button-color"/>
+      </composed>
+    </grid>
 
     <composed name="ui-status">
       <alias ref="Pure-Edge" tint="#80ffffff"/>
@@ -318,11 +306,6 @@
     <composed name="ui-status-danger.default">
       <alias ref="ui-status" tint="#ab0634"/>
     </composed>
-
-    <select name="mail-slot.background">
-      <alias ref="ui-button.disabled" if="disabled"/>
-      <alias ref="ui-button.default"/>
-    </select>
 
     <composed name="ui-button-tm.background" inset="-1,0,1,0">
       <alias ref="ui-button.background"/>
@@ -359,10 +342,6 @@
 
     <composed name="ui-misc-btn.background">
       <alias ref="Button-Color-Pure-Edge" inset="1" tint="#80FFFFFF"/>
-    </composed>
-
-    <composed name="incubator.background">
-      <alias ref="ui-misc-btn.background" inset="3,0,0,0"/>
     </composed>
 
     <composed name="ui-header.background">
@@ -447,15 +426,6 @@
     </composed>
     <area name="icon7" xywh="80,0,16,16" inset="0,0,0,0" tint="icon-color"/>
     <area name="is-leader" xywh="100,0,16,16" inset="0,0,0,0" tint="icon-color"/>
-    <area name="icon-chat-sounds" xywh="120,0,16,16" center="true" tint="icon-color"/>
-    <area name="icon-chat-settings" xywh="140,0,16,16" center="true" tint="icon-color"/>
-
-    <composed name="chat-tab-lock.background">
-      <alias ref="chat-tab.background"/>
-      <alias ref="icon2" if="selected" inset="-1,0,1,0"/>
-      <alias ref="icon-unlock" if="!selected" inset="-1,0,1,0"/>
-    </composed>
-
     <composed name="party-button">
       <alias ref="ui-button.background" inset="-1"/>
     </composed>
@@ -572,11 +542,6 @@
       <alias ref="Sub-Color-Pure-Edge"/>
       <alias ref="Window-Accent-Edge" tint="main-color"/>
     </composed>
-
-    <grid name="ui-dex-info.background" weightsX="117,270" weightsY="1" inset="0,0,0,-327">
-      <alias ref="ui-header.background" inset="0,0,0,0"/>
-      <alias ref="ui-table-row.background"/>
-    </grid>
 
     <select name="ui-item-picker.background">
       <composed if="hover | pressed">
@@ -868,12 +833,6 @@
       <alias ref="battle-area-edge" tint="main-color"/>
       <alias ref="Fade-Right" tint="sub-color"/>
     </grid>
-    <composed name="battle-learn-label" inset="1,0,0,0">
-      <alias ref="Sub-Color-Pure" inset="3,0"/>
-      <alias ref="battle-area-edge" tint="main-color"/>
-      <alias ref="battle-area-edge2" tint="main-color"/>
-    </composed>
-
     <area name="Switch-Monster-Disabled-Small" xywh="60,0,34,34"/>
     <grid name="Switch-Monster-Background" weightsX="0,0,1" weightsY="1,0,1" inset="0,0,0,0">
       <area xywh="0,0,0,0" sizeOverwriteH="6" sizeOverwriteV="6"/>
@@ -1944,9 +1903,6 @@
   </images>
 
   <images file="res/custom/pc-window/PC-Slot-Disabled.png" filter="nearest">
-    <composed name="incubator-toggle.background" tint="xp-color" inset="-1,-2,-2,-2" if="selected">
-      <alias ref="Window-Accent-Edge"/>
-    </composed>
     <composed name="incubator-slot.background" inset="1">
       <!--<composed if="battlebox" tint="friendship-color">
 				<alias ref="Pure-Edge" inset="1" tint="#40ffffff"/>
@@ -2459,10 +2415,6 @@
       <alias ref="ui-inputbox.default"/>
       <alias ref="ui-inputbox.selected" tint="main-color" if="selected | keyboardFocus"/>
     </composed>
-    <grid name="trade-money-value.background" weightsX="1" weightsY="0,1">
-      <alias ref="ui-inputbox.background" sizeOverwriteV="20"/>
-      <alias ref="none"/>
-    </grid>
     <composed name="ui-inputbox.background.static">
       <alias ref="ui-inputbox.default"/>
     </composed>

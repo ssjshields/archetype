@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?><themes>
 <!-- CHOOSE YOUR LOOK: these choices are theme settings now (Theme Settings in the game).
 Each include below names a theme setting instead of a file. The setting's value is the file to load,
-picked in Theme Settings in the game. Values and labels live in tools/settings.xml (group "look"). -->
+picked in Theme Settings in the game. Values and labels live in info.xml. -->
 <include filename="arch-login-background"/>
 <include filename="arch-cursors"/>
 <include filename="arch-shape"/>
