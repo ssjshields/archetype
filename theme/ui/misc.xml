@@ -326,7 +326,7 @@
         </theme>
     </theme>
 
-	<theme name="poll-window" ref="arch-plain-frame">
+	<theme name="poll-window" ref="base-frame">
 		<param name="fadeDurationShow"><int>200</int></param>
 		<param name="fadeDurationHide"><int>200</int></param>
 		<param name="border"><border>35,8,8,8</border></param>

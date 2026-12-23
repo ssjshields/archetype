@@ -31,9 +31,10 @@
 		<fallbackFontDef filename="../default/res/fonts/NotoSans-Medium.ttf"/>
 	</fontDef>
 	<fontGen/>
+	<!-- Load the scale-specific icon atlas before Archetype image definitions. -->
+	<include filename="ui_kit"/>
 	<include filename="gfx.xml"/>
 	<include filename="init.xml"/>
-	<include filename="ui_kit"/>
 	<!-- Accent both directions before the stock popover and HUD themes load. -->
 	<images>
 		<composed name="ui.style.popover.arrow.up" sizeOverwriteH="10" sizeOverwriteV="5">

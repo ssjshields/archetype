@@ -885,7 +885,7 @@
 	</theme>
 
 	<theme name="instance-matchmaking-frame" ref="new-base-frame">
-		<param name="background"><image>Login-CharSelect-Window</image></param>
+		<param name="background"><image>MM-Signup-Window</image></param>
 		<param name="border"><border>30,12,6,6</border></param>
 		<param name="minWidth"><int>480</int></param>
 		<param name="maxWidth"><int>480</int></param>

@@ -619,20 +619,12 @@
         </theme>
     </theme>
 
-	<theme name="arch-plain-frame" ref="new-base-frame" allowWildcard="true">
+	<theme name="base-frame" ref="new-base-frame" allowWildcard="true">
         <param name="background"><image>gc.background</image></param>
 		<param name="closeButtonX"><int>-22</int></param>
 		<param name="closeButtonY"><int>17</int></param>
 		<theme name="title" ref="title">
 			<param name="border"><border>19,12,2,0</border></param>
-		</theme>
-	</theme>
-	<theme name="base-frame" ref="new-base-frame" allowWildcard="true">
-        <param name="background"><image>arch.gc.machine</image></param>
-		<param name="closeButtonX"><int>-22</int></param>
-		<param name="closeButtonY"><int>17</int></param>
-		<theme name="title" ref="title">
-			<param name="border"><border>18,46,2,0</border></param>
 		</theme>
 	</theme>
 

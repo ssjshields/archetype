@@ -178,7 +178,7 @@
 	<theme name="characterselectgui" ref="logingui">
         <param name="textAlignment"><enum type="alignment">RIGHT</enum></param>
         <theme name="login-panel" ref="new-base-frame" allowWildcard="true">
- 			<param name="background"><image>Login-CharSelect-Window</image></param>
+			<param name="background"><image>arch.login.characters</image></param>
 			<param name="defaultGap"><dimension>5,5</dimension></param>
 			<param name="smallGap"><dimension>8,8</dimension></param>
 			<param name="mediumGap"><dimension>10,10</dimension></param>
@@ -1009,71 +1009,36 @@
 		<param name="titleAreaLeft"><int>11</int></param>
 		<param name="titleAreaRight"><int>-1</int></param>
 		<param name="titleAreaBottom"><int>0</int></param>
-		<param name="border"><border>6,6,0,0</border></param>
+		<param name="border"><border>0,0,0,0</border></param>
 		<param name="background"><image>none</image></param>
 		<theme name="content" ref="-defaults">
-			<param name="background"><image>alert-panel</image></param>
-			<param name="defaultGap"><dimension>0,3</dimension></param>
-			<param name="smallGap"><dimension>7,5</dimension></param>
+			<param name="defaultGap"><dimension>5,5</dimension></param>
+			<param name="smallGap"><dimension>8,8</dimension></param>
 			<param name="mediumGap"><dimension>10,10</dimension></param>
 			<param name="largeGap"><dimension>15,15</dimension></param>
 			<param name="namedGaps"><map/></param>
 			<param name="border"><border>5</border></param>
 			<theme name="label" ref="-defaults" allowWildcard="true">
-				<param name="font"><font>alphabeta-border-HUD</font></param>
-				<param name="border"><border>0,0,1,0</border></param>
-				<param name="background"><image>alert-background</image></param>
-				<param name="minHeight"><int>22</int></param>
-			</theme>
-			<theme name="label-location" ref="-defaults" allowWildcard="true">
-				<param name="background"><image>location-alert-icon-new</image></param>
-				 <param name="border"><border>0</border></param> 
-			</theme>
-			<theme name="label-money" ref="-defaults" allowWildcard="true">
-				<param name="background"><image>money-alert-icon-new</image></param>
-					<param name="border"><border>0</border></param>
-			</theme>
-			<theme name="label-time" ref="-defaults" allowWildcard="true">
-				<param name="background"><image>time-alert-icon-new</image></param>
-					 <param name="border"><border>0</border></param> 
-			</theme>
-			<theme name="label-repel" ref="-defaults" allowWildcard="true">
-				<param name="background"><image>repel-alert-icon-new</image></param>
-					 <param name="border"><border>0</border></param> 
+				<param name="font"><font>main-border-thick</font></param>
+				<param name="border"><border>0,0,0,0</border></param>
 			</theme>
 			<theme name="label-position" ref="-defaults" allowWildcard="true">
 				<param name="background"><image>hud.staff.pin.desktop</image></param>
-					 <param name="border"><border>0</border></param>
 				<param name="minWidth"><int>24</int></param>
 				<param name="minHeight"><int>24</int></param>
+				<param name="border"><border>0</border></param>
 			</theme>
 			<theme name="label-ram" ref="-defaults" allowWildcard="true">
 				<param name="background"><image>hud.staff.memory.desktop</image></param>
-					 <param name="border"><border>0</border></param> 
 				<param name="minWidth"><int>24</int></param>
 				<param name="minHeight"><int>24</int></param>
+				<param name="border"><border>0</border></param>
 			</theme>
 			<theme name="label-uptime" ref="-defaults" allowWildcard="true">
 				<param name="background"><image>hud.staff.stopwatch.desktop</image></param>
-					 <param name="border"><border>0</border></param> 
 				<param name="minWidth"><int>24</int></param>
 				<param name="minHeight"><int>24</int></param>
-			</theme>
-			<theme name="label-mail" ref="-defaults" allowWildcard="true">
-				<param name="background"><image>mail-alert-icon-new</image></param>
-				   <param name="border"><border>0</border></param> 
-			</theme>
-			<theme name="label-time-day" ref="-defaults" allowWildcard="true">
-				<param name="background"><image>sun-alert-icon-new</image></param>
-					 <param name="border"><border>0</border></param> 
-			</theme>
-			<theme name="label-time-night" ref="-defaults" allowWildcard="true">
-				<param name="background"><image>moon-alert-icon-new</image></param>
-					 <param name="border"><border>0</border></param> 
-			</theme>
-			<theme name="label-time-morning" ref="-defaults" allowWildcard="true">
-				<param name="background"><image>sun-up-alert-icon-new</image></param>
-					 <param name="border"><border>0</border></param> 
+				<param name="border"><border>0</border></param>
 			</theme>
 		</theme>
 	</theme>
@@ -1124,30 +1089,10 @@
 		</theme>
 	</theme>
 
-	<images file="res/custom/channel-title.png" filter="nearest">
-		<area name="arch.channel.title" xywh="*" tint="font-main-color"/>
-	</images>
-	<images>
-		<composed name="arch.channel.window">
-			<alias ref="Window-Background-Highlight"/>
-			<grid weightsX="0,1" weightsY="0,1" inset="10,15,0,0">
-				<alias ref="ui.icon.channel.16" tint="icon-color" sizeOverwriteH="16" sizeOverwriteV="16"/>
-				<alias ref="none"/>
-				<alias ref="none"/>
-				<alias ref="none"/>
-			</grid>
-			<grid weightsX="0,1" weightsY="0,1" inset="9,50,0,0">
-				<alias ref="arch.channel.title"/>
-				<alias ref="none"/>
-				<alias ref="none"/>
-				<alias ref="none"/>
-			</grid>
-		</composed>
-	</images>
 	<theme name="channelwidget" ref="-defaults">
 		<theme name="dialoglayout" ref="-defaults" allowWildcard="true">
-			<param name="background"><image>arch.channel.window</image></param>
-			<param name="border"><border>49,20,20,20</border></param>
+			<param name="background"><image>ui-popup.background</image></param>
+			<param name="border"><border>20</border></param>
 			<param name="defaultGap"><dimension>5,5</dimension></param>
 			<param name="smallGap"><dimension>8,8</dimension></param>
 			<param name="mediumGap"><dimension>10,10</dimension></param>

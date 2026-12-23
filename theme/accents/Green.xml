@@ -2,5 +2,6 @@
 <themes>
 	<!-- Accent Color: Green. Sets the main color and the Encounter Tracker ball color. -->
 	<constantDef name="main-color"><color>#82d40c</color></constantDef>
+	<constantDef name="counter-main-color"><color>#82d40c</color></constantDef>
 	<constantDef name="counter-ball-color"><color>#82d40c</color></constantDef>
 </themes>

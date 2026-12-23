@@ -695,47 +695,56 @@
     </select>
   </images>
 
-  <images file="res/custom/main/Header-Icons.png" filter="linear">
-    <area name="close-handle" xywh="0,0,11,12" inset="2,3,3,3"/>
+  <images file="res/custom/main/Header-Close.png" filter="linear">
+    <area name="arch.header.x" xywh="0,0,40,40" sizeOverwriteH="20" sizeOverwriteV="20"/>
+    <composed name="arch.header.close" sizeOverwriteH="11" sizeOverwriteV="12">
+      <alias ref="arch.header.x" center="true" inset="-4,-4,-4,-5"/>
+    </composed>
+    <composed name="arch.encounter.close" sizeOverwriteH="9" sizeOverwriteV="12">
+      <alias ref="arch.header.x" center="true" inset="-4,-5,-4,-6"/>
+    </composed>
     <select name="frame.closebutton.background" tint="font-main-color">
-      <alias ref="close-handle" if="hover"/>
-      <alias ref="close-handle" tint="#b0ffffff"/>
+      <alias ref="arch.header.close" if="hover"/>
+      <alias ref="arch.header.close" tint="#b0ffffff"/>
     </select>
     <select name="frame.closebutton-summary.background">
-      <alias ref="close-handle" if="hover"/>
-      <alias ref="close-handle" tint="#b0ffffff"/>
+      <alias ref="arch.header.close" if="hover"/>
+      <alias ref="arch.header.close" tint="#b0ffffff"/>
     </select>
-    <select name="frame.closebutton-chat" tint="font-main-color" center="true" inset="2,2,-2,-2">
-      <alias ref="close-handle" if="hover"/>
-      <alias ref="close-handle" tint="#b0ffffff"/>
+    <select name="frame.closebutton-chat" tint="font-main-color">
+      <alias ref="arch.header.close" if="hover"/>
+      <alias ref="arch.header.close" tint="#b0ffffff"/>
     </select>
 
-    <area name="minimize-handle" xywh="12,0,8,3" center="true" inset="0,0,0,0"/>
+  </images>
+
+  <images>
+    <composed name="minimize-handle" center="true" sizeOverwriteH="8" sizeOverwriteV="3">
+      <alias ref="Pure" tint="#f7f7f7" inset="0,0,1,0"/>
+      <alias ref="Pure" inset="1,1,1,1"/>
+    </composed>
     <select name="frame.minimizebutton.background" tint="font-main-color">
       <alias ref="minimize-handle" if="hover"/>
       <alias ref="minimize-handle" tint="#b0ffffff"/>
     </select>
 
-    <area name="minimize-handle-enc" xywh="12,0,8,3" center="true" inset="0,0,0,0"/>
     <select name="frame.minimizebutton.background.enc" tint="counter-min-max-button-color">
       <alias ref="minimize-handle" if="hover"/>
       <alias ref="minimize-handle" tint="#b0ffffff"/>
     </select>
   </images>
 
-  <images file="res/custom/main/Header-Icons2.png" filter="linear">
-    <area name="close-handle" xywh="0,0,9,12" inset="2,5,3,3"/>
+  <images>
     <select name="frame.closebutton.background.encounter" tint="counter-min-max-button-color">
-      <alias ref="close-handle" if="hover"/>
-      <alias ref="close-handle" tint="#b0ffffff"/>
+      <alias ref="arch.encounter.close" if="hover"/>
+      <alias ref="arch.encounter.close" tint="#b0ffffff"/>
     </select>
   </images>
 
-  <images file="res/custom/main/Expand.png" filter="nearest">
-    <area name="maximize-handle" xywh="*" inset="-3,0,1,0"/>
+  <images>
     <select name="frame.maximizebutton.background" tint="counter-min-max-button-color">
-      <alias ref="maximize-handle" if="hover"/>
-      <alias ref="maximize-handle" tint="#b0ffffff"/>
+      <alias ref="ui.icon.expand.10" center="true" inset="-1,0,1,0" if="hover"/>
+      <alias ref="ui.icon.expand.10" center="true" inset="-1,0,1,0" tint="#b0ffffff"/>
     </select>
   </images>
 
@@ -1321,55 +1330,82 @@
 
   </images>
 
-  <images file="res/custom/settings/Settings-Icon.png" filter="linear">
-    <area name="Settings-Icon" xywh="*" splitx="L17,R0" splity="T17,B0"/>
+  <images>
+    <grid name="Settings-Icon" weightsX="0,1" weightsY="0,1">
+      <alias ref="ui.icon.settings.18" sizeOverwriteH="18" sizeOverwriteV="18"/>
+      <alias ref="none"/>
+      <alias ref="none"/>
+      <alias ref="none"/>
+    </grid>
     <composed name="Settings-Window">
       <alias ref="Window-Background-Highlight"/>
-      <alias ref="Settings-Icon" tint="icon-color" inset="10,15,0,0"/>
+      <alias ref="Settings-Icon" tint="icon-color" inset="9,14,0,0"/>
     </composed>
   </images>
 
-  <images file="res/custom/faq/FAQ-Icon.png" filter="linear">
-    <area name="FAQ-Icon" xywh="*" splitx="L17,R0" splity="T17,B0"/>
+  <images>
+    <grid name="FAQ-Icon" weightsX="0,1" weightsY="0,1">
+      <alias ref="ui.icon.help.18" sizeOverwriteH="18" sizeOverwriteV="18"/>
+      <alias ref="none"/>
+      <alias ref="none"/>
+      <alias ref="none"/>
+    </grid>
     <composed name="FAQ-Window">
       <alias ref="Window-Background-Highlight"/>
-      <alias ref="FAQ-Icon" tint="icon-color" inset="10,15,0,0"/>
+      <alias ref="FAQ-Icon" tint="icon-color" inset="9,14,0,0"/>
     </composed>
   </images>
 
-  <images file="res/custom/login/Login-CharSelect-Icon.png" filter="linear">
-    <area name="Login-CharSelect-Icon" xywh="*" splitx="L17,R0" splity="T17,B0"/>
-    <composed name="Login-CharSelect-Window">
-      <alias ref="Window-Background-Highlight"/>
-      <alias ref="Login-CharSelect-Icon" tint="icon-color" inset="10,15,0,0"/>
-    </composed>
-    <composed name="Social-Window">
-      <alias ref="Login-CharSelect-Window"/>
-      <alias ref="Tabbox-Background"/>
-    </composed>
-  </images>
-
-  <images file="res/custom/login/Login-Icon.png" filter="linear">
-    <area name="Login-Icon" xywh="*" splitx="L17,R0" splity="T17,B0"/>
+  <images>
     <composed name="Login-Window">
       <alias ref="Window-Background-Highlight"/>
-      <alias ref="Login-Icon" tint="icon-color" inset="10,15,0,0"/>
+      <grid weightsX="0,1" weightsY="0,1" inset="9,14,0,0">
+        <alias ref="ui.icon.player.18" tint="icon-color" sizeOverwriteH="18" sizeOverwriteV="18"/>
+        <alias ref="none"/>
+        <alias ref="none"/>
+        <alias ref="none"/>
+      </grid>
     </composed>
-  </images>
-
-  <images file="res/custom/login/Login-Server-Icon.png" filter="linear">
-    <area name="Login-Server-Icon" xywh="*" splitx="L17,R0" splity="T17,B0"/>
     <composed name="Login-Server-Window">
       <alias ref="Window-Background-Highlight"/>
-      <alias ref="Login-Server-Icon" tint="icon-color" inset="10,15,0,0"/>
+      <grid weightsX="0,1" weightsY="0,1" inset="9,14,0,0">
+        <alias ref="ui.icon.network.18" tint="icon-color" sizeOverwriteH="18" sizeOverwriteV="18"/>
+        <alias ref="none"/>
+        <alias ref="none"/>
+        <alias ref="none"/>
+      </grid>
     </composed>
+    <composed name="arch.login.characters">
+      <alias ref="Window-Background-Highlight"/>
+      <grid weightsX="0,1" weightsY="0,1" inset="9,14,0,0">
+        <alias ref="ui.icon.friends.18" tint="icon-color" sizeOverwriteH="18" sizeOverwriteV="18"/>
+        <alias ref="none"/>
+        <alias ref="none"/>
+        <alias ref="none"/>
+      </grid>
+    </composed>
+    <composed name="Social-Window">
+      <alias ref="arch.login.characters"/>
+      <alias ref="Tabbox-Background"/>
+    </composed>
+    <grid name="arch.community.icon" weightsX="0,1" weightsY="0,1">
+      <alias ref="ui.icon.community.18" sizeOverwriteH="18" sizeOverwriteV="18"/>
+      <alias ref="none"/>
+      <alias ref="none"/>
+      <alias ref="none"/>
+    </grid>
   </images>
 
-  <images file="res/custom/pc-window/PC-Icon.png" filter="linear">
-    <area name="PC-Icon" xywh="*" splitx="L17,R0" splity="T17,B0"/>
+  <images>
+    <grid name="PC-Icon" weightsX="0,1" weightsY="0,1">
+      <alias ref="ui.icon.pc.18" sizeOverwriteH="18" sizeOverwriteV="18"/>
+      <alias ref="none"/>
+      <alias ref="none"/>
+      <alias ref="none"/>
+    </grid>
     <composed name="PC-Window">
       <alias ref="Window-Background-Highlight"/>
-      <alias ref="PC-Icon" tint="icon-color" inset="10,15,0,0"/>
+      <alias ref="PC-Icon" tint="icon-color" inset="9,14,0,0"/>
     </composed>
     <composed name="PC-Mon-Background" sizeOverwriteH="12" sizeOverwriteV="12" inset="-33,1,-40,0">
       <alias ref="PC-Mon-Background-Base"/>
@@ -1377,8 +1413,13 @@
     </composed>
   </images>
 
-  <images file="res/custom/login/Login-Server-Overlay-Icons.png" filter="linear">
-    <area name="Login-Server-Overlay-Icons" xywh="*" center="true"/>
+  <images>
+    <!-- Preserve the three server column centers of the 316 by 154 overlay. -->
+    <composed name="Login-Server-Overlay-Icons" sizeOverwriteH="316" sizeOverwriteV="154" center="true">
+      <alias ref="ui.icon.player-search.16" center="true" inset="-26,-100,26,100"/>
+      <alias ref="ui.icon.network.16" center="true" inset="-26,0,26,0"/>
+      <alias ref="ui.icon.forgot-password.16" center="true" inset="-26,100,26,-100"/>
+    </composed>
     <grid name="Login-Server-Overlay-Background" weightsX="1" weightsY="0,0,1" inset="34,5,5,5">
       <alias ref="Pure-Top-Edge" sizeOverwriteV="34"/>
       <alias ref="Window-Accent-Edge" inset="20,17,-18,17" sizeOverwriteV="43"/>
@@ -1390,19 +1431,29 @@
     </composed>
   </images>
 
-  <images file="res/custom/login/Mod-Management-Icon.png" filter="linear">
-    <area name="Mod-Management-Icon" xywh="*" splitx="L17,R0" splity="T17,B0"/>
+  <images>
+    <grid name="Mod-Management-Icon" weightsX="0,1" weightsY="0,1">
+      <alias ref="ui.icon.mods.18" sizeOverwriteH="18" sizeOverwriteV="18"/>
+      <alias ref="none"/>
+      <alias ref="none"/>
+      <alias ref="none"/>
+    </grid>
     <composed name="Mod-Management-Window">
       <alias ref="Window-Background-Highlight"/>
-      <alias ref="Mod-Management-Icon" tint="icon-color" inset="10,15,0,0"/>
+      <alias ref="Mod-Management-Icon" tint="icon-color" inset="9,13,0,0"/>
     </composed>
   </images>
 
-  <images file="res/custom/chat/Chat-Icon.png" filter="linear">
-    <area name="Chat-Icon" xywh="*" splitx="L17,R0" splity="T17,B0"/>
+  <images>
+    <grid name="Chat-Icon" weightsX="0,1" weightsY="0,1">
+      <alias ref="ui.icon.chat.18" sizeOverwriteH="18" sizeOverwriteV="18"/>
+      <alias ref="none"/>
+      <alias ref="none"/>
+      <alias ref="none"/>
+    </grid>
     <composed name="Chat-Window">
       <alias ref="Window-Background-Highlight"/>
-      <alias ref="Chat-Icon" tint="icon-color" inset="10,15,0,0"/>
+      <alias ref="Chat-Icon" tint="icon-color" inset="9,14,0,0"/>
     </composed>
   </images>
 
@@ -1415,99 +1466,145 @@
           <alias ref="Sub-Color-Pure"/>
           <alias ref="ui-button.default" inset="3,6"/>
           <alias ref="Pure-Bottom-Edge-2px" inset="4,7" if="hover" tint="main-color"/>
-          <alias ref="Chat-Icon" center="true" inset="1,1,-1,-1" tint="icon-color"/>
+          <alias ref="Chat-Icon" center="true" tint="icon-color"/>
         </composed>
         <alias ref="Chat-Minimized-Icon" sizeOverwriteH="15" tint="font-main-color"/>
       </grid>
     </composed>
   </images>
 
-  <images file="res/custom/chat/Chat-Close-Button.png" filter="linear">
-    <composed name="Chat-Close-Button">
-      <alias ref="special-ui-button.background"/>
-      <area xywh="*"/>
-    </composed>
-  </images>
 
-  <images file="res/custom/top-left-notification/Alert-Icon.png" filter="linear">
-    <area name="Alert-Icon" xywh="*" tint="sub-color"/>
-  </images>
-
-  <images file="res/custom/top-left-notification/Money-Alert-Icon.png" filter="linear">
-    <area name="Money-Alert-Icon" xywh="*" splitx="L17,R0" splity="T17,B0"/>
-    <composed name="money-alert-icon-new">
-      <alias ref="Alert-Icon"/>
-      <alias ref="Money-Alert-Icon" tint="icon-color" inset="3,12,-3,-12"/>
-    </composed>
-  </images>
-
-  <images file="res/custom/top-left-notification/Moon-Alert-Icon.png" filter="linear">
-    <area name="Moon-Alert-Icon" xywh="*" splitx="L17,R0" splity="T17,B0"/>
-    <composed name="moon-alert-icon-new">
-      <alias ref="Alert-Icon"/>
-      <alias ref="Moon-Alert-Icon" tint="icon-color" inset="3,12,-3,-12"/>
-    </composed>
-  </images>
-
-  <images file="res/custom/top-left-notification/Sun-Up-Alert-Icon.png" filter="linear">
-    <area name="Sun-Up-Alert-Icon" xywh="*" splitx="L17,R0" splity="T17,B0"/>
-    <composed name="sun-up-alert-icon-new">
-      <alias ref="Alert-Icon"/>
-      <alias ref="Sun-Up-Alert-Icon" tint="icon-color" inset="3,12,-3,-12"/>
-    </composed>
-  </images>
-
-  <images file="res/custom/top-left-notification/Sun-Alert-Icon.png" filter="linear">
-    <area name="Sun-Alert-Icon" xywh="*" splitx="L17,R0" splity="T17,B0"/>
-    <composed name="sun-alert-icon-new">
-      <alias ref="Alert-Icon"/>
-      <alias ref="Sun-Alert-Icon" tint="icon-color" inset="3,12,-3,-12"/>
-    </composed>
-  </images>
-
-  <images file="res/custom/top-left-notification/Active-Alert-Icon.png" filter="linear">
-    <area name="Active-Alert-Icon" xywh="*" splitx="L17,R0" splity="T17,B0"/>
-    <composed name="active-alert-icon-new">
-      <alias ref="Alert-Icon"/>
-      <alias ref="Active-Alert-Icon" tint="icon-color" inset="3,12,-3,-12"/>
-    </composed>
-  </images>
-
-  <images file="res/custom/top-left-notification/Time-Alert-Icon.png" filter="linear">
-    <area name="Time-Alert-Icon" xywh="*" splitx="L17,R0" splity="T17,B0"/>
-    <composed name="time-alert-icon-new">
-      <alias ref="Alert-Icon"/>
-      <alias ref="Time-Alert-Icon" tint="icon-color" inset="3,12,-3,-12"/>
-    </composed>
-  </images>
-
-  <images file="res/custom/top-left-notification/Donator-Alert-Icon.png" filter="linear">
-    <area name="Donator-Alert-Icon" xywh="*" splitx="L17,R0" splity="T17,B0"/>
-    <composed name="donator-alert-icon-new">
-      <alias ref="Alert-Icon"/>
-      <alias ref="Donator-Alert-Icon" tint="icon-color" inset="3,12,-3,-12"/>
-    </composed>
-  </images>
-
-<images file="res/custom/top-left-notification/alert-background.png" filter="nearest">
-    <area name="alert-background-fade" xywh="0,0,201,3" tint="sub-color"/>
-    <grid name="alert-background" weightsX="0,0,1" weightsY="1" inset="0,-44,0,0">
-      <alias ref="Pure-Left-Edge-3px" tint="main-color" sizeOverwriteH="3"/>
-      <area xywh="*" tint="sub-color" sizeOverwriteH="201"/>
+  <images>
+    <grid name="Money-Alert-Icon" weightsX="0,1" weightsY="0,1">
+      <alias ref="ui.icon.coin.18" sizeOverwriteH="18" sizeOverwriteV="18"/>
+      <alias ref="none"/>
+      <alias ref="none"/>
       <alias ref="none"/>
     </grid>
-    <grid name="alert-panel" weightsX="1" weightsY="0,0,1" inset="28,5,-28,-5">
-      <grid weightsX="0,0,1" weightsY="1">
-        <alias ref="Pure" tint="main-color" sizeOverwriteH="3" inset="0,-18"/>
-        <alias ref="alert-background-fade" sizeOverwriteH="201" inset="-1,0,-4,0"/>
-        <alias ref="none"/>
-      </grid>
-      <grid weightsX="0,0,1" weightsY="1" inset="22,0,-22,0">
-        <alias ref="Pure" tint="main-color" sizeOverwriteH="3" inset="0,-18"/>
-        <alias ref="alert-background-fade" sizeOverwriteH="201" inset="4,0,-9,0"/>
-        <alias ref="none"/>
-      </grid>
-      <alias ref="none" tint="sub-color"/>
+  </images>
+
+
+
+
+
+  <images>
+    <grid name="Time-Alert-Icon" weightsX="0,1" weightsY="0,1">
+      <alias ref="ui.icon.clock.18" sizeOverwriteH="18" sizeOverwriteV="18"/>
+      <alias ref="none"/>
+      <alias ref="none"/>
+      <alias ref="none"/>
+    </grid>
+  </images>
+
+  <images>
+    <grid name="Donator-Alert-Icon" weightsX="0,1" weightsY="0,1">
+      <alias ref="ui.icon.vip.18" sizeOverwriteH="18" sizeOverwriteV="18"/>
+      <alias ref="none"/>
+      <alias ref="none"/>
+      <alias ref="none"/>
+    </grid>
+  </images>
+
+
+  <images>
+    <!-- HUD fade: widths are proportional to the original 201-column alpha profile. -->
+    <grid name="alert-background-fade" tint="sub-color" weightsY="1" weightsX="55,8,4,7,2,3,2,2,1,4,1,2,1,1,3,1,1,1,1,1,2,1,1,1,1,2,1,1,2,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,2,4,17">
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#D9FFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#D8FFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#D7FFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#D6FFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#D5FFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#D4FFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#D3FFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#D2FFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#D1FFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#D0FFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#CFFFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#CEFFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#CDFFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#CCFFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#CBFFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#CAFFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#C9FFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#C8FFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#C7FFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#C6FFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#C5FFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#C4FFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#C2FFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#C1FFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#C0FFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#BFFFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#BDFFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#BCFFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#BAFFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#B8FFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#B7FFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#B5FFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#B4FFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#B3FFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#B1FFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#AFFFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#ADFFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#ACFFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#AAFFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#A8FFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#A5FFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#A4FFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#A1FFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#9FFFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#9DFFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#9AFFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#97FFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#94FFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#91FFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#8EFFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#8BFFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#88FFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#84FFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#81FFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#7CFFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#79FFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#76FFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#72FFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#6DFFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#69FFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#64FFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#60FFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#5CFFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#57FFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#52FFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#4EFFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#4AFFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#45FFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#41FFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#3CFFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#38FFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#35FFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#30FFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#2DFFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#29FFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#25FFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#22FFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#1EFFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#1BFFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#19FFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#16FFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#13FFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#11FFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#0FFFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#0DFFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#0BFFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#0AFFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#08FFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#07FFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#06FFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#05FFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#04FFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#03FFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#02FFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#01FFFFFF"/>
+      <alias ref="Pure" sizeOverwriteH="0" sizeOverwriteV="3" tint="#00FFFFFF"/>
     </grid>
   </images>
 
@@ -1531,57 +1628,67 @@
     </composed>
   </images>
 
-  <images file="res/custom/bag/Search-Icon.png" filter="linear">
-    <area name="Search-Icon" xywh="*" splitx="L1,R17" splity="T1,B17" inset="-5,-4,5,4" tint="icon-color"/>
+  <images>
+    <grid name="Search-Icon" weightsX="1,0" weightsY="1,0" inset="-5,-4,5,4" tint="icon-color">
+      <alias ref="none"/>
+      <alias ref="none"/>
+      <alias ref="none"/>
+      <alias ref="ui.icon.search.18" sizeOverwriteH="18" sizeOverwriteV="18"/>
+    </grid>
     <composed name="Search-Icon-Bag">
       <alias ref="Search-Icon" inset="0,2,0,-2"/>
     </composed>
   </images>
 
-  <images file="res/custom/instance/Instance-Icon.png" filter="linear">
-    <area name="Instance-Icon" xywh="*" splitx="L17,R0" splity="T17,B0"/>
+  <images>
+    <grid name="Instance-Icon" weightsX="0,1" weightsY="0,1">
+      <alias ref="ui.icon.info.18" sizeOverwriteH="18" sizeOverwriteV="18"/>
+      <alias ref="none"/>
+      <alias ref="none"/>
+      <alias ref="none"/>
+    </grid>
     <composed name="Battle-Run-Overlay">
       <alias ref="Sub-Color-Pure-Edge" tint="#80FFFFFF"/>
       <alias ref="Window-Accent-Edge" tint="accent-color" inset="1"/>
       <alias ref="Button-Color-Pure-Edge" inset="2"/>
-      <alias ref="Instance-Icon" tint="icon-color" inset="11,6"/>
+      <alias ref="Instance-Icon" tint="icon-color" center="true"/>
     </composed>
     <grid name="Battle-Run-Icon" weightsX="0,0,1" weightsY="1,0,1" inset="0,0,0,0">
-      <area xywh="0,0,0,0" sizeOverwriteH="10" sizeOverwriteV="1"/>
-      <area xywh="0,0,0,0" sizeOverwriteH="38" sizeOverwriteV="1"/>
-      <area xywh="0,0,0,0" sizeOverwriteH="1" sizeOverwriteV="1"/>
-      <area xywh="0,0,0,0" sizeOverwriteH="10" sizeOverwriteV="28"/>
+      <alias ref="none" sizeOverwriteH="10" sizeOverwriteV="1"/>
+      <alias ref="none" sizeOverwriteH="38" sizeOverwriteV="1"/>
+      <alias ref="none" sizeOverwriteH="1" sizeOverwriteV="1"/>
+      <alias ref="none" sizeOverwriteH="10" sizeOverwriteV="28"/>
       <alias ref="Battle-Run-Overlay" sizeOverwriteH="38" sizeOverwriteV="28"/>
-      <area xywh="0,0,0,0" sizeOverwriteH="1" sizeOverwriteV="28"/>
-      <area xywh="0,0,0,0" sizeOverwriteH="10" sizeOverwriteV="1"/>
-      <area xywh="0,0,0,0" sizeOverwriteH="38" sizeOverwriteV="1"/>
-      <area xywh="0,0,0,0" sizeOverwriteH="1" sizeOverwriteV="1"/>
+      <alias ref="none" sizeOverwriteH="1" sizeOverwriteV="28"/>
+      <alias ref="none" sizeOverwriteH="10" sizeOverwriteV="1"/>
+      <alias ref="none" sizeOverwriteH="38" sizeOverwriteV="1"/>
+      <alias ref="none" sizeOverwriteH="1" sizeOverwriteV="1"/>
     </grid>
     <composed name="Instance-Window">
       <alias ref="Window-Background-Highlight"/>
-      <alias ref="Instance-Icon" tint="icon-color" inset="10,15,0,0"/>
-    </composed>
-    <composed name="repel-alert-icon-new">
-      <alias ref="Alert-Icon"/>
-      <alias ref="Instance-Icon" tint="icon-color" inset="3,12,-3,-12"/>
+      <alias ref="Instance-Icon" tint="icon-color" inset="9,14,0,0"/>
     </composed>
   </images>
 
-  <images file="res/custom/pvp/Team-Icon.png" filter="linear">
-    <area name="Team-Icon" xywh="*" splitx="L25,R0" splity="T25,B0"/>
+  <images>
     <composed name="Team-Window">
       <alias ref="Tabbed-Window-Background-Highlight"/>
-      <alias ref="Team-Icon" tint="icon-color" inset="6,11,0,0"/>
+      <grid weightsX="0,1" weightsY="0,1" inset="9,14,0,0">
+        <alias ref="ui.icon.team.18" tint="icon-color" sizeOverwriteH="18" sizeOverwriteV="18"/>
+        <alias ref="none"/>
+        <alias ref="none"/>
+        <alias ref="none"/>
+      </grid>
     </composed>
   </images>
 
   <images file="res/custom/battle/Rotate-Icon.png" filter="linear">
-    <area name="Rotate-Icon" xywh="*" splitx="L17,R0" splity="T17,B0"/>
+    <area name="Rotate-Icon" xywh="0,0,32,32"/>
     <composed name="Battle-Rotate-Overlay">
       <alias ref="Sub-Color-Pure-Edge" tint="#80FFFFFF"/>
       <alias ref="Window-Accent-Edge" tint="accent-color" inset="1"/>
       <alias ref="Button-Color-Pure-Edge" inset="2"/>
-      <alias ref="Rotate-Icon" tint="icon-color" inset="11,6"/>
+      <alias ref="Rotate-Icon" tint="icon-color" inset="6,11,6,11"/>
     </composed>
     <grid name="Battle-Rotate-Icon" weightsX="0,0,1" weightsY="1,0,1" inset="0,0,0,0">
       <area xywh="0,0,0,0" sizeOverwriteH="10" sizeOverwriteV="1"/>
@@ -1596,36 +1703,46 @@
     </grid>
   </images>
 
-  <images file="res/custom/battle/Fight-Icon.png" filter="linear">
-    <area name="Fight-Icon" xywh="*" splitx="17,R0" splity="17,B0"/>
+  <images>
+    <grid name="Fight-Icon" weightsX="0,1" weightsY="0,1">
+      <alias ref="ui.icon.battle.18" sizeOverwriteH="18" sizeOverwriteV="18"/>
+      <alias ref="none"/>
+      <alias ref="none"/>
+      <alias ref="none"/>
+    </grid>
     <composed name="Move-Relearner-Window">
       <alias ref="Window-Background-Highlight"/>
-      <alias ref="Fight-Icon" tint="icon-color" inset="10,15,0,0"/>
+      <alias ref="Fight-Icon" tint="icon-color" inset="9,14,0,0"/>
     </composed>
     <composed name="Battle-Fight-Overlay">
       <alias ref="Sub-Color-Pure-Edge" tint="#80FFFFFF"/>
       <alias ref="Window-Accent-Edge" tint="accent-color" inset="1"/>
       <alias ref="Button-Color-Pure-Edge" inset="2"/>
-      <alias ref="Fight-Icon" tint="icon-color" inset="11,6"/>
+      <alias ref="Fight-Icon" tint="icon-color" center="true"/>
     </composed>
     <grid name="Battle-Fight-Icon" weightsX="0,0,1" weightsY="1,0,1" inset="0,0,0,0">
-      <area xywh="0,0,0,0" sizeOverwriteH="10" sizeOverwriteV="1"/>
-      <area xywh="0,0,0,0" sizeOverwriteH="38" sizeOverwriteV="1"/>
-      <area xywh="0,0,0,0" sizeOverwriteH="1" sizeOverwriteV="1"/>
-      <area xywh="0,0,0,0" sizeOverwriteH="10" sizeOverwriteV="28"/>
+      <alias ref="none" sizeOverwriteH="10" sizeOverwriteV="1"/>
+      <alias ref="none" sizeOverwriteH="38" sizeOverwriteV="1"/>
+      <alias ref="none" sizeOverwriteH="1" sizeOverwriteV="1"/>
+      <alias ref="none" sizeOverwriteH="10" sizeOverwriteV="28"/>
       <alias ref="Battle-Fight-Overlay" sizeOverwriteH="38" sizeOverwriteV="28"/>
-      <area xywh="0,0,0,0" sizeOverwriteH="1" sizeOverwriteV="28"/>
-      <area xywh="0,0,0,0" sizeOverwriteH="10" sizeOverwriteV="1"/>
-      <area xywh="0,0,0,0" sizeOverwriteH="38" sizeOverwriteV="1"/>
-      <area xywh="0,0,0,0" sizeOverwriteH="1" sizeOverwriteV="1"/>
+      <alias ref="none" sizeOverwriteH="1" sizeOverwriteV="28"/>
+      <alias ref="none" sizeOverwriteH="10" sizeOverwriteV="1"/>
+      <alias ref="none" sizeOverwriteH="38" sizeOverwriteV="1"/>
+      <alias ref="none" sizeOverwriteH="1" sizeOverwriteV="1"/>
     </grid>
   </images>
 
-  <images file="res/custom/pvp/MM-Icon.png" filter="linear">
-    <area name="MM-Icon" xywh="*" splitx="L17,R0" splity="T17,B0"/>
+  <images>
+    <grid name="MM-Icon" weightsX="0,1" weightsY="0,1">
+      <alias ref="ui.icon.matchmaking.18" sizeOverwriteH="18" sizeOverwriteV="18"/>
+      <alias ref="none"/>
+      <alias ref="none"/>
+      <alias ref="none"/>
+    </grid>
     <composed name="MM-Signup-Window">
       <alias ref="Window-Background-Highlight"/>
-      <alias ref="MM-Icon" tint="icon-color" inset="10,15,0,0"/>
+      <alias ref="MM-Icon" tint="icon-color" inset="9,14,0,0"/>
     </composed>
     <composed name="Tournament-Window">
       <alias ref="MM-Signup-Window"/>
@@ -1633,15 +1750,20 @@
     </composed>
   </images>
 
-  <images file="res/custom/dex/PokeDex-Icon.png" filter="linear">
-    <area name="PokeDex-Icon" xywh="*" splitx="L17,R0" splity="T17,B0"/>
+  <images>
+    <grid name="PokeDex-Icon" weightsX="0,1" weightsY="0,1">
+      <alias ref="ui.icon.dex.18" sizeOverwriteH="18" sizeOverwriteV="18"/>
+      <alias ref="none"/>
+      <alias ref="none"/>
+      <alias ref="none"/>
+    </grid>
     <composed name="PokeDex-Window">
       <alias ref="Window-Background-Highlight"/>
       <grid weightsX="1" weightsY="0,1" inset="34,5,5,5">
         <alias ref="Pure-Top-Edge" tint="button-color" sizeOverwriteV="32"/>
         <alias ref="none"/>
       </grid>
-      <alias ref="PokeDex-Icon" tint="icon-color" inset="10,15,0,0"/>
+      <alias ref="PokeDex-Icon" tint="icon-color" inset="9,14,0,0"/>
     </composed>
     <composed name="dex-button-active1">
       <alias ref="Gradient-Pure-Bottom-Edge-2px" tint="main-color"/>
@@ -1689,7 +1811,7 @@
   </images>
 
   <images file="res/custom/summary/Rename-Icon.png" filter="linear">
-    <area name="Rename-Icon" xywh="*" splitx="L17,R0" splity="T17,B0"/>
+    <area name="Rename-Icon" xywh="0,0,32,32"/>
     <composed name="Summary-Icon-Overlay" inset="-192,208,175,2">
       <composed>
         <alias ref="Sub-Color-Pure-Edge"/>
@@ -1699,22 +1821,36 @@
       <composed inset="32,0,-32,0">
         <alias ref="Sub-Color-Pure-Edge"/>
         <alias ref="Button-Color-Pure-Edge" tint="#80ffffff"/>
-        <alias ref="Rename-Icon" tint="icon-color" inset="4,8,-4,-8"/>
+        <grid weightsX="0,1" weightsY="0,1" inset="5,9,-5,-9">
+          <alias ref="Rename-Icon" tint="icon-color" sizeOverwriteH="16" sizeOverwriteV="16"/>
+          <alias ref="none"/>
+          <alias ref="none"/>
+          <alias ref="none"/>
+        </grid>
       </composed>
     </composed>
   </images>
 
   <images file="res/custom/Trade-Icon.png" filter="linear">
-    <area name="Trade-Icon" xywh="*" splitx="L17,R0" splity="T17,B0"/>
+    <area name="Trade-Icon" xywh="0,0,32,32"/>
     <composed name="Trade-Window">
       <alias ref="Window-Background-Highlight"/>
-      <alias ref="Trade-Icon" tint="icon-color" inset="10,15,0,0"/>
+      <grid weightsX="0,1" weightsY="0,1" inset="10,14,0,0">
+        <alias ref="Trade-Icon" tint="icon-color" sizeOverwriteH="16" sizeOverwriteV="16"/>
+        <alias ref="none"/>
+        <alias ref="none"/>
+        <alias ref="none"/>
+      </grid>
     </composed>
+  </images>
+
+  <images file="res/custom/battle/Battle-Switch-Icon.png" filter="linear">
+    <area name="Battle-Switch-Arrows" xywh="0,0,32,32"/>
     <composed name="Battle-Switch-Overlay">
       <alias ref="Sub-Color-Pure-Edge" tint="#80FFFFFF"/>
       <alias ref="Window-Accent-Edge" tint="accent-color" inset="1"/>
       <alias ref="Button-Color-Pure-Edge" inset="2"/>
-      <alias ref="Trade-Icon" tint="icon-color" inset="11,6"/>
+      <alias ref="Battle-Switch-Arrows" tint="icon-color" inset="6,11,6,11"/>
     </composed>
     <grid name="Battle-Switch-Icon" weightsX="0,0,1" weightsY="1,0,1" inset="0,0,0,0">
       <area xywh="0,0,0,0" sizeOverwriteH="10" sizeOverwriteV="1"/>
@@ -1729,36 +1865,51 @@
     </grid>
   </images>
 
-  <images file="res/custom/dex/Pokeball-Icon.png" filter="linear">
-    <area name="Pokeball-Icon" xywh="*" splitx="L17,R0" splity="T17,B0"/>
+  <!-- Pokeball, Streamline Tabler (streamlinehq.com). -->
+  <images file="res/custom/counter/Pokeball-Icon2.png" filter="linear">
+    <area name="arch.ball.interior" xywh="0,0,32,32" tint="counter-ball-color"/>
+  </images>
+  <images file="res/custom/counter/Pokeball-Icon.png" filter="linear">
+    <area name="arch.ball.outline" xywh="0,0,32,32" tint="counter-ball-outline"/>
+    <composed name="arch.ball.art" sizeOverwriteH="16" sizeOverwriteV="16">
+      <alias ref="arch.ball.interior"/>
+      <alias ref="arch.ball.outline"/>
+    </composed>
+    <alias name="Pokeball-Icon" ref="arch.ball.art" center="true"/>
     <composed name="Battle-Pokeball-Overlay">
       <alias ref="Sub-Color-Pure-Edge" tint="#80FFFFFF"/>
       <alias ref="Window-Accent-Edge" tint="accent-color" inset="1"/>
       <alias ref="Button-Color-Pure-Edge" inset="2"/>
-      <alias ref="Pokeball-Icon" tint="icon-color" inset="11,6"/>
+      <alias ref="Pokeball-Icon"/>
     </composed>
     <grid name="Battle-Pokeball-Icon" weightsX="0,0,1" weightsY="1,0,1" inset="0,0,0,0">
-      <area xywh="0,0,0,0" sizeOverwriteH="10" sizeOverwriteV="1"/>
-      <area xywh="0,0,0,0" sizeOverwriteH="38" sizeOverwriteV="1"/>
-      <area xywh="0,0,0,0" sizeOverwriteH="1" sizeOverwriteV="1"/>
-      <area xywh="0,0,0,0" sizeOverwriteH="10" sizeOverwriteV="28"/>
+      <alias ref="none" sizeOverwriteH="10" sizeOverwriteV="1"/>
+      <alias ref="none" sizeOverwriteH="38" sizeOverwriteV="1"/>
+      <alias ref="none" sizeOverwriteH="1" sizeOverwriteV="1"/>
+      <alias ref="none" sizeOverwriteH="10" sizeOverwriteV="28"/>
       <alias ref="Battle-Pokeball-Overlay" sizeOverwriteH="38" sizeOverwriteV="28"/>
-      <area xywh="0,0,0,0" sizeOverwriteH="1" sizeOverwriteV="28"/>
-      <area xywh="0,0,0,0" sizeOverwriteH="10" sizeOverwriteV="1"/>
-      <area xywh="0,0,0,0" sizeOverwriteH="38" sizeOverwriteV="1"/>
-      <area xywh="0,0,0,0" sizeOverwriteH="1" sizeOverwriteV="1"/>
+      <alias ref="none" sizeOverwriteH="1" sizeOverwriteV="28"/>
+      <alias ref="none" sizeOverwriteH="10" sizeOverwriteV="1"/>
+      <alias ref="none" sizeOverwriteH="38" sizeOverwriteV="1"/>
+      <alias ref="none" sizeOverwriteH="1" sizeOverwriteV="1"/>
     </grid>
   </images>
 
   <images file="res/custom/Shiny-Sparkle-Icon.png" filter="linear">
-    <area name="Shiny-Sparkle-Icon" xywh="*" splitx="L19,R0" splity="T19,B0"/>
+    <area name="Shiny-Sparkle-Icon" xywh="0,0,36,36"/>
+    <grid name="Shiny-Sparkle-Header" weightsX="0,1" weightsY="0,1" inset="9,14,0,0">
+      <alias ref="Shiny-Sparkle-Icon" tint="icon-color" sizeOverwriteH="18" sizeOverwriteV="18"/>
+      <alias ref="none"/>
+      <alias ref="none"/>
+      <alias ref="none"/>
+    </grid>
     <composed name="Shiny-Window">
       <alias ref="Window-Background-Highlight"/>
-      <alias ref="Shiny-Sparkle-Icon" tint="icon-color" inset="9,14,0,0"/>
+      <alias ref="Shiny-Sparkle-Header"/>
     </composed>
     <composed name="Counter-Window">
       <alias ref="Tabbed-Window-Background-Highlight"/>
-      <alias ref="Shiny-Sparkle-Icon" tint="icon-color" inset="9,14,0,0"/>
+      <alias ref="Shiny-Sparkle-Header"/>
     </composed>
   </images>
 
@@ -1900,97 +2051,144 @@
     </grid>
   </images>
 
-  <images file="res/custom/gtl/GTL-Icon.png" filter="linear">
-    <area name="GTL-Icon" xywh="*" splitx="L17,R0" splity="T17,B0"/>
+  <images>
+    <grid name="GTL-Icon" weightsX="0,1" weightsY="0,1">
+      <alias ref="ui.icon.gtl.18" sizeOverwriteH="18" sizeOverwriteV="18"/>
+      <alias ref="none"/>
+      <alias ref="none"/>
+      <alias ref="none"/>
+    </grid>
     <composed name="GTL-Window">
       <alias ref="Tabbed-Window-Background-Highlight"/>
-      <alias ref="GTL-Icon" tint="icon-color" inset="10,15,0,0"/>
-    </composed>
-    <composed name="ram-alert-icon-new">
-      <alias ref="Alert-Icon"/>
-      <alias ref="GTL-Icon" tint="icon-color" inset="3,12,-3,-12"/>
+      <alias ref="GTL-Icon" tint="icon-color" inset="9,14,0,0"/>
     </composed>
   </images>
 
-  <images file="res/custom/mail/Mail-Icon.png" filter="linear">
-    <area name="Mail-Icon" xywh="*" splitx="L17,R0" splity="T17,B0"/>
+  <images>
+    <grid name="Mail-Icon" weightsX="0,1" weightsY="0,1">
+      <alias ref="ui.icon.mail.18" sizeOverwriteH="18" sizeOverwriteV="18"/>
+      <alias ref="none"/>
+      <alias ref="none"/>
+      <alias ref="none"/>
+    </grid>
     <composed name="Mail-Window">
       <alias ref="Tabbed-Window-Background-Highlight"/>
-      <alias ref="Mail-Icon" tint="icon-color" inset="10,15,0,0"/>
-    </composed>
-    <composed name="mail-alert-icon-new">
-      <alias ref="Alert-Icon"/>
-      <alias ref="Mail-Icon" tint="icon-color" inset="3,12,-3,-12"/>
+      <alias ref="Mail-Icon" tint="icon-color" inset="9,14,0,0"/>
     </composed>
   </images>
 
-  <images file="res/custom/vanity/Gift-Shop-Icon.png" filter="linear">
-    <area name="Gift-Shop-Icon" xywh="*" splitx="L17,R0" splity="T17,B0"/>
+  <images>
+    <grid name="Gift-Shop-Icon" weightsX="0,1" weightsY="0,1">
+      <alias ref="ui.icon.gift.18" sizeOverwriteH="18" sizeOverwriteV="18"/>
+      <alias ref="none"/>
+      <alias ref="none"/>
+      <alias ref="none"/>
+    </grid>
     <composed name="Gift-Shop-Window" inset="-4,0,0,0">
       <alias ref="Tabbed-Window-Background-Highlight"/>
-      <alias ref="Gift-Shop-Icon" tint="icon-color" inset="10,15,0,0"/>
+      <alias ref="Gift-Shop-Icon" tint="icon-color" inset="8,14,0,0"/>
     </composed>
   </images>
 
-  <images file="res/custom/map/Town-Map-Icon.png" filter="linear">
-    <area name="Town-Map-Icon" xywh="*" splitx="L17,R0" splity="T17,B0"/>
+  <images>
+    <grid name="Town-Map-Icon" weightsX="0,1" weightsY="0,1">
+      <alias ref="ui.icon.map.18" sizeOverwriteH="18" sizeOverwriteV="18"/>
+      <alias ref="none"/>
+      <alias ref="none"/>
+      <alias ref="none"/>
+    </grid>
     <composed name="Town-Map-Window">
       <alias ref="Window-Background-Highlight"/>
-      <alias ref="Town-Map-Icon" tint="icon-color" inset="10,15,0,0"/>
-    </composed>
-    <composed name="location-alert-icon-new">
-      <alias ref="Alert-Icon"/>
-      <alias ref="Town-Map-Icon" tint="icon-color" inset="3,12,-3,-12"/>
+      <alias ref="Town-Map-Icon" tint="icon-color" inset="9,14,0,0"/>
     </composed>
   </images>
 
-  <images file="res/custom/bag/Bag-Misc-Icon.png" filter="linear">
-    <area name="Bag-Misc-Icon" xywh="*" splitx="L17,R0" splity="T17,B0"/>
+  <images file="res/custom/bag/Items Icon.png" filter="linear">
+    <area name="bag.tab.items" xywh="0,0,36,36" sizeOverwriteH="18" sizeOverwriteV="18"/>
   </images>
-  <images file="res/custom/bag/Bag-Medicine-Icon.png" filter="linear">
-    <area name="Bag-Medicine-Icon" xywh="*" splitx="L17,R0" splity="T17,B0"/>
+  <images file="res/custom/bag/Medicine Icon.png" filter="linear">
+    <area name="bag.tab.medicine" xywh="0,0,36,36" sizeOverwriteH="18" sizeOverwriteV="18"/>
   </images>
-  <images file="res/custom/bag/Bag-Berry-Icon.png" filter="linear">
-    <area name="Bag-Berry-Icon" xywh="*" splitx="L17,R0" splity="T17,B0"/>
+  <images file="res/custom/bag/Battle Items Icon.png" filter="linear">
+    <area name="bag.tab.battle-items" xywh="0,0,36,36" sizeOverwriteH="18" sizeOverwriteV="18"/>
   </images>
-  <images file="res/custom/bag/Bag-Cosmetics-Icon.png" filter="linear">
-    <area name="Bag-Cosmetics-Icon" xywh="*" splitx="L17,R0" splity="T17,B0"/>
+  <images file="res/custom/bag/Key Items Icon.png" filter="linear">
+    <area name="bag.tab.key-items" xywh="0,0,36,36" sizeOverwriteH="18" sizeOverwriteV="18"/>
   </images>
-
-  <images file="res/custom/bag/TM-Icon.png" filter="linear">
-    <area name="TM-Icon" xywh="*" splitx="L17,R0" splity="T17,B0"/>
-    <grid name="Bag-HUD-Icons" weightsX="1" weightsY="0,1" inset="0,0,0,0" tint="icon-color">
-      <grid weightsX="0,0,0,0,0,0,0,0,1" weightsY="1" inset="0">
-        <alias ref="Bag-Misc-Icon" sizeOverwriteH="65" sizeOverwriteV="28" inset="6,24,-6,-24"/>
-        <alias ref="Bag-Medicine-Icon" sizeOverwriteH="65" sizeOverwriteV="28" inset="6,24,-6,-24"/>
-        <alias ref="Fight-Icon" sizeOverwriteH="65" sizeOverwriteV="28" inset="6,24,-6,-24"/>
-        <alias ref="Town-Map-Icon" sizeOverwriteH="65" sizeOverwriteV="28" inset="6,24,-6,-24"/>
-        <alias ref="Pokeball-Icon" sizeOverwriteH="65" sizeOverwriteV="28" inset="6,24,-6,-24"/>
-        <alias ref="TM-Icon" sizeOverwriteH="65" sizeOverwriteV="28" inset="6,24,-6,-24"/>
-        <alias ref="Bag-Berry-Icon" sizeOverwriteH="65" sizeOverwriteV="28" inset="6,24,-6,-24"/>
-        <alias ref="Bag-Cosmetics-Icon" sizeOverwriteH="65" sizeOverwriteV="28" inset="6,24,-6,-24"/>
-        <area xywh="0,0,0,0" sizeOverwriteH="1" sizeOverwriteV="1"/>
+  <images file="res/custom/bag/Pokeballs Icon.png" filter="linear">
+    <area name="bag.tab.pokeballs" xywh="0,0,36,36" sizeOverwriteH="18" sizeOverwriteV="18"/>
+  </images>
+  <images file="res/custom/bag/TM Icon.png" filter="linear">
+    <area name="bag.tab.tm" xywh="0,0,36,36" sizeOverwriteH="18" sizeOverwriteV="18"/>
+  </images>
+  <images file="res/custom/bag/Berries Icon.png" filter="linear">
+    <area name="bag.tab.berries" xywh="0,0,36,36" sizeOverwriteH="18" sizeOverwriteV="18"/>
+  </images>
+  <images file="res/custom/bag/Cosmetics Icon.png" filter="linear">
+    <area name="bag.tab.cosmetics" xywh="0,0,36,36" sizeOverwriteH="18" sizeOverwriteV="18"/>
+  </images>
+  <images>
+    <grid name="bag.tabs.overlay" weightsX="1" weightsY="0,1">
+      <grid weightsX="0,0,0,0,0,0,0,0,1" weightsY="1">
+        <composed sizeOverwriteH="65" sizeOverwriteV="28">
+          <alias ref="Button-Color-Pure" inset="2,13,1,13"/>
+          <composed tint="icon-color" inset="7,23,3,24">
+            <alias ref="bag.tab.items"/>
+            <alias ref="bag.tab.items" tint="#90ffffff"/>
+          </composed>
+        </composed>
+        <composed sizeOverwriteH="65" sizeOverwriteV="28">
+          <alias ref="Button-Color-Pure" inset="2,13,1,13"/>
+          <composed tint="icon-color" inset="7,23,3,24">
+            <alias ref="bag.tab.medicine"/>
+            <alias ref="bag.tab.medicine" tint="#ffffffff"/>
+          </composed>
+        </composed>
+        <composed sizeOverwriteH="65" sizeOverwriteV="28">
+          <alias ref="Button-Color-Pure" inset="2,13,1,13"/>
+          <alias ref="bag.tab.battle-items" tint="icon-color" inset="7,23,3,24"/>
+        </composed>
+        <composed sizeOverwriteH="65" sizeOverwriteV="28">
+          <alias ref="Button-Color-Pure" inset="2,13,1,13"/>
+          <composed tint="icon-color" inset="7,23,3,24">
+            <alias ref="bag.tab.key-items"/>
+            <alias ref="bag.tab.key-items" tint="#f0ffffff"/>
+          </composed>
+        </composed>
+        <composed sizeOverwriteH="65" sizeOverwriteV="28">
+          <alias ref="Button-Color-Pure" inset="2,13,1,13"/>
+          <composed tint="icon-color" inset="7,23,3,24">
+            <alias ref="bag.tab.pokeballs"/>
+            <alias ref="bag.tab.pokeballs" tint="#68ffffff"/>
+          </composed>
+        </composed>
+        <composed sizeOverwriteH="65" sizeOverwriteV="28">
+          <alias ref="Button-Color-Pure" inset="2,13,1,13"/>
+          <composed tint="icon-color" inset="7,23,3,24">
+            <alias ref="bag.tab.tm"/>
+            <alias ref="bag.tab.tm" tint="#68ffffff"/>
+          </composed>
+        </composed>
+        <composed sizeOverwriteH="65" sizeOverwriteV="28">
+          <alias ref="Button-Color-Pure" inset="2,13,1,13"/>
+          <composed tint="icon-color" inset="7,23,3,24">
+            <alias ref="bag.tab.berries"/>
+            <alias ref="bag.tab.berries" tint="#d0ffffff"/>
+          </composed>
+        </composed>
+        <composed sizeOverwriteH="65" sizeOverwriteV="28">
+          <alias ref="Button-Color-Pure" inset="2,13,1,13"/>
+          <composed tint="icon-color" inset="7,23,3,24">
+            <alias ref="bag.tab.cosmetics"/>
+            <alias ref="bag.tab.cosmetics" tint="#a0ffffff"/>
+          </composed>
+        </composed>
+        <alias ref="none"/>
       </grid>
-      <area xywh="0,0,0,0" sizeOverwriteH="1" sizeOverwriteV="1"/>
+      <alias ref="none"/>
     </grid>
-    <grid name="Bag-HUD-Cover" weightsX="1" weightsY="0,1" inset="0,0,0,0">
-      <grid weightsX="0,0,0,0,0,0,0,0,1" weightsY="1" inset="0">
-        <alias ref="Button-Color-Pure" sizeOverwriteH="65" sizeOverwriteV="28" inset="2,10,1,10"/>
-        <alias ref="Button-Color-Pure" sizeOverwriteH="65" sizeOverwriteV="28" inset="2,10,1,10"/>
-        <alias ref="Button-Color-Pure" sizeOverwriteH="65" sizeOverwriteV="28" inset="2,10,1,10"/>
-        <alias ref="Button-Color-Pure" sizeOverwriteH="65" sizeOverwriteV="28" inset="2,10,1,10"/>
-        <alias ref="Button-Color-Pure" sizeOverwriteH="65" sizeOverwriteV="28" inset="2,10,1,10"/>
-        <alias ref="Button-Color-Pure" sizeOverwriteH="65" sizeOverwriteV="28" inset="2,10,1,10"/>
-        <alias ref="Button-Color-Pure" sizeOverwriteH="65" sizeOverwriteV="28" inset="2,10,1,10"/>
-        <alias ref="Button-Color-Pure" sizeOverwriteH="65" sizeOverwriteV="28" inset="2,10,1,10"/>
-        <alias ref="none" sizeOverwriteH="1" sizeOverwriteV="1"/>
-      </grid>
-      <alias ref="none" sizeOverwriteH="1" sizeOverwriteV="1"/>
-    </grid>
-    <composed name="Bag-HUD-Overlay">
-      <alias ref="Bag-HUD-Cover"/>
-      <alias ref="Bag-HUD-Icons"/>
-    </composed>
+  </images>
+  <images>
     <composed name="Bag-HUD" inset="0,0,-1,0">
       <alias ref="Shadow-Background"/>
       <alias ref="Window-Main-Background"/>
@@ -1998,7 +2196,7 @@
       <alias ref="Pure-Top-Edge" tint="button-color" inset="5,5,373,5"/>
       <alias ref="Pure-Bottom-Edge" tint="button-color" inset="407,5,5,5"/>
       <grid weightsX="1" weightsY="0,0,1" tint="#c6c6c6">
-        <area xywh="0,0,0,0" sizeOverwriteH="1" sizeOverwriteV="8"/>
+        <alias ref="none" sizeOverwriteH="1" sizeOverwriteV="8"/>
         <grid weightsX="0,0,0,0,0,0,0,0,1" weightsY="1" inset="0">
           <alias ref="special-tab-button.default" sizeOverwriteH="65" sizeOverwriteV="28" inset="0,13,0,-6"/>
           <alias ref="special-tab-button.default" sizeOverwriteH="65" sizeOverwriteV="28" inset="0,13,0,-6"/>
@@ -2008,49 +2206,58 @@
           <alias ref="special-tab-button.default" sizeOverwriteH="65" sizeOverwriteV="28" inset="0,13,0,-6"/>
           <alias ref="special-tab-button.default" sizeOverwriteH="65" sizeOverwriteV="28" inset="0,13,0,-6"/>
           <alias ref="special-tab-button.default" sizeOverwriteH="65" sizeOverwriteV="28" inset="0,13,0,-6"/>
-          <area xywh="0,0,0,0" sizeOverwriteH="1" sizeOverwriteV="1"/>
+          <alias ref="none" sizeOverwriteH="1" sizeOverwriteV="1"/>
         </grid>
-        <area xywh="0,0,0,0" sizeOverwriteH="1" sizeOverwriteV="1"/>
+        <alias ref="none" sizeOverwriteH="1" sizeOverwriteV="1"/>
       </grid>
-      <alias ref="Bag-HUD-Icons" tint="#c6c6c6" inset="8,10,12,-10"/>
       <alias ref="Highlight-Overlay"/>
     </composed>
   </images>
 
-  <images file="res/custom/bag/Bag-Icon.png" filter="linear">
-    <area name="Bag-Icon" xywh="*" splitx="L17,R0" splity="T17,B0"/>
+  <images>
+    <grid name="Bag-Icon" weightsX="0,1" weightsY="0,1">
+      <alias ref="ui.icon.bag.18" sizeOverwriteH="18" sizeOverwriteV="18"/>
+      <alias ref="none"/>
+      <alias ref="none"/>
+      <alias ref="none"/>
+    </grid>
     <composed name="Battle-Bag-Overlay">
       <alias ref="Sub-Color-Pure-Edge" tint="#80FFFFFF"/>
       <alias ref="Window-Accent-Edge" tint="accent-color" inset="1"/>
       <alias ref="Button-Color-Pure-Edge" inset="2"/>
-      <alias ref="Bag-Icon" tint="icon-color" inset="11,6"/>
+      <alias ref="Bag-Icon" tint="icon-color" center="true"/>
     </composed>
     <grid name="Battle-Bag-Icon" weightsX="0,0,1" weightsY="1,0,1" inset="0,0,0,0">
-      <area xywh="0,0,0,0" sizeOverwriteH="10" sizeOverwriteV="1"/>
-      <area xywh="0,0,0,0" sizeOverwriteH="38" sizeOverwriteV="1"/>
-      <area xywh="0,0,0,0" sizeOverwriteH="1" sizeOverwriteV="1"/>
-      <area xywh="0,0,0,0" sizeOverwriteH="10" sizeOverwriteV="28"/>
+      <alias ref="none" sizeOverwriteH="10" sizeOverwriteV="1"/>
+      <alias ref="none" sizeOverwriteH="38" sizeOverwriteV="1"/>
+      <alias ref="none" sizeOverwriteH="1" sizeOverwriteV="1"/>
+      <alias ref="none" sizeOverwriteH="10" sizeOverwriteV="28"/>
       <alias ref="Battle-Bag-Overlay" sizeOverwriteH="38" sizeOverwriteV="28"/>
-      <area xywh="0,0,0,0" sizeOverwriteH="1" sizeOverwriteV="28"/>
-      <area xywh="0,0,0,0" sizeOverwriteH="10" sizeOverwriteV="1"/>
-      <area xywh="0,0,0,0" sizeOverwriteH="38" sizeOverwriteV="1"/>
-      <area xywh="0,0,0,0" sizeOverwriteH="1" sizeOverwriteV="1"/>
+      <alias ref="none" sizeOverwriteH="1" sizeOverwriteV="28"/>
+      <alias ref="none" sizeOverwriteH="10" sizeOverwriteV="1"/>
+      <alias ref="none" sizeOverwriteH="38" sizeOverwriteV="1"/>
+      <alias ref="none" sizeOverwriteH="1" sizeOverwriteV="1"/>
     </grid>
     <composed name="Bag-Close-Button">
       <alias ref="special-ui-button.background"/>
-      <alias ref="Bag-Icon" inset="4,4,-4,-4"/>
+      <alias ref="Bag-Icon" center="true"/>
     </composed>
   </images>
 
-  <images file="res/custom/day-care/Breed-Icon.png" filter="linear">
-    <area name="Breed-Icon" xywh="*" splitx="L17,R0" splity="T17,B0"/>
+  <images>
+    <grid name="Breed-Icon" weightsX="0,1" weightsY="0,1">
+      <alias ref="ui.icon.egg.18" sizeOverwriteH="18" sizeOverwriteV="18"/>
+      <alias ref="none"/>
+      <alias ref="none"/>
+      <alias ref="none"/>
+    </grid>
     <composed name="Breed-Window">
       <alias ref="Window-Background-Highlight"/>
-      <alias ref="Breed-Icon" tint="icon-color" inset="10,15,0,0"/>
+      <alias ref="Breed-Icon" tint="icon-color" inset="9,14,0,0"/>
     </composed>
     <composed name="Incubator-Window">
       <alias ref="Window-Background-Highlight"/>
-      <alias ref="Breed-Icon" tint="icon-color" inset="10,15,0,0"/>
+      <alias ref="Breed-Icon" tint="icon-color" inset="9,14,0,0"/>
     </composed>
   </images>
 
@@ -2073,8 +2280,13 @@
       <alias ref="Pure" tint="sub-color"/>
     </composed>
   </images>
-  <images file="res/custom/trainer-card/Trainer-Card-Icon.png" filter="linear">
-    <area name="Trainer-Card-Icon" xywh="*" splitx="L17,R0" splity="T17,B0"/>
+  <images>
+    <grid name="Trainer-Card-Icon" weightsX="0,1" weightsY="0,1">
+      <alias ref="ui.icon.trainer.18" sizeOverwriteH="18" sizeOverwriteV="18"/>
+      <alias ref="none"/>
+      <alias ref="none"/>
+      <alias ref="none"/>
+    </grid>
     <composed name="Trainer-Card-Window" inset="52,11,5,13">
       <alias ref="Shadow-Background"/>
       <grid weightsX="1" weightsY="0,1,0" inset="5">
@@ -2086,23 +2298,23 @@
       <alias ref="Gradient-Border" tint="#f1f1f1" inset="3"/>
       <grid weightsX="0,1" weightsY="0,1" inset="10">
         <alias ref="Accent-Color-Pure-Edge" sizeOverwriteH="36" sizeOverwriteV="26"/>
-        <area xywh="0,0,0,0" sizeOverwriteH="1" sizeOverwriteV="1"/>
-        <area xywh="0,0,0,0" sizeOverwriteH="1" sizeOverwriteV="1"/>
-        <area xywh="0,0,0,0" sizeOverwriteH="1" sizeOverwriteV="1"/>
+        <alias ref="none" sizeOverwriteH="1" sizeOverwriteV="1"/>
+        <alias ref="none" sizeOverwriteH="1" sizeOverwriteV="1"/>
+        <alias ref="none" sizeOverwriteH="1" sizeOverwriteV="1"/>
       </grid>
       <grid weightsX="0,1" weightsY="0,1" inset="11">
         <alias ref="Sub-Color-Pure-Edge" sizeOverwriteH="34" sizeOverwriteV="24"/>
-        <area xywh="0,0,0,0" sizeOverwriteH="1" sizeOverwriteV="1"/>
-        <area xywh="0,0,0,0" sizeOverwriteH="1" sizeOverwriteV="1"/>
-        <area xywh="0,0,0,0" sizeOverwriteH="1" sizeOverwriteV="1"/>
+        <alias ref="none" sizeOverwriteH="1" sizeOverwriteV="1"/>
+        <alias ref="none" sizeOverwriteH="1" sizeOverwriteV="1"/>
+        <alias ref="none" sizeOverwriteH="1" sizeOverwriteV="1"/>
       </grid>
       <composed inset="5,23,5,23" repeatX="true">
         <grid weightsX="1" weightsY="1,0">
-          <area xywh="0,0,0,0" sizeOverwriteH="1" sizeOverwriteV="1"/>
+          <alias ref="none" sizeOverwriteH="1" sizeOverwriteV="1"/>
           <alias ref="Sub-Color-Pure-Edge" sizeOverwriteH="48" sizeOverwriteV="52" tint="#80ffffff" inset="5,3,5,3"/>
         </grid>
       </composed>
-      <alias ref="Trainer-Card-Icon" tint="icon-color" inset="15,20,0,0"/>
+      <alias ref="Trainer-Card-Icon" tint="icon-color" inset="14,19,0,0"/>
       <alias ref="Highlight-Overlay"/>
     </composed>
     <composed name="Small-HUD-Overlay">
@@ -2121,7 +2333,7 @@
       <grid weightsX="1,1,1,1,1,1,1,1,1,1" weightsY="1" inset="17,20,-17,-13">
         <alias ref="Bag-Icon" tint="icon-color" sizeOverwriteH="49"/>
         <alias ref="Trainer-Card-Icon" tint="icon-color" sizeOverwriteH="49"/>
-        <alias ref="Login-CharSelect-Icon" tint="icon-color" sizeOverwriteH="49"/>
+        <alias ref="arch.community.icon" tint="icon-color" sizeOverwriteH="49"/>
         <alias ref="MM-Icon" tint="icon-color" sizeOverwriteH="49"/>
         <alias ref="PokeDex-Icon" tint="icon-color" sizeOverwriteH="49"/>
         <alias ref="Breed-Icon" tint="icon-color" sizeOverwriteH="49"/>
@@ -2161,36 +2373,24 @@
     </composed>
   </images>
 
-  <images file="res/custom/mart/Poke-Shop-Icon.png" filter="linear">
-    <area name="Poke-Shop-Icon" xywh="*" splitx="L25,R0" splity="T25,B0"/>
+  <images>
     <composed name="Poke-Shop-Window">
       <alias ref="Tabbed-Window-Background-Highlight"/>
-      <alias ref="Poke-Shop-Icon" tint="icon-color" inset="6,11,0,0"/>
+      <alias ref="Money-Alert-Icon" tint="icon-color" inset="9,14,0,0"/>
     </composed>
   </images>
 
-  <!--<images file="res/custom/day-care/Breed-Icon.png" filter="linear">
-		<area name="Breed-Icon" xywh="*" splitx="L17,R0" splity="T17,B0"/>
-		<composed name="Breed-Window">
-			<alias ref="Window-Background-Highlight"/>
-			<alias ref="Breed-Icon" tint="icon-color" inset="10,15,0,0"/>
-		</composed>
-	</images>-->
-
-  <images file="res/custom/game-corner/Game-Corner-Icon.png" filter="linear">
-    <area name="Game-Corner-Icon" xywh="*" splitx="L17,R0" splity="T17,B0"/>
-    <composed name="Game-Corner-Window">
-      <alias ref="Window-Background-Highlight"/>
-      <alias ref="Game-Corner-Icon" tint="icon-color" inset="10,15,0,0"/>
-    </composed>
-    <alias name="arch.gc.machine" ref="Game-Corner-Window" inset="4,-3,-3,-4"/>
-  </images>
 
   <images file="res/custom/tutor/Move-Forget-Icon.png" filter="linear">
-    <area name="Move-Forget-Icon" xywh="*" splitx="L17,R0" splity="T17,B0"/>
+    <area name="Move-Forget-Icon" xywh="0,0,32,32"/>
     <composed name="Move-Forget-Window" inset="8,67,226,64">
       <alias ref="Window-Background-Highlight"/>
-      <alias ref="Move-Forget-Icon" tint="icon-color" inset="10,15,0,0"/>
+      <grid weightsX="0,1" weightsY="0,1" inset="10,14,0,0">
+        <alias ref="Move-Forget-Icon" tint="icon-color" sizeOverwriteH="16" sizeOverwriteV="16"/>
+        <alias ref="none"/>
+        <alias ref="none"/>
+        <alias ref="none"/>
+      </grid>
     </composed>
   </images>
 
@@ -2299,7 +2499,7 @@
       <area xywh="0,0,0,0" sizeOverwriteH="1" sizeOverwriteV="1"/>
       <area xywh="0,0,0,0" sizeOverwriteH="1" sizeOverwriteV="1"/>
       <select>
-        <alias ref="TM-Icon" tint="icon-color" inset="0,-20,0,20" if="disabled"/>
+        <alias ref="bag.tab.tm" tint="icon-color" inset="0,-20,0,20" if="disabled"/>
         <alias ref="Fight-Icon" tint="icon-color" inset="0,-20,0,20"/>
       </select>
       <area xywh="0,0,0,0" sizeOverwriteH="1" sizeOverwriteV="1"/>
@@ -2319,16 +2519,16 @@
     <area name="Encounter-Cover" xywh="*" inset="11,8,0,0" splitx="L33,R0" splity="T33,B0" tint="counter-sub-color"/>
   </images>
 
-  <images file="res/custom/counter/Pokeball-Icon2.png" filter="linear">
-    <area name="Ball-Inside" xywh="*" inset="23,14,0,0" splitx="L33,R0" splity="T33,B0" tint="counter-ball-color"/>
-  </images>
-
-  <images file="res/custom/counter/Pokeball-Icon.png" filter="linear">
-    <area name="Ball-Outside" xywh="*" inset="23,14,0,0" splitx="L33,R0" splity="T33,B0" tint="counter-ball-outline"/>
+  <images>
+    <grid name="arch.ball.legacy" weightsX="0,1" weightsY="0,1" inset="23,14,0,0">
+      <alias ref="arch.ball.art" sizeOverwriteH="16" sizeOverwriteV="16"/>
+      <alias ref="none"/>
+      <alias ref="none"/>
+      <alias ref="none"/>
+    </grid>
     <composed name="Counter-Iconset">
       <alias ref="Encounter-Cover"></alias>
-      <alias ref="Ball-Inside"></alias>
-      <alias ref="Ball-Outside"></alias>
+      <alias ref="arch.ball.legacy"/>
     </composed>
   </images>
 

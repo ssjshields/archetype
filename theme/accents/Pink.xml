@@ -2,5 +2,6 @@
 <themes>
 	<!-- Accent Color: Pink. Sets the main color and the Encounter Tracker ball color. -->
 	<constantDef name="main-color"><color>#ff527b</color></constantDef>
+	<constantDef name="counter-main-color"><color>#ff527b</color></constantDef>
 	<constantDef name="counter-ball-color"><color>#ff527b</color></constantDef>
 </themes>

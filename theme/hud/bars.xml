@@ -1,21 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <themes>
   <!-- The client binds dock art by action. Keep the binding when slots move. -->
-  <images file="../res/custom/pvp/Team-Icon.png" filter="linear">
-    <area name="ui.icon.team.18" xywh="*" sizeOverwriteH="18" sizeOverwriteV="18" tint="icon-color"/>
-  </images>
   <images>
-    <alias name="ui.icon.bag.18" ref="Bag-Icon" tint="icon-color"/>
-    <alias name="ui.icon.trainer.18" ref="Trainer-Card-Icon" tint="icon-color"/>
-    <alias name="ui.icon.friends.18" ref="Login-CharSelect-Icon" tint="icon-color"/>
-    <alias name="ui.icon.community.18" ref="Login-CharSelect-Icon" tint="icon-color"/>
-    <alias name="ui.icon.matchmaking.18" ref="MM-Icon" tint="icon-color"/>
     <alias name="ui.icon.pvp.18" ref="MM-Icon" tint="icon-color"/>
-    <alias name="ui.icon.dex.18" ref="PokeDex-Icon" tint="icon-color"/>
-    <alias name="ui.icon.egg.18" ref="Breed-Icon" tint="icon-color"/>
-    <alias name="ui.icon.gtl.18" ref="GTL-Icon" tint="icon-color"/>
-    <alias name="ui.icon.mail.18" ref="Mail-Icon" tint="icon-color"/>
-    <alias name="ui.icon.gift.18" ref="Gift-Shop-Icon" tint="icon-color"/>
+    <!-- The stock gift glyph has one extra pixel above its visible bounds. -->
+    <alias name="ui.icon.gift.18" ref="Gift-Shop-Icon" inset="-1,0,1,0"/>
     <alias name="ui.icon.menu.18" ref="Settings-Icon" tint="icon-color"/>
     <alias name="arch.dock.frame" ref="Menu-HUD" inset="-2,-11,-2,-11"/>
     <select name="arch.dock.slot">

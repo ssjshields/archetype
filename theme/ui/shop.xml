@@ -30,7 +30,8 @@
 	<!--<param name="fadeColorInactive"><color>#EBFFFFFF</color></param>
 	<param name="fadeDurationActivate"><int>150</int></param>
 	<param name="fadeDurationDeactivate"><int>210000</int></param>-->
-	<param name="background"><image>Game-Corner-Window</image></param>
+	<param name="background"><image>ui-frame.background</image></param>
+		<theme name="title" ref="title"><param name="border"><border>14,12,2,0</border></param></theme>
 		<param name="border"><border>30,0,0,0</border></param>
 		<theme name="dialoglayout" ref="-defaults">
 			<param name="border"><border>0</border></param>

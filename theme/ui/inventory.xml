@@ -35,7 +35,7 @@
 				<param name="minWidth"><int>526</int></param>
 				<param name="border"><border>0,0,0,0</border></param>
 				<theme name="tabbox" ref="-defaults">
-					<param name="overlay"><image>Bag-HUD-Overlay</image></param>
+					<param name="overlay"><image>bag.tabs.overlay</image></param>
 					<param name="border"><border>0,3,22,0</border></param>
 					<param name="spacing"><int>6</int></param>
 					<param name="alignment"><enum type="alignment">FILL</enum></param>

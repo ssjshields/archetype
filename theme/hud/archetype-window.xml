@@ -1,13 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <themes>
 <!-- UI kit windows, including Chat Sound Notification Options. -->
-    <images file="../res/custom/chat/Sound-Icon.png" filter="nearest">
-        <area name="arch.kit.sound.icon" xywh="*" splitx="L17,R0" splity="T17,B0"/>
+    <images>
+        <grid name="arch.kit.sound.icon" weightsX="0,1" weightsY="0,1">
+          <alias ref="ui.icon.sound.18" sizeOverwriteH="18" sizeOverwriteV="18"/>
+          <alias ref="none"/>
+          <alias ref="none"/>
+          <alias ref="none"/>
+        </grid>
     </images>
     <images>
         <composed name="arch.kit.sound.window">
             <alias ref="Window-Background-Highlight"/>
-            <alias ref="arch.kit.sound.icon" tint="icon-color" inset="10,15,0,0"/>
+            <alias ref="arch.kit.sound.icon" tint="icon-color" inset="9,14,0,0"/>
         </composed>
         <alias name="arch.kit.close.icon" ref="frame.closebutton.background" center="true" sizeOverwriteH="11" sizeOverwriteV="12"/>
     </images>
