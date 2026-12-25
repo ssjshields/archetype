@@ -111,11 +111,28 @@
       </theme>
     </theme>
   </theme>
+  <images>
+    <select name="arch.party.control">
+      <alias ref="arch.lit" if="hovered | hover | dragging | pressed"/>
+      <alias ref="ui-button.default"/>
+    </select>
+    <alias name="arch.party.grip" ref="ui.icon.drag.12" tint="#FFFFFF"/>
+    <select name="arch.party.orientation">
+      <alias ref="ui.icon.layout-row.12" tint="#FFFFFF" if="row"/>
+      <alias ref="ui.icon.layout-column.12" tint="#FFFFFF"/>
+    </select>
+  </images>
   <theme name="hud-party-bar-handle" ref="hud-party-bar-handle" overwrite="true">
-    <param name="background"><image>arch.button</image></param>
+    <param name="background"><image>arch.party.control</image></param>
+    <theme name="icon" ref="icon">
+      <param name="image"><image>arch.party.grip</image></param>
+    </theme>
   </theme>
   <theme name="hud-party-bar-flip" ref="hud-party-bar-flip" overwrite="true">
-    <param name="background"><image>arch.button</image></param>
+    <param name="background"><image>arch.party.control</image></param>
+    <theme name="icon" ref="icon">
+      <param name="image"><image>arch.party.orientation</image></param>
+    </theme>
   </theme>
   <theme name="hud-party-panel" ref="hud-party-panel" overwrite="true">
     <param name="background"><image>arch.key</image></param>

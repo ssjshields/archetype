@@ -46,6 +46,7 @@
 
     <!-- Sorting / Header columns -->
     <theme name="header-column" ref="label">
+      <param name="font"><font>alphabeta-chat-highlight-button</font></param>
       <param name="minWidth"><int>194</int></param>
       <param name="background">
         <image>ui-header.background</image>
@@ -76,8 +77,8 @@
 
     <!-- Market Info Boxes -->
     <theme name="box-double" ref="label">
-      <param name="font2"><font>pb-dark</font></param>
-      <param name="font"><font>pb-dark</font></param>
+      <param name="font2"><font>alphabeta-chat-highlight-button</font></param>
+      <param name="font"><font>alphabeta-chat-highlight-button</font></param>
       <param name="background"><image>ui-header.background</image></param>
       <param name="textAlignment"><enum type="alignment">TOPLEFT</enum></param>
       <param name="textAlignment2"><enum type="alignment">LEFT</enum></param>
@@ -107,10 +108,12 @@
       <param name="textAlignment"><enum type="alignment">CENTER</enum></param>
     </theme>
     <theme name="market-stack-button" ref="label">
+      <param name="font"><font>alphabeta-chat-highlight-button</font></param>
       <param name="background"><image>ui-button.background</image></param>
       <param name="textAlignment"><enum type="alignment">CENTER</enum></param>
     </theme>
     <theme name="market-stack-right" ref="label">
+      <param name="font"><font>alphabeta-chat-highlight-button</font></param>
       <param name="textAlignment"><enum type="alignment">RIGHT</enum></param>
       <param name="border"><border>5</border></param>
     </theme>
@@ -153,6 +156,7 @@
 
     <!-- Cells -->
     <theme name="cell" ref="label">
+      <param name="font"><font>alphabeta-chat-highlight-button</font></param>
       <param name="background">
         <image>ui-inputbox.background</image>
       </param>
@@ -226,6 +230,7 @@
       </param>
     </theme>
     <theme name="cell-button" ref="cell">
+      <param name="font"><font>alphabeta-chat-highlight-button</font></param>
       <param name="background">
         <image>ui-button.background</image>
       </param>
@@ -295,10 +300,10 @@
       </param>
     </theme>
     <theme name="cell-button-warn" ref="cell-button">
-      <param name="font"><font>pb-dark-yellow</font></param>
+      <param name="font"><font>gtl-button-yellow</font></param>
     </theme>
     <theme name="cell-button-danger" ref="cell-button">
-      <param name="font"><font>pb-dark-red</font></param>
+      <param name="font"><font>gtl-button-red</font></param>
     </theme>
     <theme name="cell-monster-auction" ref="button">
       <theme name="slot-health-progressbar" ref="monster-cell-health"/>
@@ -398,6 +403,7 @@
         </theme>
         <theme name="combobox" ref="combobox">
           <theme name="display" ref="display">
+            <param name="font"><font>alphabeta-highlight-button</font></param>
             <param name="autoFitMinScale"><float>0.7</float></param>
           </theme>
         </theme>

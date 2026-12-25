@@ -102,8 +102,7 @@
 	</fontDef>
 	<fontDef name="pb-dark-disabled-button" ref="pb-dark-highlight-button" color="font-disabled-color"/>
 	
-	<fontDef name="mechabold-battle-ability-fix" filename="fonts/NotoSansCJK-Medium.ttc" faces="sc,tc,jp" color="icon-color" kerning="true" hinting="AutoSlight" size="14" size_cjk="14" border_width="1" border_color="#A6000000" offsetX="-77" offsetY="-69"/>
-	<fontDef name="mechabold-battle-ability-fix-enemy" ref="mechabold-battle-ability-fix" color="icon-color" border_color="#A6000000" offsetX="-24" offsetY="79"/>
+	<fontDef name="arch-battle-ability" filename="fonts/NotoSansCJK-Medium.ttc" faces="sc,tc,jp" color="icon-color" kerning="true" hinting="AutoSlight" size="14" size_cjk="14" border_width="1" border_color="#A6000000"/>
 	
 	<fontDef name="hotkey-button" ref="alphabeta-chat-highlight-button" color="font-button-color"/>
 	<fontDef name="hotkey-button2" ref="hotkey-button"  color="font-sub-color"/>
@@ -331,5 +330,13 @@
 	</fontDef>
 	<fontDef name="title-font-black" filename="../data/themes/default/res/fonts/NotoSansCJK-Bold.ttc" faces="sc,tc,jp" color="#252525" size="12" size_cjk="15" hinting="AutoMedium" hinting_cjk="Slight" renderer="text">
 		<fallbackFontDef filename="../data/themes/default/res/fonts/NotoSans-Bold.ttf"/>
+	</fontDef>
+	<fontDef name="gtl-button-yellow" ref="pb-dark-yellow">
+		<fontParam if="disabled" color="font-disabled-color"/>
+		<fontParam if="hover | pressed | keyboardFocus" color="font-main-color"/>
+	</fontDef>
+	<fontDef name="gtl-button-red" ref="pb-dark-red">
+		<fontParam if="disabled" color="font-disabled-color"/>
+		<fontParam if="hover | pressed | keyboardFocus" color="font-main-color"/>
 	</fontDef>
 </themes>

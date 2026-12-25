@@ -32,7 +32,7 @@
 			<theme name="tabbedpane" ref="-defaults">
 				<param name="minHeight"><int>433</int></param>
 				<param name="maxHeight"><int>433</int></param>
-				<param name="minWidth"><int>526</int></param>
+				<param name="minWidth"><int>550</int></param>
 				<param name="border"><border>0,0,0,0</border></param>
 				<theme name="tabbox" ref="-defaults">
 					<param name="overlay"><image>bag.tabs.overlay</image></param>

@@ -16,10 +16,6 @@
       <alias ref="Pure-Edge" tint="#30FC6A78" inset="2"/>
       <alias ref="Pure-Bottom-Edge-2px" tint="#FC6A78" inset="1"/>
     </composed>
-    <select name="arch.danger">
-      <alias ref="arch.warning.focus" if="hover | keyHighlight | pressed | picked"/>
-      <alias ref="ui-button.default"/>
-    </select>
   </images>
   <theme name="hud-info-tip" ref="hud-info-tip" overwrite="true">
     <param name="background"><image>arch.tip</image></param>
@@ -467,9 +463,7 @@
     </theme>
     <param name="background"><image>arch.popup.button</image></param>
   </theme>
-  <theme name="hud-group-menu-row-danger" ref="hud-group-menu-row-danger" overwrite="true">
-    <param name="background"><image>arch.danger</image></param>
-  </theme>
+  <theme name="hud-group-menu-row-danger" ref="hud-group-menu-row" overwrite="true"/>
   <theme name="hud-dock-row-danger" ref="hud-dock-row" overwrite="true"/>
   <theme name="hud-party-row-radio-on" ref="hud-party-row-radio-on" overwrite="true">
     <param name="background"><image>arch.row</image></param>

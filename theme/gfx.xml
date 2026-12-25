@@ -187,7 +187,7 @@
       <frame duration="1500" ref="bag-tab.accent"/>
       <frame duration="1500" ref="bag-tab.accent" tint="#00ffffff"/>
     </animation>
-    <composed name="bag-tab.background" sizeOverwriteH="58" sizeOverwriteV="28">
+    <composed name="bag-tab.background" sizeOverwriteH="62" sizeOverwriteV="28">
       <alias ref="Pure-Edge" tint="sub-color" inset="0,0,-4,0"/>
       <alias ref="ui-button.default" inset="0,0,-4,0"/>
       <select>
@@ -820,14 +820,17 @@
 
     <area name="battle-ui-boss" xywh="0,30,9,6" splitx="L4,R4" splity="T2,B3" inset="0,-33,4,13"/>
 
-    <composed name="battle-ability" inset="-91,7,69,53">
+    <!-- The client positions the two-line ability panels. -->
+    <composed name="battle-ability">
       <alias ref="Fade-Left" tint="sub-color" inset="0,0,0,3"/>
       <alias ref="Pure-Right-Edge-3px" tint="main-color"/>
     </composed>
-    <composed name="battle-ability-flip" inset="57,60,-79,0">
-      <alias ref="Fade-Left" tint="sub-color" inset="0,0,0,3"/>
-      <alias ref="Pure-Right-Edge-3px" tint="main-color"/>
+    <composed name="battle-ability-flip">
+      <alias ref="Fade-Right" tint="sub-color" inset="0,3,0,0"/>
+      <alias ref="Pure-Left-Edge-3px" tint="main-color"/>
     </composed>
+    <alias name="battle-ability-box" ref="battle-ability"/>
+    <alias name="battle-ability-box-flip" ref="battle-ability-flip"/>
 
     <grid name="battle-area" weightsX="0,1" weightsY="1" inset="1,0,0,0">
       <alias ref="battle-area-edge" tint="main-color"/>
@@ -1595,7 +1598,7 @@
       <alias ref="ui.icon.search.18" sizeOverwriteH="18" sizeOverwriteV="18"/>
     </grid>
     <composed name="Search-Icon-Bag">
-      <alias ref="Search-Icon" inset="0,2,0,-2"/>
+      <alias ref="Search-Icon" inset="0,40,0,-40"/>
     </composed>
   </images>
 
@@ -2086,55 +2089,55 @@
   <images>
     <grid name="bag.tabs.overlay" weightsX="1" weightsY="0,1">
       <grid weightsX="0,0,0,0,0,0,0,0,1" weightsY="1">
-        <composed sizeOverwriteH="65" sizeOverwriteV="28">
-          <alias ref="Button-Color-Pure" inset="2,13,1,13"/>
-          <composed tint="icon-color" inset="7,23,3,24">
+        <composed sizeOverwriteH="68" sizeOverwriteV="28">
+          <alias ref="Button-Color-Pure-Edge" inset="1,4,0,4"/>
+          <composed tint="icon-color" inset="7,25,3,25">
             <alias ref="bag.tab.items"/>
             <alias ref="bag.tab.items" tint="#90ffffff"/>
           </composed>
         </composed>
-        <composed sizeOverwriteH="65" sizeOverwriteV="28">
-          <alias ref="Button-Color-Pure" inset="2,13,1,13"/>
-          <composed tint="icon-color" inset="7,23,3,24">
+        <composed sizeOverwriteH="68" sizeOverwriteV="28">
+          <alias ref="Button-Color-Pure-Edge" inset="1,4,0,4"/>
+          <composed tint="icon-color" inset="7,25,3,25">
             <alias ref="bag.tab.medicine"/>
             <alias ref="bag.tab.medicine" tint="#ffffffff"/>
           </composed>
         </composed>
-        <composed sizeOverwriteH="65" sizeOverwriteV="28">
-          <alias ref="Button-Color-Pure" inset="2,13,1,13"/>
-          <alias ref="bag.tab.battle-items" tint="icon-color" inset="7,23,3,24"/>
+        <composed sizeOverwriteH="68" sizeOverwriteV="28">
+          <alias ref="Button-Color-Pure-Edge" inset="1,4,0,4"/>
+          <alias ref="bag.tab.battle-items" tint="icon-color" inset="7,25,3,25"/>
         </composed>
-        <composed sizeOverwriteH="65" sizeOverwriteV="28">
-          <alias ref="Button-Color-Pure" inset="2,13,1,13"/>
-          <composed tint="icon-color" inset="7,23,3,24">
+        <composed sizeOverwriteH="68" sizeOverwriteV="28">
+          <alias ref="Button-Color-Pure-Edge" inset="1,4,0,4"/>
+          <composed tint="icon-color" inset="7,25,3,25">
             <alias ref="bag.tab.key-items"/>
             <alias ref="bag.tab.key-items" tint="#f0ffffff"/>
           </composed>
         </composed>
-        <composed sizeOverwriteH="65" sizeOverwriteV="28">
-          <alias ref="Button-Color-Pure" inset="2,13,1,13"/>
-          <composed tint="icon-color" inset="7,23,3,24">
+        <composed sizeOverwriteH="68" sizeOverwriteV="28">
+          <alias ref="Button-Color-Pure-Edge" inset="1,4,0,4"/>
+          <composed tint="icon-color" inset="7,25,3,25">
             <alias ref="bag.tab.pokeballs"/>
             <alias ref="bag.tab.pokeballs" tint="#68ffffff"/>
           </composed>
         </composed>
-        <composed sizeOverwriteH="65" sizeOverwriteV="28">
-          <alias ref="Button-Color-Pure" inset="2,13,1,13"/>
-          <composed tint="icon-color" inset="7,23,3,24">
+        <composed sizeOverwriteH="68" sizeOverwriteV="28">
+          <alias ref="Button-Color-Pure-Edge" inset="1,4,0,4"/>
+          <composed tint="icon-color" inset="7,25,3,25">
             <alias ref="bag.tab.tm"/>
             <alias ref="bag.tab.tm" tint="#68ffffff"/>
           </composed>
         </composed>
-        <composed sizeOverwriteH="65" sizeOverwriteV="28">
-          <alias ref="Button-Color-Pure" inset="2,13,1,13"/>
-          <composed tint="icon-color" inset="7,23,3,24">
+        <composed sizeOverwriteH="68" sizeOverwriteV="28">
+          <alias ref="Button-Color-Pure-Edge" inset="1,4,0,4"/>
+          <composed tint="icon-color" inset="7,25,3,25">
             <alias ref="bag.tab.berries"/>
             <alias ref="bag.tab.berries" tint="#d0ffffff"/>
           </composed>
         </composed>
-        <composed sizeOverwriteH="65" sizeOverwriteV="28">
-          <alias ref="Button-Color-Pure" inset="2,13,1,13"/>
-          <composed tint="icon-color" inset="7,23,3,24">
+        <composed sizeOverwriteH="68" sizeOverwriteV="28">
+          <alias ref="Button-Color-Pure-Edge" inset="1,4,0,4"/>
+          <composed tint="icon-color" inset="7,25,3,25">
             <alias ref="bag.tab.cosmetics"/>
             <alias ref="bag.tab.cosmetics" tint="#a0ffffff"/>
           </composed>
@@ -2154,14 +2157,14 @@
       <grid weightsX="1" weightsY="0,0,1" tint="#c6c6c6">
         <alias ref="none" sizeOverwriteH="1" sizeOverwriteV="8"/>
         <grid weightsX="0,0,0,0,0,0,0,0,1" weightsY="1" inset="0">
-          <alias ref="special-tab-button.default" sizeOverwriteH="65" sizeOverwriteV="28" inset="0,13,0,-6"/>
-          <alias ref="special-tab-button.default" sizeOverwriteH="65" sizeOverwriteV="28" inset="0,13,0,-6"/>
-          <alias ref="special-tab-button.default" sizeOverwriteH="65" sizeOverwriteV="28" inset="0,13,0,-6"/>
-          <alias ref="special-tab-button.default" sizeOverwriteH="65" sizeOverwriteV="28" inset="0,13,0,-6"/>
-          <alias ref="special-tab-button.default" sizeOverwriteH="65" sizeOverwriteV="28" inset="0,13,0,-6"/>
-          <alias ref="special-tab-button.default" sizeOverwriteH="65" sizeOverwriteV="28" inset="0,13,0,-6"/>
-          <alias ref="special-tab-button.default" sizeOverwriteH="65" sizeOverwriteV="28" inset="0,13,0,-6"/>
-          <alias ref="special-tab-button.default" sizeOverwriteH="65" sizeOverwriteV="28" inset="0,13,0,-6"/>
+          <alias ref="special-tab-button.default" sizeOverwriteH="68" sizeOverwriteV="28" inset="0,13,0,-6"/>
+          <alias ref="special-tab-button.default" sizeOverwriteH="68" sizeOverwriteV="28" inset="0,13,0,-6"/>
+          <alias ref="special-tab-button.default" sizeOverwriteH="68" sizeOverwriteV="28" inset="0,13,0,-6"/>
+          <alias ref="special-tab-button.default" sizeOverwriteH="68" sizeOverwriteV="28" inset="0,13,0,-6"/>
+          <alias ref="special-tab-button.default" sizeOverwriteH="68" sizeOverwriteV="28" inset="0,13,0,-6"/>
+          <alias ref="special-tab-button.default" sizeOverwriteH="68" sizeOverwriteV="28" inset="0,13,0,-6"/>
+          <alias ref="special-tab-button.default" sizeOverwriteH="68" sizeOverwriteV="28" inset="0,13,0,-6"/>
+          <alias ref="special-tab-button.default" sizeOverwriteH="68" sizeOverwriteV="28" inset="0,13,0,-6"/>
           <alias ref="none" sizeOverwriteH="1" sizeOverwriteV="1"/>
         </grid>
         <alias ref="none" sizeOverwriteH="1" sizeOverwriteV="1"/>
@@ -2419,7 +2422,7 @@
       <alias ref="ui-inputbox.default"/>
     </composed>
     <composed name="ui-inputbox-bag.background">
-      <alias ref="ui-inputbox.background" inset="0,7,0,-2"/>
+      <alias ref="ui-inputbox.background" inset="0,7,0,-40"/>
     </composed>
 
     <composed name="ui-inputbox.red">

@@ -62,30 +62,30 @@
 	</theme>
 
 	<theme name="battle-ability" ref="-defaults">
-		<param name="background"><image>battle-ability</image></param>
-		<param name="minWidth"><int>270</int></param>
-		<param name="maxWidth"><int>270</int></param>
-		<param name="minHeight"><int>20</int></param>
-		<param name="maxHeight"><int>20</int></param>
-		<theme name="label" ref="-defaults" allowWildcard="true">
-			<param name="textAlignment"><enum type="alignment">right</enum></param>
-			<param name="font"><font>mechabold-battle-ability-fix</font></param>
-			<param name="border"><border>1</border></param>
-			<param name="minWidth"><int>180</int></param>
+		<param name="background"><image>battle-ability-box</image></param>
+		<param name="border"><border>0,0,0,14</border></param>
+		<param name="minWidth"><int>272</int></param>
+		<param name="maxWidth"><int>272</int></param>
+		<param name="minHeight"><int>42</int></param>
+		<param name="maxHeight"><int>42</int></param>
+		<theme name="column" ref="-defaults">
+			<param name="minWidth"><int>158</int></param>
+			<theme name="title" ref="-defaults">
+				<param name="font"><font>arch-battle-ability</font></param>
+				<param name="overflow"><enum type="overflow">shrink</enum></param>
+				<param name="minHeight"><int>21</int></param>
+			</theme>
+			<theme name="detail" ref="title">
+				<param name="border"><border>0,28,0,0</border></param>
+			</theme>
 		</theme>
 	</theme>
 
-	<theme name="battle-ability-enemy" ref="-defaults">
-		<param name="background"><image>battle-ability-flip</image></param>
-		<param name="minWidth"><int>270</int></param>
-		<param name="maxWidth"><int>270</int></param>
-		<param name="minHeight"><int>20</int></param>
-		<param name="maxHeight"><int>20</int></param>
-		<theme name="label" ref="-defaults" allowWildcard="true">
-			<param name="textAlignment"><enum type="alignment">right</enum></param>
-			<param name="font"><font>mechabold-battle-ability-fix-enemy</font></param>
-			<param name="border"><border>1</border></param>
-			<param name="minWidth"><int>180</int></param>
+	<theme name="battle-ability-enemy" ref="battle-ability">
+		<param name="background"><image>battle-ability-box-flip</image></param>
+		<param name="border"><border>0,14,0,0</border></param>
+		<theme name="column" ref="column">
+			<param name="minWidth"><int>172</int></param>
 		</theme>
 	</theme>
 

@@ -74,18 +74,108 @@
     <param name="awakeOpacity"><float>1.0</float></param>
     <param name="restOpacity"><float>1.0</float></param>
   </theme>
+  <images>
+    <composed name="arch.buff.handle">
+      <alias ref="arch.lit" if="hover | dragging"/>
+      <alias ref="ui.icon.drag.12" tint="ui.color.black@85" inset="19,1,17,1"/>
+      <alias ref="ui.icon.drag.12" tint="#FFFFFF" inset="18,1,18,1"/>
+    </composed>
+  </images>
+  <theme name="hud-buff-handle" ref="hud-buff-handle" overwrite="true">
+    <param name="background"><image>arch.buff.handle</image></param>
+  </theme>
   <theme name="hud-buff-slot" ref="hud-buff-slot" overwrite="true">
     <param name="background"><image>arch.button</image></param>
+  </theme>
+  <images>
+    <composed name="arch.link.frame">
+      <alias ref="arch.left"/>
+      <alias ref="arch.right"/>
+    </composed>
+    <composed name="arch.link.card">
+      <alias ref="Button-Color-Pure-Edge"/>
+      <alias ref="Pure-Bottom-Edge-2px" tint="main-color"/>
+    </composed>
+  </images>
+  <images>
+    <select name="arch.link.grip.background">
+      <alias ref="arch.lit" if="hover | hovered | dragging | pressed"/>
+    </select>
+    <alias name="arch.link.grip.icon" ref="ui.icon.drag.12" tint="#FFFFFF"/>
+  </images>
+  <theme name="hud-group-grip" ref="hud-group-grip" overwrite="true">
+    <param name="background"><image>arch.link.grip.background</image></param>
+    <param name="image"><image>arch.link.grip.icon</image></param>
   </theme>
   <theme name="hud-group-panel" ref="hud-group-panel" overwrite="true">
     <param name="background"><image>Sub-Color-Pure-Edge</image></param>
     <param name="shadowImage"><image>none</image></param>
     <param name="fillImage"><image>none</image></param>
-    <param name="edgeImage"><image>arch.left</image></param>
+    <param name="edgeImage"><image>none</image></param>
+    <param name="overlay"><image>arch.link.frame</image></param>
     <param name="awakeOpacity"><float>1.0</float></param>
     <param name="restOpacity"><float>1.0</float></param>
   </theme>
   <theme name="hud-group-member" ref="hud-group-member" overwrite="true">
-    <param name="background"><image>arch.button</image></param>
+    <param name="background"><image>arch.link.card</image></param>
+    <param name="border"><border>6,7,6,7</border></param>
+    <theme name="head" ref="head">
+      <param name="background"><image>arch.key</image></param>
+    </theme>
+    <theme name="name" ref="name">
+      <param name="font"><font>alphabeta-border-HUD</font></param>
+    </theme>
+    <theme name="channel" ref="channel">
+      <param name="font"><font>dock-menu-label</font></param>
+    </theme>
+    <theme name="location" ref="location">
+      <param name="font"><font>alphabeta-main-system</font></param>
+    </theme>
+    <theme name="region" ref="region">
+      <param name="font"><font>dock-menu-label</font></param>
+    </theme>
+  </theme>
+  <images>
+    <alias name="arch.link.tile" ref="arch.link.card" inset="3,5"/>
+    <alias name="arch.link.focus" ref="Window-Accent-Edge" tint="main-color" inset="3,5" if="cursor"/>
+    <alias name="arch.link.strip" ref="arch.link.card" inset="3,0"/>
+    <alias name="arch.link.slot" ref="Window-Accent-Edge" tint="main-color" if="cursor"/>
+  </images>
+  <theme name="hud-group-head" ref="hud-group-head" overwrite="true">
+    <theme name="tile" ref="tile">
+      <param name="background"><image>arch.link.tile</image></param>
+    </theme>
+    <theme name="cursor" ref="cursor">
+      <param name="background"><image>arch.link.focus</image></param>
+    </theme>
+    <theme name="strip" ref="strip">
+      <param name="background"><image>arch.link.strip</image></param>
+    </theme>
+    <theme name="content" ref="content">
+      <theme name="name" ref="name">
+        <param name="font"><font>alphabeta-border-HUD</font></param>
+      </theme>
+      <theme name="channel" ref="channel">
+        <param name="font"><font>dock-menu-label</font></param>
+      </theme>
+      <theme name="location" ref="location">
+        <param name="font"><font>alphabeta-main-system</font></param>
+      </theme>
+      <theme name="icon" ref="icon">
+        <param name="overlay"><image>arch.link.slot</image></param>
+      </theme>
+    </theme>
+  </theme>
+  <images>
+    <composed name="arch.dock.badge">
+      <alias ref="ui.shape.r7.fill" tint="ui.color.black@35" inset="1,0,-1,0"/>
+      <alias ref="ui.shape.r7.fill" tint="main-color"/>
+    </composed>
+  </images>
+  <theme name="hud-dock-badge" ref="hud-dock-badge" overwrite="true">
+    <param name="background"><image>arch.dock.badge</image></param>
+    <theme name="label" ref="label">
+      <param name="font"><font>ui.font.micro9</font></param>
+    </theme>
   </theme>
 </themes>

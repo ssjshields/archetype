@@ -138,7 +138,7 @@
 				<param name="minWidth"><int>870</int></param>
 				<param name="background"><image>none</image></param>
 				<theme name="container" ref="-defaults">
-					<param name="border"><border>30,0,42,0</border></param>
+					<param name="border"><border>36,0,42,0</border></param>
 					<theme name="dialoglayout" ref="-defaults">
 
 						<theme name="dialoglayout" ref="-dialog">
@@ -187,22 +187,22 @@
 	
 	<theme name="gameshop-item" ref="-defaults" allowWildcard="true">
 		<param name="background"><image>ui-table-row.background</image></param>
-		<param name="border"><border>5,0,5,5</border></param>
-		<param name="defaultGap"><dimension>0,5</dimension></param>
+		<param name="border"><border>10,9,10,9</border></param>
+		<param name="defaultGap"><dimension>5,5</dimension></param>
 		<param name="smallGap"><dimension>8,8</dimension></param>
 		<param name="mediumGap"><dimension>10,10</dimension></param>
 		<param name="largeGap"><dimension>15,15</dimension></param>
-		<param name="minWidth"><int>420</int></param>
-		<param name="maxWidth"><int>420</int></param>
+		<param name="minWidth"><int>415</int></param>
+		<param name="maxWidth"><int>415</int></param>
 		<param name="namedGaps"><map/></param>
 		<theme name="label" ref="-defaults">
 			<param name="font"><font>pb-dark</font></param>
-			<param name="minWidth"><int>300</int></param>
+			<param name="minWidth"><int>310</int></param>
 		</theme>
 		<theme name="item-name" ref="-defaults">
-			<param name="textAlignment"><enum type="alignment">left</enum></param>
+			<param name="textAlignment"><enum type="alignment">center</enum></param>
 			<param name="font"><font>pb-dark</font></param>
-			<param name="border"><border>0</border></param>
+			<param name="border"><border>3</border></param>
 		</theme>
 		<theme name="button" ref="button">
 			<param name="minWidth"><int>80</int></param>
@@ -221,21 +221,39 @@
 	</theme>
 
 	<theme name="gameshop-item-addon" ref="gameshop-item" allowWildcard="true">
+		<param name="background"><image>ui-table-row.background</image></param>
+		<param name="border"><border>0</border></param>
+		<param name="minWidth"><int>280</int></param>
+		<param name="maxWidth"><int>415</int></param>
+		<theme name="label-special" ref="-defaults">
+			<param name="background"><image>none</image></param>
+			<param name="minWidth"><int>57</int></param>
+			<param name="minHeight"><int>57</int></param>
+			<param name="maxWidth"><int>57</int></param>
+			<param name="maxHeight"><int>57</int></param>
+		</theme>
 		<theme name="dialoglayout" ref="-dialog">
-			<param name="border"><border>0</border></param>
-			<param name="defaultGap"><dimension>0,5</dimension></param>
-			<theme name="label" ref="label">
+			<param name="border"><border>10,9,10,9</border></param>
+			<param name="defaultGap"><dimension>8,2</dimension></param>
+			<theme name="button" ref="button">
+				<param name="maxWidth"><int>838</int></param>
+			</theme>
+			<theme name="label" ref="-defaults">
+				<param name="minWidth"><int>224</int></param>
+				<param name="maxWidth"><int>838</int></param>
 				<param name="font"><font>pb-dark</font></param>
-				<param name="minWidth"><int>256</int></param>
-				<param name="textAlignment"><enum type="alignment">left</enum></param>
+				<param name="textAlignment"><enum type="alignment">center</enum></param>
 			</theme>
 			<theme name="spritelabel" ref="spritelabel">
-				<param name="background"><image>none</image></param>
+				<param name="minHeight"><int>105</int></param>
+				<param name="background"><image>ui-inputbox.background</image></param>
 			</theme>
 			<theme name="item-name" ref="-defaults">
-				<param name="border"><border>5,0,0,0</border></param>
+				<param name="minWidth"><int>224</int></param>
+				<param name="maxWidth"><int>838</int></param>
+				<param name="border"><border>4</border></param>
 				<param name="font"><font>pb-dark</font></param>
-				<param name="textAlignment"><enum type="alignment">left</enum></param>
+				<param name="textAlignment"><enum type="alignment">center</enum></param>
 			</theme>
 			<theme name="label-special" ref="-defaults">
 				<param name="background"><image>none</image></param>
@@ -250,42 +268,59 @@
 			</theme>
 		</theme>
 	</theme>
-	
+
 	<theme name="gameshop-item-addon-limited" ref="gameshop-item-addon" allowWildcard="true">
 		<param name="background"><image>gift-shop-limited.background</image></param>
+		<param name="border"><border>0</border></param>
 		<theme name="dialoglayout" ref="dialoglayout">
+			<param name="border"><border>10,9,10,9</border></param>
+			<param name="defaultGap"><dimension>8,2</dimension></param>
 			<theme name="limited-time" ref="label">
-				<param name="border"><border>10,0,0,5</border></param>
-				<param name="textAlignment"><enum type="alignment">topright</enum></param>
 				<param name="font"><font>alphabeta-border-HUD</font></param>
+				<param name="textAlignment"><enum type="alignment">center</enum></param>
 			</theme>
-			<theme name="label-special" ref="label-special">
+			<theme name="label-special" ref="-defaults">
+				<param name="border"><border>0,0</border></param>
 				<param name="background"><image>shop-item-limited-addon.background</image></param>
+				<param name="minWidth"><int>57</int></param>
+				<param name="minHeight"><int>57</int></param>
 			</theme>
 		</theme>
+		<theme name="label-special" ref="-defaults">
+			<param name="background"><image>shop-item-limited-addon.background</image></param>
+		</theme>
 	</theme>
-	
+
 	<theme name="gameshop-item-addon-seasonal" ref="gameshop-item-addon-limited" allowWildcard="true">
 		<theme name="dialoglayout" ref="dialoglayout">
-			<theme name="label-special" ref="label-special">
+			<theme name="label-special" ref="-defaults">
 				<param name="background"><image>shop-item-seasonal-addon.background</image></param>
 			</theme>
 		</theme>
+		<theme name="label-special" ref="-defaults">
+			<param name="background"><image>shop-item-seasonal-addon.background</image></param>
+		</theme>
 	</theme>
-	
+
 	<theme name="gameshop-item-addon-sale" ref="gameshop-item-addon-limited" allowWildcard="true">
 		<theme name="dialoglayout" ref="dialoglayout">
-			<theme name="label-special" ref="label-special">
+			<theme name="label-special" ref="-defaults">
 				<param name="background"><image>shop-item-sale-addon.background</image></param>
 			</theme>
 		</theme>
+		<theme name="label-special" ref="-defaults">
+			<param name="background"><image>shop-item-sale-addon.background</image></param>
+		</theme>
 	</theme>
-	
+
 	<theme name="gameshop-item-addon-new" ref="gameshop-item-addon-limited" allowWildcard="true">
 		<theme name="dialoglayout" ref="dialoglayout">
-			<theme name="label-special" ref="label-special">
+			<theme name="label-special" ref="-defaults">
 				<param name="background"><image>shop-item-new-addon.background</image></param>
 			</theme>
+		</theme>
+		<theme name="label-special" ref="-defaults">
+			<param name="background"><image>shop-item-new-addon.background</image></param>
 		</theme>
 	</theme>
 

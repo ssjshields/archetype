@@ -246,6 +246,9 @@
 		<theme name="event-progressbar-xmas-hunt" ref="event-progressbar" allowWildcard="true">
       		<param name=""><image>progressbar-violet.*</image></param>
     	</theme>
+		<theme name="event-progressbar-xmas-coop" ref="event-progressbar" allowWildcard="true">
+			<param name=""><image>progressbar-darkred.*</image></param>
+		</theme>
 		  <theme name="event-progressbar-cny-raids" ref="event-progressbar" allowWildcard="true">
 		<param name=""><image>progressbar-darkred.*</image></param>
 		</theme>

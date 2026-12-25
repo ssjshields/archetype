@@ -85,8 +85,14 @@
 			<param name="largeGap"><dimension>15,15</dimension></param>
 			<param name="namedGaps"><map/></param>
 			
+			<theme name="button" ref="button" allowWildcard="true">
+				<param name="minHeight"><int>29</int></param>
+			</theme>
+			<theme name="combobox" ref="combobox" allowWildcard="true">
+				<param name="minHeight"><int>29</int></param>
+			</theme>
 			<theme name="preview-color-dialog" ref="color-dialog" allowWildcard="true">
-				<param name="border"><border>25</border></param>
+				<param name="border"><border>5</border></param>
 				<param name="background"><image>none</image></param>
 			</theme>
 			<theme name="label" ref="-defaults">
@@ -107,7 +113,7 @@
 	<theme name="previewwidget" ref="-defaults">
 		<theme name="dialoglayout" ref="-defaults" allowWildcard="true">
 			<param name="background"><image>ui-popup.background</image></param>
-			<param name="border"><border>20,0,50,30</border></param>
+			<param name="border"><border>20</border></param>
 			<param name="defaultGap"><dimension>5,5</dimension></param>
 			<param name="smallGap"><dimension>8,8</dimension></param>
 			<param name="mediumGap"><dimension>10,10</dimension></param>
@@ -115,7 +121,7 @@
 			<param name="namedGaps"><map/></param>
 			
 			<theme name="preview-color-dialog" ref="color-dialog" allowWildcard="true">
-				<param name="border"><border>20,30,0,0</border></param>
+				<param name="border"><border>5</border></param>
 				<param name="background"><image>none</image></param>
 			</theme>
 		</theme>
