@@ -27,8 +27,8 @@
 	<include filename="fonts.xml"/>
 	<include filename="../data/themes/default/ui-fonts.xml"/>
 	<!-- Chat tab unread counts. -->
-	<fontDef name="ui.font.micro9" filename="fonts/NotoSansCJK-Medium.ttc" faces="sc,tc,jp" color="#000000" size="10" size_cjk="11" hinting="Full" hinting_cjk="Slight" renderer="text">
-		<fallbackFontDef filename="../default/res/fonts/NotoSans-Medium.ttf"/>
+	<fontDef name="ui.font.micro9" filename="../data/themes/default/res/fonts/NotoSansCJK-Medium.ttc" faces="sc,tc,jp" color="#000000" size="10" size_cjk="11" hinting="Full" hinting_cjk="Slight" renderer="text">
+		<fallbackFontDef filename="../data/themes/default/res/fonts/NotoSans-Medium.ttf"/>
 	</fontDef>
 	<fontGen/>
 	<!-- Load the scale-specific icon atlas before Archetype image definitions. -->

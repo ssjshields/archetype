@@ -684,8 +684,10 @@
   </images>
 
   <images>
+    <!-- A centered composed image draws at its first layer's size, so the first layer carries the 8x3 size.
+         (With the size only on the composed, the minimize icon drew as a 2 pixel dot.) -->
     <composed name="minimize-handle" center="true" sizeOverwriteH="8" sizeOverwriteV="3">
-      <alias ref="Pure" tint="#f7f7f7" inset="0,0,1,0"/>
+      <alias ref="Pure" tint="#f7f7f7" sizeOverwriteH="8" sizeOverwriteV="3" inset="0,0,1,0"/>
       <alias ref="Pure" inset="1,1,1,1"/>
     </composed>
     <select name="frame.minimizebutton.background" tint="font-main-color">
