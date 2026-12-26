@@ -375,11 +375,6 @@
         </theme>
         <theme path="theme-mobile/" name="Archetype Mobile - Rounded" is_mobile="true" sprite_atlas="atlas/rounded/main.atlas">
             <constants>
-                <constant name="arch-login-background" public_name="Login Background" type="STRING" default_value="backgrounds/Unova.xml">
-                    <whitelist_value public_name="Unova">backgrounds/Unova.xml</whitelist_value>
-                    <whitelist_value public_name="Allstars">backgrounds/Allstars.xml</whitelist_value>
-                    <whitelist_value public_name="Default">backgrounds/Default.xml</whitelist_value>
-                </constant>
                 <constant name="arch-cursors" public_name="Mouse Cursors" type="STRING" default_value="cursors/Cursors-Black-Alt.xml">
                     <whitelist_value public_name="Black">cursors/Cursors-Black.xml</whitelist_value>
                     <whitelist_value public_name="White">cursors/Cursors-White.xml</whitelist_value>
@@ -449,11 +444,6 @@
         </theme>
         <theme path="theme-mobile/" name="Archetype Mobile - Rounded Outline" is_mobile="true" sprite_atlas="atlas/rounded-outline/main.atlas">
             <constants>
-                <constant name="arch-login-background" public_name="Login Background" type="STRING" default_value="backgrounds/Unova.xml">
-                    <whitelist_value public_name="Unova">backgrounds/Unova.xml</whitelist_value>
-                    <whitelist_value public_name="Allstars">backgrounds/Allstars.xml</whitelist_value>
-                    <whitelist_value public_name="Default">backgrounds/Default.xml</whitelist_value>
-                </constant>
                 <constant name="arch-cursors" public_name="Mouse Cursors" type="STRING" default_value="cursors/Cursors-Black-Alt.xml">
                     <whitelist_value public_name="Black">cursors/Cursors-Black.xml</whitelist_value>
                     <whitelist_value public_name="White">cursors/Cursors-White.xml</whitelist_value>
@@ -523,11 +513,6 @@
         </theme>
         <theme path="theme-mobile/" name="Archetype Mobile - Square" is_mobile="true" sprite_atlas="atlas/square/main.atlas">
             <constants>
-                <constant name="arch-login-background" public_name="Login Background" type="STRING" default_value="backgrounds/Unova.xml">
-                    <whitelist_value public_name="Unova">backgrounds/Unova.xml</whitelist_value>
-                    <whitelist_value public_name="Allstars">backgrounds/Allstars.xml</whitelist_value>
-                    <whitelist_value public_name="Default">backgrounds/Default.xml</whitelist_value>
-                </constant>
                 <constant name="arch-cursors" public_name="Mouse Cursors" type="STRING" default_value="cursors/Cursors-Black-Alt.xml">
                     <whitelist_value public_name="Black">cursors/Cursors-Black.xml</whitelist_value>
                     <whitelist_value public_name="White">cursors/Cursors-White.xml</whitelist_value>
@@ -597,11 +582,6 @@
         </theme>
         <theme path="theme-mobile/" name="Archetype Mobile - Square Outline" is_mobile="true" sprite_atlas="atlas/square-outline/main.atlas">
             <constants>
-                <constant name="arch-login-background" public_name="Login Background" type="STRING" default_value="backgrounds/Unova.xml">
-                    <whitelist_value public_name="Unova">backgrounds/Unova.xml</whitelist_value>
-                    <whitelist_value public_name="Allstars">backgrounds/Allstars.xml</whitelist_value>
-                    <whitelist_value public_name="Default">backgrounds/Default.xml</whitelist_value>
-                </constant>
                 <constant name="arch-cursors" public_name="Mouse Cursors" type="STRING" default_value="cursors/Cursors-Black-Alt.xml">
                     <whitelist_value public_name="Black">cursors/Cursors-Black.xml</whitelist_value>
                     <whitelist_value public_name="White">cursors/Cursors-White.xml</whitelist_value>
@@ -671,11 +651,6 @@
         </theme>
         <theme path="theme-mobile/" name="Archetype Mobile - Game Icons" is_mobile="true">
             <constants>
-                <constant name="arch-login-background" public_name="Login Background" type="STRING" default_value="backgrounds/Unova.xml">
-                    <whitelist_value public_name="Unova">backgrounds/Unova.xml</whitelist_value>
-                    <whitelist_value public_name="Allstars">backgrounds/Allstars.xml</whitelist_value>
-                    <whitelist_value public_name="Default">backgrounds/Default.xml</whitelist_value>
-                </constant>
                 <constant name="arch-cursors" public_name="Mouse Cursors" type="STRING" default_value="cursors/Cursors-Black-Alt.xml">
                     <whitelist_value public_name="Black">cursors/Cursors-Black.xml</whitelist_value>
                     <whitelist_value public_name="White">cursors/Cursors-White.xml</whitelist_value>

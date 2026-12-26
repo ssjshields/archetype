@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?><themes>
+<!-- CHOOSE YOUR LOOK, mobile entries. Same as CHOOSE_YOUR_LOOK_SETTINGS.xml, except the login background.
+The animated Unova and Allstars backgrounds load every frame as a full-size image when the theme loads
+(about 700 MB for Unova and 1.3 GB for Allstars, against about 26 MB for the game's whole mobile theme).
+A phone runs out of memory and the game closes without a log, so mobile always uses the static Default background. -->
+<include filename="backgrounds/Default.xml"/>
+<include filename="arch-cursors"/>
+<include filename="arch-shape"/>
+<include filename="arch-speech-bubbles"/>
+</themes>

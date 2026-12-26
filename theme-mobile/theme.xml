@@ -9,7 +9,8 @@
 	<!-- Load order follows the game's own mobile theme (data/themes/android/theme.xml): -->
 	<!-- Archetype's shared look first, the game's mobile layouts on top, then overrides/mobile.xml last. -->
 	<!-- Colors and look choices come from Theme Settings, through the same files as desktop. -->
-	<include filename="../theme/CHOOSE_YOUR_LOOK_SETTINGS.xml"/>
+	<!-- Mobile look settings: no animated login background (see the note in that file). -->
+	<include filename="../theme/CHOOSE_YOUR_LOOK_SETTINGS_MOBILE.xml"/>
 	<constantDef name="motion.press"><int>40</int></constantDef>
 	<constantDef name="motion.hover"><int>0</int></constantDef>
 	<constantDef name="motion.unhover"><int>0</int></constantDef>
@@ -34,8 +35,8 @@
 	<include filename="../data/themes/android/fonts.xml"/>
 	<include filename="../data/themes/default/ui-fonts.xml"/>
 	<!-- Chat tab unread counts. -->
-	<fontDef name="ui.font.micro9" filename="../theme/fonts/NotoSansCJK-Medium.ttc" faces="sc,tc,jp" color="#000000" size="10" size_cjk="11" hinting="Full" hinting_cjk="Slight" renderer="text">
-		<fallbackFontDef filename="../default/res/fonts/NotoSans-Medium.ttf"/>
+	<fontDef name="ui.font.micro9" filename="../data/themes/default/res/fonts/NotoSansCJK-Medium.ttc" faces="sc,tc,jp" color="#000000" size="10" size_cjk="11" hinting="Full" hinting_cjk="Slight" renderer="text">
+		<fallbackFontDef filename="../data/themes/default/res/fonts/NotoSans-Medium.ttf"/>
 	</fontDef>
 	<!-- Must be included after all fonts are loaded -->
 	<fontGen/>
@@ -44,10 +45,11 @@
 	<!-- Archetype's gfx.xml comes after, so every image Archetype defines still wins. -->
 	<include filename="../data/themes/default/gfx.xml"/>
 	<include filename="../data/themes/default/gfx_ui.xml"/>
+	<!-- The game's icon sheet (ui_kit) before Archetype's images, as on desktop: Archetype's gfx.xml uses its ui.icon.* icons. -->
+	<include filename="ui_kit"/>
 	<include filename="../theme/gfx.xml"/>
 	<include filename="../data/themes/android/gfx.xml"/>
 	<include filename="../theme/init.xml"/>
-	<include filename="ui_kit"/>
 	<include filename="hud_controls"/>
 	<include filename="../data/themes/default/hud/hud-widgets.xml"/>
 
