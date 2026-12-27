@@ -34,6 +34,7 @@
 
 	<images file="../res/custom/shapes/sharp/Gradient.png" filter="nearest">
 		<area name="Gradient-Pure" xywh="*" sizeOverwriteH="12" sizeOverwriteV="12" splitx="L5,R5" splity="T5,B5"/>
+		<area name="Gradient-Grip" xywh="*" sizeOverwriteH="12" sizeOverwriteV="12" splitx="L2,R2" splity="T5,B5"/>
 		<area name="Gradient-Pure-Right-Edge" xywh="5,0,837,94" sizeOverwriteH="12" sizeOverwriteV="12" splitx="L5,R5" splity="T5,B5"/>
 		<area name="Gradient-Pure-Bottom-Edge-2px" xywh="0,92,842,2" sizeOverwriteH="12" sizeOverwriteV="12" splitx="L5,R5" splity="T0,B2"/>
 		<composed name="Gradient" tint="main-color"><alias ref="Gradient-Pure"/></composed>
