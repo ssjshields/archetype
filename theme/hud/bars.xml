@@ -76,7 +76,7 @@
   </theme>
   <images>
     <composed name="arch.buff.handle">
-      <alias ref="arch.lit" if="hover | dragging"/>
+      <alias ref="Pure-Edge" tint="main-color" if="hover | dragging"/>
       <alias ref="ui.icon.drag.12" tint="ui.color.black@85" inset="19,1,17,1"/>
       <alias ref="ui.icon.drag.12" tint="#FFFFFF" inset="18,1,18,1"/>
     </composed>

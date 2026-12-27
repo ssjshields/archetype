@@ -238,7 +238,25 @@
 		</theme>
 	</theme>
 
+	<images>
+		<grid name="arch.matchmaking.minimize" weightsX="0,1" weightsY="1,0,1" sizeOverwriteH="16" sizeOverwriteV="12">
+			<alias ref="none" sizeOverwriteH="10"/>
+			<alias ref="none"/>
+			<select sizeOverwriteH="10" sizeOverwriteV="2">
+				<alias ref="Pure" tint="font-main-color" if="hover | armed"/>
+				<alias ref="Pure" tint="#b0ffffff"/>
+			</select>
+			<alias ref="none" sizeOverwriteV="2"/>
+			<alias ref="none"/>
+			<alias ref="none"/>
+		</grid>
+	</images>
 	<theme name="matchmakingframe" ref="new-base-frame">
+		<theme name="minimizeButton" ref="minimizeButton">
+			<param name="background"><image>arch.matchmaking.minimize</image></param>
+			<param name="minWidth"><int>16</int></param>
+			<param name="minHeight"><int>12</int></param>
+		</theme>
 		<param name="background"><image>MM-Signup-Window</image></param>
 		<param name="minWidth"><int>705</int></param>
 		<param name="minHeight"><int>430</int></param>
