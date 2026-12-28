@@ -753,11 +753,6 @@
   </images>
 
 
-  <images file="res/custom/shapes/sharp/battle-area.png" filter="nearest">
-    <area name="battle-area-edge" xywh="*" splitx="L3,R0"/>
-    <area name="battle-area-edge2" xywh="*" splitx="L0,R3"/>
-  </images>
-
   <images file="res/custom/battle/battle-hud.png" filter="nearest">
     <area name="progressbar.progressImage" xywh="20,9,1,4"/>
 
@@ -835,7 +830,7 @@
     <alias name="battle-ability-box-flip" ref="battle-ability-flip"/>
 
     <grid name="battle-area" weightsX="0,1" weightsY="1" inset="1,0,0,0">
-      <alias ref="battle-area-edge" tint="main-color"/>
+      <alias ref="Pure-Left-Edge-3px" tint="main-color" sizeOverwriteH="3"/>
       <alias ref="Fade-Right" tint="sub-color"/>
     </grid>
     <area name="Switch-Monster-Disabled-Small" xywh="60,0,34,34"/>
@@ -894,17 +889,17 @@
     <area name="ul-list" xywh="200,04,12,15" tint="font-sub-color"/>
 
     <grid name="mi-skill" weightsX="0,0,1" weightsY="1">
-      <alias ref="Button-Color-Pure-Edge" tint="#80ffffff" sizeOverwriteH="114" inset="0,0,0,-3"/>
+      <alias ref="Button-Color-Pure-Edge" tint="#80ffffff" sizeOverwriteH="106" inset="0,0,0,-3"/>
       <alias ref="Pure-Right-Edge-3px" sizeOverwriteH="3" tint="main-color"/>
       <area xywh="0,0,0,0" sizeOverwriteH="1" sizeOverwriteV="1"/>
     </grid>
     <grid name="mi-skill-use.default" weightsX="0,0,1" weightsY="1">
-      <alias ref="ui-button.default" sizeOverwriteH="114" inset="-1,-1,-1,-4"/>
+      <alias ref="ui-button.default" sizeOverwriteH="106" inset="-1,-1,-1,-4"/>
       <alias ref="Pure-Right-Edge-3px" sizeOverwriteH="3" tint="main-color"/>
       <area xywh="0,0,0,0" sizeOverwriteH="1" sizeOverwriteV="1"/>
     </grid>
     <grid name="mi-skill-use.selected" weightsX="0,1" weightsY="1">
-      <alias ref="ui-button.hover" inset="-1" sizeOverwriteH="117"/>
+      <alias ref="ui-button.hover" inset="-1" sizeOverwriteH="109"/>
       <area xywh="0,0,0,0" sizeOverwriteH="1" sizeOverwriteV="1"/>
     </grid>
     <select name="mi-skill-use.background">
@@ -2238,7 +2233,7 @@
       </grid>
     </composed>
     <composed name="Trainer-Card-Close-Divider" inset="-5,-12,0,28" tint="#b0ffffff">
-      <alias ref="Pure" tint="sub-color"/>
+      <alias ref="arch.rule.vertical" tint="sub-color"/>
     </composed>
   </images>
   <images>

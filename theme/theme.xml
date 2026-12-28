@@ -81,6 +81,11 @@
 	<include filename="hud/counter.xml"/>
 	<include filename="CHOOSE_YOUR_COUNTER_SETTINGS.xml"/>
 	<include filename="hud/archetype.xml"/>
+	<!-- Keep the UI kit's original shapes for controls already defined above. -->
+	<images>
+		<alias name="ui.shape.r5.fill" ref="Pure-Edge" sizeOverwriteH="11" sizeOverwriteV="11"/>
+		<alias name="ui.shape.r5.edge" ref="Window-Accent-Edge" sizeOverwriteH="11" sizeOverwriteV="11"/>
+	</images>
 	<!-- Chat tab counts read the alert color at runtime. Keep this after the UI kit and HUD warning styles. -->
 	<constantDef name="ui.color.alert"><color>main-color</color></constantDef>
 </themes>

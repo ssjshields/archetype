@@ -174,7 +174,7 @@
 
 	<theme name="label-skill-use-name" ref="button" allowWildcard="true">
 		<param name="background"><image>mi-skill-use.background</image></param>
-		<param name="border"><border>0,0,1,51</border></param>
+		<param name="border"><border>0,0,1,59</border></param>
 		<param name="minHeight"><int>40</int></param>
 		<param name="maxHeight"><int>40</int></param>
 		<param name="minWidth"><int>165</int></param>
@@ -185,7 +185,7 @@
 
 	<theme name="label-skill-name" ref="button" allowWildcard="true">
 		<param name="background"><image>mi-skill</image></param>
-		<param name="border"><border>0,0,1,51</border></param>
+		<param name="border"><border>0,0,1,59</border></param>
 		<param name="minHeight"><int>40</int></param>
 		<param name="maxHeight"><int>40</int></param>
 		<param name="minWidth"><int>165</int></param>

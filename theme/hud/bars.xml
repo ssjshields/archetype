@@ -11,7 +11,7 @@
       <alias ref="arch.lit" if="hover | pressed | cursor | open"/>
       <alias ref="ui-button.default"/>
     </select>
-    <alias name="arch.divider" ref="Pure" tint="main-color"/>
+    <alias name="arch.divider" ref="arch.rule.vertical" tint="main-color"/>
     <select name="arch.hotbar.base">
       <alias ref="arch.lit" if="dropTarget"/>
       <!-- Cancel the party slot's bottom padding and match the 1 px hotbar inset. -->
@@ -19,10 +19,30 @@
       <alias ref="arch.lit" if="armed | keyPressed | (hover + !noHover)"/>
       <alias ref="ui-button.default"/>
     </select>
+    <alias name="arch.hotbar.ring" ref="Window-Accent-Edge" tint="main-color"/>
+    <animation name="arch.hotbar.flash" timeSource="flash" count="1" reducedMotion="end">
+      <frame ref="arch.hotbar.ring" duration="120"/>
+      <frame ref="arch.hotbar.ring" duration="700" ease="out"/>
+      <frame ref="arch.hotbar.ring" duration="0" tint="ui.color.white@0"/>
+    </animation>
     <composed name="arch.hotbar.slot">
       <alias ref="arch.hotbar.base"/>
-      <alias ref="hud-hotbar-slot.flash"/>
-      <alias ref="hud-hotbar-slot.cursor"/>
+      <alias ref="arch.hotbar.flash" if="flash"/>
+      <alias ref="arch.hotbar.ring" inset="1" if="cursor"/>
+    </composed>
+    <composed name="arch.hotbar.drag">
+      <alias ref="Pure-Edge" tint="ui.color.black@35" inset="3,0,-3,0"/>
+      <alias ref="Button-Color-Pure-Edge"/>
+      <alias ref="arch.hotbar.ring"/>
+    </composed>
+    <composed name="arch.hotbar.remove">
+      <alias ref="Pure-Edge" tint="ui.color.black@35" inset="-4,0,4,0"/>
+      <alias ref="Main-Color-Pure-Edge" inset="-5,0,5,0"/>
+      <alias ref="ui.icon.close.10" tint="#000000" inset="-3,2,7,2"/>
+    </composed>
+    <composed name="arch.hotbar.prompt">
+      <alias ref="Sub-Color-Pure-Edge"/>
+      <alias ref="arch.hotbar.ring"/>
     </composed>
     <select name="arch.hotbar.active">
       <alias ref="arch.line" if="inUse + !hole + !dropTarget"/>
@@ -60,6 +80,20 @@
   <theme name="hud-hotbar-slot" ref="hud-hotbar-slot" overwrite="true">
     <param name="background"><image>arch.hotbar.slot</image></param>
     <param name="overlay"><image>arch.hotbar.active</image></param>
+  </theme>
+  <theme name="hud-hotbar-ghost" ref="hud-hotbar-ghost" overwrite="true">
+    <theme name="tile" ref="tile">
+      <param name="background"><image>arch.hotbar.drag</image></param>
+      <theme name="corner" ref="corner">
+        <theme name="badge" ref="badge">
+          <param name="background"><image>arch.hotbar.remove</image></param>
+        </theme>
+      </theme>
+    </theme>
+    <theme name="pill" ref="pill">
+      <param name="background"><image>arch.hotbar.prompt</image></param>
+      <param name="font"><font>alphabeta-border-HUD</font></param>
+    </theme>
   </theme>
   <theme name="hud-hotbar-pager" ref="hud-hotbar-pager" overwrite="true">
     <theme name="label" ref="label">
@@ -116,7 +150,22 @@
     <param name="awakeOpacity"><float>1.0</float></param>
     <param name="restOpacity"><float>1.0</float></param>
   </theme>
+  <images>
+    <!-- Link party health indicators and expanded slots. -->
+    <alias name="hud.style.pip.high" ref="arch.bar.medium" tint="ui.color.hpHigh@100" sizeOverwriteH="9" sizeOverwriteV="9"/>
+    <alias name="hud.style.pip.mid" ref="arch.bar.medium" tint="ui.color.accent@100" sizeOverwriteH="9" sizeOverwriteV="9"/>
+    <alias name="hud.style.pip.low" ref="arch.bar.medium" tint="ui.color.alert@100" sizeOverwriteH="9" sizeOverwriteV="9"/>
+    <alias name="hud.style.pip.fainted" ref="arch.bar.medium" tint="ui.color.pressed@100" sizeOverwriteH="9" sizeOverwriteV="9"/>
+    <alias name="hud.style.pip.empty" ref="Window-Accent-Edge" tint="ui.color.white@35" sizeOverwriteH="8" sizeOverwriteV="8"/>
+    <alias name="hud.style.group.empty.dash" ref="Window-Accent-Edge" tint="ui.color.white@35" sizeOverwriteH="28" sizeOverwriteV="28"/>
+    <alias name="hud.style.tile" ref="Pure-Edge" tint="ui.color.raised@100" sizeOverwriteH="17" sizeOverwriteV="17"/>
+    <alias name="hud.style.tile.hover" ref="Pure-Edge" tint="ui.color.hover@100" sizeOverwriteH="17" sizeOverwriteV="17"/>
+    <alias name="arch.link.slot" ref="Window-Accent-Edge" tint="main-color" if="cursor"/>
+  </images>
   <theme name="hud-group-member" ref="hud-group-member" overwrite="true">
+    <theme name="cell" ref="cell">
+      <param name="overlay"><image>arch.link.slot</image></param>
+    </theme>
     <param name="background"><image>arch.link.card</image></param>
     <param name="border"><border>6,7,6,7</border></param>
     <theme name="head" ref="head">
@@ -139,7 +188,6 @@
     <alias name="arch.link.tile" ref="arch.link.card" inset="3,5"/>
     <alias name="arch.link.focus" ref="Window-Accent-Edge" tint="main-color" inset="3,5" if="cursor"/>
     <alias name="arch.link.strip" ref="arch.link.card" inset="3,0"/>
-    <alias name="arch.link.slot" ref="Window-Accent-Edge" tint="main-color" if="cursor"/>
   </images>
   <theme name="hud-group-head" ref="hud-group-head" overwrite="true">
     <theme name="tile" ref="tile">
@@ -168,8 +216,8 @@
   </theme>
   <images>
     <composed name="arch.dock.badge">
-      <alias ref="ui.shape.r7.fill" tint="ui.color.black@35" inset="1,0,-1,0"/>
-      <alias ref="ui.shape.r7.fill" tint="main-color"/>
+      <alias ref="Pure-Edge" tint="ui.color.black@35" inset="1,0,-1,0"/>
+      <alias ref="Pure-Edge" tint="main-color"/>
     </composed>
   </images>
   <theme name="hud-dock-badge" ref="hud-dock-badge" overwrite="true">

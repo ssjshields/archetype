@@ -13,13 +13,13 @@
 			</grid>
 		</composed>
 	  <composed name="battle.stat-boost.fill">
-	    <alias ref="ui.shape.r5.fill" tint="ui.color.black@35" inset="2,0,-2,0"/>
+	    <alias ref="Pure-Edge" tint="ui.color.black@35" inset="2,0,-2,0"/>
 	    <alias ref="Sub-Color-Pure-Edge"/>
 	    <alias ref="Pure-Bottom-Edge-2px" tint="hp-high-color" inset="1"/>
 	    <alias ref="Window-Accent-Edge" tint="accent-color"/>
 	  </composed>
 	  <composed name="battle.stat-drop.fill">
-	    <alias ref="ui.shape.r5.fill" tint="ui.color.black@35" inset="2,0,-2,0"/>
+	    <alias ref="Pure-Edge" tint="ui.color.black@35" inset="2,0,-2,0"/>
 	    <alias ref="Sub-Color-Pure-Edge"/>
 	    <alias ref="Pure-Bottom-Edge-2px" tint="hp-low-color" inset="1"/>
 	    <alias ref="Window-Accent-Edge" tint="accent-color"/>

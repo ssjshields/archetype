@@ -15,10 +15,17 @@
 		<composed name="Encounter-Pure-Edge" tint="counter-sub-color"><alias ref="Pure-Edge"/></composed>
 		<composed name="Button-Color-Pure-Edge" tint="button-color"><alias ref="Pure-Edge"/></composed>
 		<composed name="Accent-Color-Pure-Edge" tint="accent-color"><alias ref="Pure-Edge"/></composed>
+		<area name="arch.bar.small" xywh="1,1,18,18" splitx="L2,R2" splity="T2,B2" sizeOverwriteH="5" sizeOverwriteV="5"/>
+		<area name="arch.bar.medium" xywh="0,0,20,20" splitx="L3,R3" splity="T3,B3" sizeOverwriteH="7" sizeOverwriteV="7"/>
+		<!-- Single-pixel rules sample the cap alpha from the selected shape. -->
+		<area name="arch.rule.vertical" xywh="3,0,1,20" splity="T1,B1" sizeOverwriteH="1" sizeOverwriteV="2"/>
+		<area name="arch.rule.horizontal" xywh="0,3,20,1" splitx="L1,R1" sizeOverwriteH="2" sizeOverwriteV="1"/>
+		<alias name="arch.rule.vertical.accent" ref="arch.rule.vertical" tint="main-color"/>
+		<alias name="arch.rule.horizontal.accent" ref="arch.rule.horizontal" tint="main-color"/>
 		<area name="Pure-Top-Edge" xywh="0,0,20,10" splitx="L5,R5" splity="T5,B0"/>
 		<area name="Pure-Bottom-Edge" xywh="0,10,20,10" splitx="L5,R5" splity="T0,B5"/>
 		<area name="Pure-Top-Edge-3px" xywh="0,0,20,3" splitx="L5,R5" splity="T3,B0"/>
-		<area name="Pure-Bottom-Edge-3px" xywh="0,0,20,3" splitx="L5,R5" splity="T0,B3"/>
+		<area name="Pure-Bottom-Edge-3px" xywh="0,17,20,3" splitx="L5,R5" splity="T0,B3"/>
 		<area name="Pure-Bottom-Edge-2px" xywh="0,18,20,2" splitx="L5,R5" splity="T0,B2"/>
 		<area name="Pure-Left-Edge-3px" xywh="0,0,3,20" splitx="L3,R0" splity="T5,B5"/>
 		<area name="Pure-Right-Edge-3px" xywh="17,0,3,20" splitx="L0,R3" splity="T5,B5"/>

@@ -125,7 +125,7 @@
     <param name="background"><image>Menu-HUD</image></param>
   </theme>
   <theme name="hud-esc-divider" ref="hud-esc-divider" overwrite="true">
-    <param name="background"><image>Main-Color-Pure</image></param>
+    <param name="background"><image>arch.rule.horizontal.accent</image></param>
   </theme>
   <theme name="hud-esc-vip-icon" ref="hud-esc-vip-icon" overwrite="true">
     <param name="image"><image>arch.vip</image></param>
@@ -149,6 +149,10 @@
     <param name="background"><image>arch.button</image></param>
   </theme>
   <theme name="hud-esc-row" ref="hud-esc-row" overwrite="true">
+    <theme name="badge" ref="badge">
+      <param name="background"><image>arch.dock.badge</image></param>
+      <param name="font"><font>ui.font.micro9</font></param>
+    </theme>
     <theme name="value" ref="value">
       <param name="tint"><select>
         <color if="disabled | dimmed">ui.color.dim@35</color>
