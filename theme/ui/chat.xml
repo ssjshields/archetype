@@ -15,13 +15,13 @@
 
 	<theme name="chat-monster-info" ref="button" allowWildcard="true">
 		<param name="background"><image>none</image></param>
-		<param name="font"><font>chat-blue</font></param>
+		<param name="font"><font>chatfont-monster</font></param>
 		<!--<param name="textAlignment"><enum type="alignment">CENTER</enum></param>-->
 		<param name="border"><border>2,0</border></param>
 	</theme>
 
 	<theme name="chat-monster-info-shiny" ref="chat-monster-info" allowWildcard="true">
-		<param name="font"><font>chat-shiny</font></param>
+		<param name="font"><font>chatfont-shiny</font></param>
 		<!--<param name="textAlignment"><enum type="alignment">CENTER</enum></param>-->
 	</theme>
 
@@ -65,31 +65,22 @@
 				<param name="border"><border>0</border></param>
 				<theme name="textarea" ref="-defaults">
 					<param name="border"><border>0,0</border></param>
+					<!-- Same font names as the game's chat, so the chat appearance settings apply. -->
 					<param name="fonts"><map>
-					<param name="default"><font>chat-default</font></param>
-					<param name="color0"><font>chat-green</font></param>
-					<param name="color1"><font>chat-default</font></param>
-					<param name="color2"><font>chat-default</font></param>
-					<!--<param name="link"><font>chat-link</font></param>
-					<param name="normal"><font>chat-default</font></param>
-					<param name="shout"><font>chat-orange</font></param>
-					<param name="whisper"><font>chat-lightgreen</font></param>
-					<param name="trade"><font>chat-purple</font></param>
-					<param name="global"><font>chat-teal</font></param>
-					<param name="channel"><font>chat-yellow</font></param>
-					<param name="team"><font>chat-brown</font></param>
-					<param name="system"><font>chat-main-system</font></param>
-					<param name="battle"><font>chat-main-system</font></param>-->
-					<param name="link"><font>chat-link</font></param>
-					<param name="normal"><font>chat-default</font></param>
-					<param name="shout"><font>chat-orange</font></param>
-					<param name="whisper"><font>chat-lightgreen</font></param>
-					<param name="trade"><font>chat-purple</font></param>
-					<param name="global"><font>chat-teal</font></param>
-					<param name="channel"><font>chat-yellow</font></param>
-					<param name="team"><font>chat-brown</font></param>
-					<param name="system"><font>chat-main-system</font></param>
-					<param name="battle"><font>chat-main-system</font></param>
+					<param name="default"><font>chatfont</font></param>
+					<param name="color0"><font>chatfont-green</font></param>
+					<param name="color1"><font>chatfont</font></param>
+					<param name="color2"><font>chatfont</font></param>
+					<param name="link"><font>chatfont-link</font></param>
+					<param name="normal"><font>chatfont</font></param>
+					<param name="shout"><font>chatfont-orange</font></param>
+					<param name="whisper"><font>chatfont-whisper</font></param>
+					<param name="trade"><font>chatfont-trade</font></param>
+					<param name="global"><font>chatfont-global</font></param>
+					<param name="channel"><font>chatfont-yellow</font></param>
+					<param name="team"><font>chatfont-team</font></param>
+					<param name="system"><font>chatfont-blue</font></param>
+					<param name="battle"><font>chatfont-battle</font></param>
 					<param name="highlight"><font>chatfont-highlight</font></param>
 					</map></param>
 					<param name="classes"><map/></param>
@@ -148,7 +139,7 @@
 				<theme name="editfield" ref="editfield">
 					<param name="columns"><int>1</int></param>
 					<theme name="renderer" ref="-input">
-						<param name="font"><font>chat-default</font></param>
+						<param name="font"><font>chatfont</font></param>
 						<param name="textAlignment"><enum type="alignment">LEFT</enum></param>
 					</theme>
 				</theme>
@@ -162,7 +153,7 @@
 	<theme name="chat-playername" ref="button" allowWildcard="true">
 		<param name="border"><border>0,0,0,0</border></param>
 		<param name="background"><image>none</image></param>
-		<param name="font"><font>chat-white</font></param>
+		<param name="font"><font>chatfont-white</font></param>
 		<param name="textAlignment"><enum type="alignment">CENTER</enum></param>
 	</theme>
 

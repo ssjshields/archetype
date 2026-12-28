@@ -271,23 +271,27 @@
 	<fontDef name="main-friend" ref="main" color="#58ff64"/>
 	<fontDef name="main-team" ref="main" color="#00ffff"/>
 	<fontDef name="main-link" ref="main" color="#00e6b8"/>
-	<fontDef name="chatfont" filename="../data/themes/default/res/fonts/NotoSansCJK-Medium.ttc" faces="sc,tc,jp" color="#FFFFFF" size="12" size_cjk="14" hinting="Full" hinting_cjk="Slight" renderer="text">
+	<!-- Chat text. The game's chat appearance settings act on the chatfont family, so the chat window uses these names.
+	     Archetype's look: size 14, secondary text color, Archetype's channel colors. -->
+	<fontDef name="chatfont" filename="../data/themes/default/res/fonts/NotoSansCJK-Medium.ttc" faces="sc,tc,jp" color="font-sub-color" kerning="true" hinting="AutoSlight" hinting_cjk="Slight" size="14" size_cjk="14" unique_atlas="true" renderer="text">
 		<fallbackFontDef filename="../data/themes/default/res/fonts/NotoSans-Medium.ttf"/>
-		<fontParam if="disabled" color="#A9A9A9"/>
-		<fontParam if="pressed" offsetX="1" offsetY="1"/>
+		<fontParam if="disabled" color="font-disabled-color"/>
 	</fontDef>
-	<fontDef name="chatfont-green" ref="chatfont" color="#7CB147"/>
+	<fontDef name="chatfont-green" ref="chatfont" color="#7fc937"/>
 	<fontDef name="chatfont-orange" ref="chatfont" color="#FF9900"/>
 	<fontDef name="chatfont-yellow" ref="chatfont" color="#e2c57e"/>
 	<fontDef name="chatfont-link" ref="chatfont" color="#00e6b8"/>
-	<fontDef name="chatfont-blue" ref="chatfont" color="#AACFFF"/>
-	<fontDef name="chatfont-battle" ref="chatfont" color="#F0857C"/>
-	<fontDef name="chatfont-whisper" ref="chatfont" color="#FFD7A6F0"/>
-	<fontDef name="chatfont-trade" ref="chatfont" color="#FFE8C46A"/>
-	<fontDef name="chatfont-global" ref="chatfont" color="#FF8FB8E8"/>
-	<fontDef name="chatfont-team" ref="chatfont" color="#FF7FD48B"/>
-	<fontDef name="chatfont-shiny" ref="chatfont" color="#FFFF00"/>
+	<fontDef name="chatfont-blue" ref="chatfont" color="font-sub-color"/>
+	<fontDef name="chatfont-battle" ref="chatfont" color="font-sub-color"/>
+	<fontDef name="chatfont-whisper" ref="chatfont" color="hp-high-color"/>
+	<fontDef name="chatfont-trade" ref="chatfont" color="#FF99FF"/>
+	<fontDef name="chatfont-global" ref="chatfont" color="#81ddf1"/>
+	<fontDef name="chatfont-team" ref="chatfont" color="#ff8484"/>
+	<fontDef name="chatfont-shiny" ref="chatfont" color="#fef340"/>
 	<fontDef name="chatfont-highlight" ref="chatfont" color="#FF9900"/>
+	<!-- Archetype extras on the same chat font: monster links and player names. -->
+	<fontDef name="chatfont-monster" ref="chatfont" color="#AACFFF"/>
+	<fontDef name="chatfont-white" ref="chatfont" color="font-main-color"/>
 	<fontDef name="main-border" filename="../data/themes/default/res/fonts/NotoSansCJK-Medium.ttc" faces="sc,tc,jp" kerning="true" color="white" size="12" size_cjk="14" hinting="AutoSlight" hinting_cjk="Full" border_width="1" border_color="#434343" renderer="text">
 		<fallbackFontDef filename="../data/themes/default/res/fonts/NotoSans-Medium.ttf"/>
 		<fontParam if="pressed" offsetX="1" offsetY="1"/>
