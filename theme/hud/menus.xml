@@ -149,6 +149,12 @@
     <param name="background"><image>arch.button</image></param>
   </theme>
   <theme name="hud-esc-row" ref="hud-esc-row" overwrite="true">
+    <theme name="external" ref="external">
+      <param name="tint"><select>
+        <color if="disabled | dimmed">ui.color.muted@35</color>
+        <color>ui.color.white@100</color>
+      </select></param>
+    </theme>
     <theme name="badge" ref="badge">
       <param name="background"><image>arch.dock.badge</image></param>
       <param name="font"><font>ui.font.micro9</font></param>
@@ -280,6 +286,12 @@
     <param name="background"><image>arch.party.action</image></param>
   </theme>
   <theme name="hud-dock-row" ref="hud-dock-row" overwrite="true">
+    <theme name="external" ref="external">
+      <param name="tint"><select>
+        <color if="disabled | dimmed">ui.color.muted@35</color>
+        <color>ui.color.white@100</color>
+      </select></param>
+    </theme>
     <theme name="value" ref="value">
       <param name="font"><font>alphabeta-border-HUD</font></param>
       <param name="tint"><select transition="motion.menuHover">

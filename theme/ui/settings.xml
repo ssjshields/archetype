@@ -175,7 +175,16 @@
       </theme>
 	</theme>
 
+  <images>
+    <composed name="arch.settings.expanded" sizeOverwriteH="29" sizeOverwriteV="29">
+      <alias ref="ui-button.default"/>
+      <alias ref="ui-checkbox.f14" tint="hp-high-color"/>
+    </composed>
+  </images>
   <theme name="settings-collapsiblemenu" ref="collapsiblemenu">
+    <theme name="expandbutton-open" ref="expandbutton-open">
+      <param name="background"><image>arch.settings.expanded</image></param>
+    </theme>
   </theme>
 
 	<theme name="mods-panel" ref="new-base-frame" allowWildcard="true">

@@ -10,11 +10,6 @@
       <alias ref="arch.lit" if="hovered | lifted | cursor | dropOk"/>
       <alias ref="Party-Frame-Box"/>
     </select>
-    <!-- Runtime HUD drag outlines, loaded after the stock panel definitions. -->
-    <alias name="ui.shape.r14.edge" ref="Window-Accent-Edge" sizeOverwriteH="29" sizeOverwriteV="29"/>
-    <alias name="ui.shape.r14.edge2" ref="Window-Accent2px-Edge" sizeOverwriteH="29" sizeOverwriteV="29"/>
-    <alias name="ui.style.ring.outline" ref="Window-Accent2px-Edge" tint="ui.color.accent@60"/>
-    <alias name="ui.style.panel.unlocked.edge" ref="Window-Accent-Edge" tint="ui.color.accent@60"/>
     <composed name="arch.party.slot">
       <alias ref="Pure-Edge" tint="ui.color.black@35" inset="6,0,-6,0" if="lifted"/>
       <alias ref="arch.party.tile"/>

@@ -10,6 +10,8 @@
 
 	<images file="../res/custom/shapes/sharp/Pure.png" filter="nearest">
 		<area name="Pure-Edge" xywh="*" sizeOverwriteH="2" sizeOverwriteV="2" splitx="L5,R5" splity="T5,B5"/>
+		<area name="arch.card.left" xywh="0,0,10,20" splitx="L5,R0" splity="T5,B5"/>
+		<area name="arch.card.right" xywh="10,0,10,20" splitx="L0,R5" splity="T5,B5"/>
 		<composed name="Main-Color-Pure-Edge" tint="main-color"><alias ref="Pure-Edge"/></composed>
 		<composed name="Sub-Color-Pure-Edge" tint="sub-color"><alias ref="Pure-Edge"/></composed>
 		<composed name="Encounter-Pure-Edge" tint="counter-sub-color"><alias ref="Pure-Edge"/></composed>
@@ -19,6 +21,11 @@
 		<area name="arch.bar.medium" xywh="0,0,20,20" splitx="L3,R3" splity="T3,B3" sizeOverwriteH="7" sizeOverwriteV="7"/>
 		<!-- Single-pixel rules sample the cap alpha from the selected shape. -->
 		<area name="arch.rule.vertical" xywh="3,0,1,20" splity="T1,B1" sizeOverwriteH="1" sizeOverwriteV="2"/>
+		<grid name="arch.rule.horizontal.thick" weightsX="1" weightsY="1,1,1" tint="main-color">
+			<area xywh="0,1,20,1" splitx="L2,R2"/>
+			<area xywh="0,5,20,1" splitx="L2,R2"/>
+			<area xywh="0,18,20,1" splitx="L2,R2"/>
+		</grid>
 		<area name="arch.rule.horizontal" xywh="0,3,20,1" splitx="L1,R1" sizeOverwriteH="2" sizeOverwriteV="1"/>
 		<alias name="arch.rule.vertical.accent" ref="arch.rule.vertical" tint="main-color"/>
 		<alias name="arch.rule.horizontal.accent" ref="arch.rule.horizontal" tint="main-color"/>
@@ -168,10 +175,11 @@
 	</images>
 
 	<images file="../res/custom/main/scrollbar-sharp.png" filter="nearest">
-		<select name="vscrollbar-white.thumb.background" inset="1">
+		<select name="arch.scroll.thumb" inset="1">
 			<area xywh="*" splitx="L2,R2" splity="T2,B2" tint="main-color" if="pressed"/>
 			<area xywh="*" splitx="L2,R2" splity="T2,B2" tint="main-color" if="hover"/>
 			<area xywh="*" splitx="L2,R2" splity="T2,B2" tint="button-color"/>
 		</select>
+		<alias name="vscrollbar-white.thumb.background" ref="arch.scroll.thumb"/>
 	</images>
 </themes>

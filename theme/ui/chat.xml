@@ -51,6 +51,11 @@
 		<theme name="resizeHandle" ref="-defaults"/>
 	</theme>
 
+	<theme name="arch-chat-scrollbar" ref="vscrollbar-white">
+		<theme name="thumb" ref="thumb">
+			<param name="background"><image>arch.scroll.thumb</image></param>
+		</theme>
+	</theme>
 	<theme name="chatframe-locked" ref="chatresizableframe">
 		<param name="background"><image>arch.chat.frame.locked</image></param>
 		<param name="fadeColorInactive"><color>white</color></param>
@@ -61,7 +66,7 @@
 			<param name="defaultGap"><dimension>0,0</dimension></param>
 			<theme name="scrollpane" ref="scrollpane">
 				<param name="background"><image>none</image></param>
-				<theme name="vscrollbar" ref="hud-chat-scrollbar"/>
+				<theme name="vscrollbar" ref="arch-chat-scrollbar"/>
 				<param name="border"><border>0</border></param>
 				<theme name="textarea" ref="-defaults">
 					<param name="border"><border>0,0</border></param>
@@ -312,7 +317,7 @@
 				<param name="background"><image>none</image></param>
 				<param name="overlay"><image>none</image></param>
 				<theme name="hscrollbar" ref="hscrollbar"/>
-				<theme name="vscrollbar" ref="vscrollbar-white"/>
+				<theme name="vscrollbar" ref="arch-chat-scrollbar"/>
 				<param name="border"><border>5</border></param>
 
 				<param name="minWidth"><int>0</int></param>

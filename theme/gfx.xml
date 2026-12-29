@@ -440,27 +440,27 @@
     <area name="gmicon8.default" xywh="164,20,24,24" inset="0,0,0,0" sizeOverwriteH="24" sizeOverwriteV="24"/>
 
     <select name="gmicon1.background">
-      <alias ref="gmicon1.default" tint="#a3e1ff" if="hover | keyboardFocus"/>
+      <alias ref="gmicon1.default" tint="main-color" if="hover | keyboardFocus"/>
       <alias ref="gmicon1.default" tint="#1f7bc9" if="selected"/>
       <alias ref="gmicon1.default"/>
     </select>
     <select name="gmicon2.background">
-      <alias ref="gmicon2.default" tint="#a3e1ff" if="hover | keyboardFocus"/>
+      <alias ref="gmicon2.default" tint="main-color" if="hover | keyboardFocus"/>
       <alias ref="gmicon2.default" tint="#1f7bc9" if="selected"/>
       <alias ref="gmicon2.default"/>
     </select>
     <select name="gmicon3.background">
-      <alias ref="gmicon3.default" tint="#a3e1ff" if="hover | keyboardFocus"/>
+      <alias ref="gmicon3.default" tint="main-color" if="hover | keyboardFocus"/>
       <alias ref="gmicon3.default" tint="#1f7bc9" if="selected"/>
       <alias ref="gmicon3.default"/>
     </select>
     <select name="gmicon4.background">
-      <alias ref="gmicon4.default" tint="#a3e1ff" if="hover | keyboardFocus"/>
+      <alias ref="gmicon4.default" tint="main-color" if="hover | keyboardFocus"/>
       <alias ref="gmicon4.default" tint="#1f7bc9" if="selected"/>
       <alias ref="gmicon4.default"/>
     </select>
     <select name="gmicon5.background">
-      <alias ref="gmicon5.default" tint="#a3e1ff" if="hover | keyboardFocus"/>
+      <alias ref="gmicon5.default" tint="main-color" if="hover | keyboardFocus"/>
       <alias ref="gmicon5.default" tint="#1f7bc9" if="selected"/>
       <alias ref="gmicon5.default"/>
     </select>
@@ -469,17 +469,17 @@
       <frame duration="900" ref="gmicon5.default" tint="#FFFFFFFF"/>
     </animation>
     <select name="gmicon6.background">
-      <alias ref="gmicon6.default" tint="#a3e1ff" if="hover | keyboardFocus"/>
+      <alias ref="gmicon6.default" tint="main-color" if="hover | keyboardFocus"/>
       <alias ref="gmicon6.default" tint="#1f7bc9" if="selected"/>
       <alias ref="gmicon6.default"/>
     </select>
     <select name="gmicon7.background">
-      <alias ref="gmicon7.default" tint="#a3e1ff" if="hover | keyboardFocus"/>
+      <alias ref="gmicon7.default" tint="main-color" if="hover | keyboardFocus"/>
       <alias ref="gmicon7.default" tint="#1f7bc9" if="selected"/>
       <alias ref="gmicon7.default"/>
     </select>
     <select name="gmicon8.background">
-      <alias ref="gmicon8.default" tint="#a3e1ff" if="hover | keyboardFocus"/>
+      <alias ref="gmicon8.default" tint="main-color" if="hover | keyboardFocus"/>
       <alias ref="gmicon8.default" tint="#1f7bc9" if="selected"/>
       <alias ref="gmicon8.default"/>
     </select>
@@ -1229,12 +1229,6 @@
     <area name="ui-contest-special.background" xywh="132,8,10,44" splity="T21,B22"/>
     <area name="ui-contest-separator.background" xywh="101,15,5,5" splitx="L5,R5" splity="T5,B0"/>
     <area name="ui-contest-bottom.background" xywh="91,28,33,7" splitx="L5,R5" splity="T0,B5"/>
-    <area name="ui-contest-button.base" xywh="3,2,67,28" splitx="L5,R6" splity="T5,B11"/>
-    <area name="ui-contest-button.tint" xywh="6,5,60,19" splitx="L2,R2" splity="T3,B4" tint="#6d8498"/>
-    <area name="ui-contest-button.hover" xywh="6,5,60,19" splitx="L2,R2" splity="T3,B4" tint="#91adc6"/>
-    <area name="ui-contest-button.disabled" xywh="6,5,60,19" splitx="L2,R2" splity="T3,B4" tint="#6d8498"/>
-    <area name="ui-contest-button.pressed.background" xywh="6,35,60,19" splitx="L2,R2" splity="T4,B3" tint="#91adc6"/>
-    <area name="ui-contest-button.selected.background" xywh="6,5,60,19" splitx="L2,R2" splity="T3,B4" tint="#3d5680"/>
 
     <area name="ui-contest-progress.progressImage2" tint="#3f7efd" xywh="5,59,110,7" splitx="L3,R3" splity="T2,B2"/>
     <grid name="ui-contest-progress.progressImage" weightsX="0,1,0" weightsY="1" tint="#8c98b0">
@@ -1245,46 +1239,10 @@
 
     <area name="ui-contest-progress.background" xywh="5,69,143,7" splitx="L3,R3" splity="T2,B2"/>
 
-    <animation name="ui-contest-button.hover-animation" timeSource="hover" count="1">
-      <frame duration="150" ref="ui-contest-button.hover" tint="#00FFFFFF"/>
-      <frame duration="1" ref="ui-contest-button.hover" tint="#99FFFFFF"/>
-    </animation>
-
-    <composed name="ui-contest-button.default">
-      <alias ref="ui-contest-button.base" inset="0"/>
-      <alias ref="ui-contest-button.tint"/>
-    </composed>
-
-    <composed name="ui-contest-button.pressed">
-      <alias ref="ui-contest-button.pressed.background"/>
-    </composed>
-
-    <composed name="ui-contest-button.hover">
-      <alias ref="ui-contest-button.default"/>
-      <alias ref="ui-contest-button.hover-animation"/>
-    </composed>
-
-    <composed name="ui-contest-button.selected">
-      <alias ref="ui-contest-button.default"/>
-      <alias ref="ui-contest-button.selected.background"/>
-    </composed>
-
-    <composed name="ui-contest-button.selected.hover">
-      <alias ref="ui-contest-button.default"/>
-      <alias ref="ui-contest-button.selected.background"/>
-      <alias ref="ui-contest-button.hover-animation"/>
-    </composed>
-
-    <composed name="ui-contest-button.disabled.selected">
-      <alias ref="ui-contest-button.disabled"/>
-    </composed>
-
-    <select name="ui-contest-button.background">
-      <alias ref="ui-contest-button.pressed" if="pressed"/>
-      <alias ref="ui-contest-button.selected.hover" if="hover + (keyboardFocus)"/>
-      <alias ref="ui-contest-button.selected" if="keyboardFocus"/>
-      <alias ref="ui-contest-button.hover" if="hover"/>
-      <alias ref="ui-contest-button.default"/>
+    <select name="ui-contest-button.background" sizeOverwriteH="67" sizeOverwriteV="28">
+      <alias ref="ui-button.disabled" if="disabled"/>
+      <alias ref="ui-button.hover" if="pressed | hover | keyboardFocus | selected"/>
+      <alias ref="ui-button.default"/>
     </select>
 
   </images>

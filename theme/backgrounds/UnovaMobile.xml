@@ -1,0 +1,313 @@
+<?xml version='1.0' encoding='utf-8'?>
+<themes>
+  <!-- Mobile samples each fifth desktop glow frame, preserving the three-second loop. -->
+  <images file="../res/custom/backgrounds/unova/Electric/001.jpg" filter="nearest">
+    <area name="Background-Electric-001" xywh="*" />
+  </images>
+  <images file="../res/custom/backgrounds/unova/Electric/006.jpg" filter="nearest">
+    <area name="Background-Electric-006" xywh="*" />
+  </images>
+  <images file="../res/custom/backgrounds/unova/Electric/011.jpg" filter="nearest">
+    <area name="Background-Electric-011" xywh="*" />
+  </images>
+  <images file="../res/custom/backgrounds/unova/Electric/016.jpg" filter="nearest">
+    <area name="Background-Electric-016" xywh="*" />
+  </images>
+  <images file="../res/custom/backgrounds/unova/Electric/021.jpg" filter="nearest">
+    <area name="Background-Electric-021" xywh="*" />
+  </images>
+  <images file="../res/custom/backgrounds/unova/Electric/026.jpg" filter="nearest">
+    <area name="Background-Electric-026" xywh="*" />
+  </images>
+  <images file="../res/custom/backgrounds/unova/Electric/031.jpg" filter="nearest">
+    <area name="Background-Electric-031" xywh="*" />
+  </images>
+  <images file="../res/custom/backgrounds/unova/Electric/036.jpg" filter="nearest">
+    <area name="Background-Electric-036" xywh="*" />
+  </images>
+  <images file="../res/custom/backgrounds/unova/Electric/041.jpg" filter="nearest">
+    <area name="Background-Electric-041" xywh="*" />
+  </images>
+  <images file="../res/custom/backgrounds/unova/Electric/046.jpg" filter="nearest">
+    <area name="Background-Electric-046" xywh="*" />
+  </images>
+  <images file="../res/custom/backgrounds/unova/Electric/051.jpg" filter="nearest">
+    <area name="Background-Electric-051" xywh="*" />
+  </images>
+  <images file="../res/custom/backgrounds/unova/Electric/056.jpg" filter="nearest">
+    <area name="Background-Electric-056" xywh="*" />
+  </images>
+  <images file="../res/custom/backgrounds/unova/Electric/061.jpg" filter="nearest">
+    <area name="Background-Electric-061" xywh="*" />
+  </images>
+  <images file="../res/custom/backgrounds/unova/Electric/066.jpg" filter="nearest">
+    <area name="Background-Electric-066" xywh="*" />
+  </images>
+  <images file="../res/custom/backgrounds/unova/Electric/071.jpg" filter="nearest">
+    <area name="Background-Electric-071" xywh="*" />
+  </images>
+  <images file="../res/custom/backgrounds/unova/Electric/076.jpg" filter="nearest">
+    <area name="Background-Electric-076" xywh="*" />
+  </images>
+  <images file="../res/custom/backgrounds/unova/Electric/081.jpg" filter="nearest">
+    <area name="Background-Electric-081" xywh="*" />
+  </images>
+  <images file="../res/custom/backgrounds/unova/Electric/086.jpg" filter="nearest">
+    <area name="Background-Electric-086" xywh="*" />
+  </images>
+  <images file="../res/custom/backgrounds/unova/Electric/091.jpg" filter="nearest">
+    <area name="Background-Electric-091" xywh="*" />
+  </images>
+  <images file="../res/custom/backgrounds/unova/Electric/096.jpg" filter="nearest">
+    <area name="Background-Electric-096" xywh="*" />
+  </images>
+  <images file="../res/custom/backgrounds/unova/Electric/101.jpg" filter="nearest">
+    <area name="Background-Electric-101" xywh="*" />
+  </images>
+  <images file="../res/custom/backgrounds/unova/Electric/106.jpg" filter="nearest">
+    <area name="Background-Electric-106" xywh="*" />
+  </images>
+  <images file="../res/custom/backgrounds/unova/Electric/111.jpg" filter="nearest">
+    <area name="Background-Electric-111" xywh="*" />
+  </images>
+  <images file="../res/custom/backgrounds/unova/Electric/116.jpg" filter="nearest">
+    <area name="Background-Electric-116" xywh="*" />
+  </images>
+  <images file="../res/custom/backgrounds/unova/Electric/121.jpg" filter="nearest">
+    <area name="Background-Electric-121" xywh="*" />
+  </images>
+  <images file="../res/custom/backgrounds/unova/Electric/126.jpg" filter="nearest">
+    <area name="Background-Electric-126" xywh="*" />
+  </images>
+  <images file="../res/custom/backgrounds/unova/Electric/131.jpg" filter="nearest">
+    <area name="Background-Electric-131" xywh="*" />
+  </images>
+  <images file="../res/custom/backgrounds/unova/Electric/136.jpg" filter="nearest">
+    <area name="Background-Electric-136" xywh="*" />
+  </images>
+  <images file="../res/custom/backgrounds/unova/Electric/141.jpg" filter="nearest">
+    <area name="Background-Electric-141" xywh="*" />
+  </images>
+  <images file="../res/custom/backgrounds/unova/Electric/146.jpg" filter="nearest">
+    <area name="Background-Electric-146" xywh="*" />
+  </images>
+  <images>
+    <animation name="Background-Electric" timeSource="enabled">
+      <frame ref="Background-Electric-001" duration="100" />
+      <frame ref="Background-Electric-006" duration="100" />
+      <frame ref="Background-Electric-011" duration="100" />
+      <frame ref="Background-Electric-016" duration="100" />
+      <frame ref="Background-Electric-021" duration="100" />
+      <frame ref="Background-Electric-026" duration="100" />
+      <frame ref="Background-Electric-031" duration="100" />
+      <frame ref="Background-Electric-036" duration="100" />
+      <frame ref="Background-Electric-041" duration="100" />
+      <frame ref="Background-Electric-046" duration="100" />
+      <frame ref="Background-Electric-051" duration="100" />
+      <frame ref="Background-Electric-056" duration="100" />
+      <frame ref="Background-Electric-061" duration="100" />
+      <frame ref="Background-Electric-066" duration="100" />
+      <frame ref="Background-Electric-071" duration="100" />
+      <frame ref="Background-Electric-076" duration="100" />
+      <frame ref="Background-Electric-081" duration="100" />
+      <frame ref="Background-Electric-086" duration="100" />
+      <frame ref="Background-Electric-091" duration="100" />
+      <frame ref="Background-Electric-096" duration="100" />
+      <frame ref="Background-Electric-101" duration="100" />
+      <frame ref="Background-Electric-106" duration="100" />
+      <frame ref="Background-Electric-111" duration="100" />
+      <frame ref="Background-Electric-116" duration="100" />
+      <frame ref="Background-Electric-121" duration="100" />
+      <frame ref="Background-Electric-126" duration="100" />
+      <frame ref="Background-Electric-131" duration="100" />
+      <frame ref="Background-Electric-136" duration="100" />
+      <frame ref="Background-Electric-141" duration="100" />
+      <frame ref="Background-Electric-146" duration="100" />
+    </animation>
+  </images>
+  <images file="../res/custom/backgrounds/unova/Fire/001.jpg" filter="nearest">
+    <area name="Background-Fire-001" xywh="*" />
+  </images>
+  <images file="../res/custom/backgrounds/unova/Fire/006.jpg" filter="nearest">
+    <area name="Background-Fire-006" xywh="*" />
+  </images>
+  <images file="../res/custom/backgrounds/unova/Fire/011.jpg" filter="nearest">
+    <area name="Background-Fire-011" xywh="*" />
+  </images>
+  <images file="../res/custom/backgrounds/unova/Fire/016.jpg" filter="nearest">
+    <area name="Background-Fire-016" xywh="*" />
+  </images>
+  <images file="../res/custom/backgrounds/unova/Fire/021.jpg" filter="nearest">
+    <area name="Background-Fire-021" xywh="*" />
+  </images>
+  <images file="../res/custom/backgrounds/unova/Fire/026.jpg" filter="nearest">
+    <area name="Background-Fire-026" xywh="*" />
+  </images>
+  <images file="../res/custom/backgrounds/unova/Fire/031.jpg" filter="nearest">
+    <area name="Background-Fire-031" xywh="*" />
+  </images>
+  <images file="../res/custom/backgrounds/unova/Fire/036.jpg" filter="nearest">
+    <area name="Background-Fire-036" xywh="*" />
+  </images>
+  <images file="../res/custom/backgrounds/unova/Fire/041.jpg" filter="nearest">
+    <area name="Background-Fire-041" xywh="*" />
+  </images>
+  <images file="../res/custom/backgrounds/unova/Fire/046.jpg" filter="nearest">
+    <area name="Background-Fire-046" xywh="*" />
+  </images>
+  <images file="../res/custom/backgrounds/unova/Fire/051.jpg" filter="nearest">
+    <area name="Background-Fire-051" xywh="*" />
+  </images>
+  <images file="../res/custom/backgrounds/unova/Fire/056.jpg" filter="nearest">
+    <area name="Background-Fire-056" xywh="*" />
+  </images>
+  <images file="../res/custom/backgrounds/unova/Fire/061.jpg" filter="nearest">
+    <area name="Background-Fire-061" xywh="*" />
+  </images>
+  <images file="../res/custom/backgrounds/unova/Fire/066.jpg" filter="nearest">
+    <area name="Background-Fire-066" xywh="*" />
+  </images>
+  <images file="../res/custom/backgrounds/unova/Fire/071.jpg" filter="nearest">
+    <area name="Background-Fire-071" xywh="*" />
+  </images>
+  <images file="../res/custom/backgrounds/unova/Fire/076.jpg" filter="nearest">
+    <area name="Background-Fire-076" xywh="*" />
+  </images>
+  <images file="../res/custom/backgrounds/unova/Fire/081.jpg" filter="nearest">
+    <area name="Background-Fire-081" xywh="*" />
+  </images>
+  <images file="../res/custom/backgrounds/unova/Fire/086.jpg" filter="nearest">
+    <area name="Background-Fire-086" xywh="*" />
+  </images>
+  <images file="../res/custom/backgrounds/unova/Fire/091.jpg" filter="nearest">
+    <area name="Background-Fire-091" xywh="*" />
+  </images>
+  <images file="../res/custom/backgrounds/unova/Fire/096.jpg" filter="nearest">
+    <area name="Background-Fire-096" xywh="*" />
+  </images>
+  <images file="../res/custom/backgrounds/unova/Fire/101.jpg" filter="nearest">
+    <area name="Background-Fire-101" xywh="*" />
+  </images>
+  <images file="../res/custom/backgrounds/unova/Fire/106.jpg" filter="nearest">
+    <area name="Background-Fire-106" xywh="*" />
+  </images>
+  <images file="../res/custom/backgrounds/unova/Fire/111.jpg" filter="nearest">
+    <area name="Background-Fire-111" xywh="*" />
+  </images>
+  <images file="../res/custom/backgrounds/unova/Fire/116.jpg" filter="nearest">
+    <area name="Background-Fire-116" xywh="*" />
+  </images>
+  <images file="../res/custom/backgrounds/unova/Fire/121.jpg" filter="nearest">
+    <area name="Background-Fire-121" xywh="*" />
+  </images>
+  <images file="../res/custom/backgrounds/unova/Fire/126.jpg" filter="nearest">
+    <area name="Background-Fire-126" xywh="*" />
+  </images>
+  <images file="../res/custom/backgrounds/unova/Fire/131.jpg" filter="nearest">
+    <area name="Background-Fire-131" xywh="*" />
+  </images>
+  <images file="../res/custom/backgrounds/unova/Fire/136.jpg" filter="nearest">
+    <area name="Background-Fire-136" xywh="*" />
+  </images>
+  <images file="../res/custom/backgrounds/unova/Fire/141.jpg" filter="nearest">
+    <area name="Background-Fire-141" xywh="*" />
+  </images>
+  <images file="../res/custom/backgrounds/unova/Fire/146.jpg" filter="nearest">
+    <area name="Background-Fire-146" xywh="*" />
+  </images>
+  <images>
+    <animation name="Background-Fire" timeSource="enabled">
+      <frame ref="Background-Fire-001" duration="100" />
+      <frame ref="Background-Fire-006" duration="100" />
+      <frame ref="Background-Fire-011" duration="100" />
+      <frame ref="Background-Fire-016" duration="100" />
+      <frame ref="Background-Fire-021" duration="100" />
+      <frame ref="Background-Fire-026" duration="100" />
+      <frame ref="Background-Fire-031" duration="100" />
+      <frame ref="Background-Fire-036" duration="100" />
+      <frame ref="Background-Fire-041" duration="100" />
+      <frame ref="Background-Fire-046" duration="100" />
+      <frame ref="Background-Fire-051" duration="100" />
+      <frame ref="Background-Fire-056" duration="100" />
+      <frame ref="Background-Fire-061" duration="100" />
+      <frame ref="Background-Fire-066" duration="100" />
+      <frame ref="Background-Fire-071" duration="100" />
+      <frame ref="Background-Fire-076" duration="100" />
+      <frame ref="Background-Fire-081" duration="100" />
+      <frame ref="Background-Fire-086" duration="100" />
+      <frame ref="Background-Fire-091" duration="100" />
+      <frame ref="Background-Fire-096" duration="100" />
+      <frame ref="Background-Fire-101" duration="100" />
+      <frame ref="Background-Fire-106" duration="100" />
+      <frame ref="Background-Fire-111" duration="100" />
+      <frame ref="Background-Fire-116" duration="100" />
+      <frame ref="Background-Fire-121" duration="100" />
+      <frame ref="Background-Fire-126" duration="100" />
+      <frame ref="Background-Fire-131" duration="100" />
+      <frame ref="Background-Fire-136" duration="100" />
+      <frame ref="Background-Fire-141" duration="100" />
+      <frame ref="Background-Fire-146" duration="100" />
+    </animation>
+  </images>
+  <images>
+    <grid name="Background-Glow" weightsX="1,1" weightsY="1,1">
+      <alias ref="none" sizeOverwriteH="940" sizeOverwriteV="540" />
+      <alias ref="none" sizeOverwriteH="940" sizeOverwriteV="540" />
+      <alias ref="Background-Fire" />
+      <alias ref="Background-Electric" />
+    </grid>
+  </images>
+  <images file="../res/custom/backgrounds/unova/login-background-left.png" filter="linear">
+    <area name="login-background-left" xywh="*" />
+  </images>
+  <images file="../res/custom/backgrounds/unova/login-background-right.png" filter="linear">
+    <area name="login-background-right" xywh="*" />
+  </images>
+  <images file="../res/custom/backgrounds/unova/login-tailcover-left.png" filter="linear">
+    <area name="login-tailcover-left" xywh="*" />
+    <animation name="login-tailcover-left-animation" timeSource="enabled">
+      <frame ref="login-tailcover-left" tint="#00ffffff" duration="3000" />
+      <frame ref="login-tailcover-left" tint="#eeffffff" duration="3000" />
+    </animation>
+  </images>
+  <images file="../res/custom/backgrounds/unova/login-tailcover-right.png" filter="linear">
+    <area name="login-tailcover-right" xywh="*" />
+    <animation name="login-tailcover-right-animation" timeSource="enabled">
+      <frame ref="login-tailcover-right" tint="#00ffffff" duration="3000" />
+      <frame ref="login-tailcover-right" tint="#eeffffff" duration="3000" />
+    </animation>
+  </images>
+  <images file="../res/custom/backgrounds/unova/login-legendary-left.png" filter="linear">
+    <area name="login-legendary-left" xywh="*" />
+  </images>
+  <images file="../res/custom/backgrounds/unova/login-legendary-right.png" filter="linear">
+    <area name="login-legendary-right" xywh="*" />
+  </images>
+  <images file="../res/custom/backgrounds/unova/login-overlay-left.png" filter="linear">
+    <area name="login-overlay-left" xywh="*" tint="reshiram-aura" />
+    <animation name="login-overlay-left-animation" timeSource="enabled">
+      <frame ref="login-overlay-left" duration="3000" />
+      <frame ref="login-overlay-left" tint="#40ffffff" duration="3000" />
+    </animation>
+  </images>
+  <images file="../res/custom/backgrounds/unova/login-overlay-right.png" filter="linear">
+    <area name="login-overlay-right" xywh="*" tint="zekrom-aura" />
+    <animation name="login-overlay-right-animation" timeSource="enabled">
+      <frame ref="login-overlay-right" duration="3000" />
+      <frame ref="login-overlay-right" tint="#40ffffff" duration="3000" />
+    </animation>
+  </images>
+  <images>
+    <composed name="login-background-animation">
+      <alias ref="Background-Glow" />
+      <alias ref="login-background-left" tint="zekrom-color" />
+      <alias ref="login-background-right" tint="reshiram-color" />
+      <alias ref="login-tailcover-left-animation" tint="reshiram-color" />
+      <alias ref="login-tailcover-right-animation" tint="zekrom-color" />
+      <alias ref="login-legendary-left" tint="reshiram-color" />
+      <alias ref="login-legendary-right" tint="zekrom-color" />
+      <alias ref="login-overlay-left-animation" />
+      <alias ref="login-overlay-right-animation" />
+    </composed>
+  </images>
+</themes>

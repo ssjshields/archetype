@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<themes>
+  <!-- Bind the mobile controls to Archetype before the Android layouts capture their images. -->
+  <images>
+    <composed name="arch.mobile.panel">
+      <alias ref="Sub-Color-Pure-Edge"/>
+      <alias ref="Window-Accent2px-Edge" tint="main-color"/>
+    </composed>
+    <composed name="arch.mobile.header">
+      <alias ref="Button-Color-Pure-Edge"/>
+      <alias ref="Pure-Bottom-Edge-2px" tint="main-color"/>
+    </composed>
+    <select name="arch.mobile.button">
+      <alias ref="ui-button.default" tint="#80FFFFFF" if="disabled"/>
+      <alias ref="Gradient" if="armed | held | hover | hovered | pressed | selected | open | keyHighlight | keyboardFocus"/>
+      <alias ref="ui-button.default"/>
+    </select>
+    <select name="arch.mobile.tab">
+      <alias ref="arch.mobile.header" if="active | selected"/>
+      <alias ref="ui-button.default"/>
+    </select>
+    <alias name="mobile.window.background" ref="arch.mobile.panel"/>
+    <alias name="mobile.window.bottom.background" ref="arch.mobile.panel"/>
+    <alias name="mobile.window.grid.background" ref="arch.mobile.panel"/>
+    <alias name="mobile.frame.background" ref="arch.mobile.panel"/>
+    <alias name="mobile.tabwindow.background" ref="arch.mobile.panel"/>
+    <alias name="mobile.button.background" ref="arch.mobile.button"/>
+    <alias name="mobile.button.flat.background" ref="arch.mobile.button"/>
+    <alias name="mobile.tab.background" ref="arch.mobile.tab"/>
+    <alias name="mobile.tab.activeonly.background" ref="arch.mobile.tab"/>
+    <alias name="mobile.tab.inset.background" ref="arch.mobile.tab"/>
+    <alias name="mobile.editfield.background" ref="ui-button.default"/>
+    <alias name="input-black.background" ref="ui-button.default"/>
+    <alias name="mobile.label.value" ref="ui-button.default" sizeOverwriteH="28" sizeOverwriteV="60"/>
+    <alias name="mobile.label.value.glow" ref="arch.mobile.header" sizeOverwriteH="28" sizeOverwriteV="60"/>
+    <alias name="mobile.progress.background" ref="Button-Color-Pure-Edge"/>
+    <alias name="mobile.progress.progressImage" ref="Pure-Edge" tint="xp-color"/>
+    <alias name="mobile.progress.green.progressImage" ref="Pure-Edge" tint="hp-high-color"/>
+    <alias name="mobile.progress.overlay" ref="Window-Accent-Edge" tint="accent-color"/>
+    <composed name="mobile.monster.tab1.background">
+      <alias ref="arch.mobile.header" if="selected"/>
+      <alias ref="mobile.monster.tab1.default"/>
+    </composed>
+    <composed name="mobile.monster.tab2.background">
+      <alias ref="arch.mobile.header" if="selected"/>
+      <alias ref="mobile.monster.tab2.default"/>
+    </composed>
+    <composed name="mobile.monster.tab3.background">
+      <alias ref="arch.mobile.header" if="selected"/>
+      <alias ref="mobile.monster.tab3.default"/>
+    </composed>
+    <composed name="mobile.monster.tab4.background">
+      <alias ref="arch.mobile.header" if="selected"/>
+      <alias ref="mobile.monster.tab4.default"/>
+    </composed>
+    <composed name="mobile.monster.tab5.background">
+      <alias ref="arch.mobile.header" if="selected"/>
+      <alias ref="mobile.monster.tab5.default"/>
+    </composed>
+    <composed name="mobile.monster.tab6.background">
+      <alias ref="arch.mobile.header" if="selected"/>
+      <alias ref="mobile.monster.tab6.default"/>
+    </composed>
+    <composed name="mobile.monster.tab7.background">
+      <alias ref="arch.mobile.header" if="selected"/>
+      <alias ref="mobile.monster.tab7.default"/>
+    </composed>
+    <composed name="mobile.monster.tab8.background">
+      <alias ref="arch.mobile.header" if="selected"/>
+      <alias ref="mobile.monster.tab8.default"/>
+    </composed>
+    <composed name="mobile.monster.tab9.background">
+      <alias ref="arch.mobile.header" if="selected"/>
+      <alias ref="mobile.monster.tab9.default"/>
+    </composed>
+  </images>
+  <!-- Capture desktop typography and padding before Android redefines these controls. -->
+  <theme name="arch-login-button" ref="button" allowWildcard="true"/>
+  <theme name="arch-login-combobox" ref="combobox" allowWildcard="true"/>
+  <theme name="arch-login-editfield" ref="editfield" allowWildcard="true"/>
+  <theme name="arch-login-label" ref="label" allowWildcard="true">
+    <param name="font"><font>pb-dark</font></param>
+  </theme>
+</themes>

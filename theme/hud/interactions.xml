@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<themes>
+  <images>
+    <!-- Keep logical kit sizes while drawing from the selected Round or Sharp sheet. -->
+    <alias name="hud.dashed.party80" ref="Window-Accent-Edge" sizeOverwriteH="80" sizeOverwriteV="80"/>
+    <alias name="hud.dashed.slot80" ref="Window-Accent-Edge" sizeOverwriteH="80" sizeOverwriteV="80"/>
+    <alias name="ui.shape.r10.edge" ref="Window-Accent-Edge" sizeOverwriteH="21" sizeOverwriteV="21"/>
+    <alias name="ui.shape.r10.edge2" ref="Window-Accent2px-Edge" sizeOverwriteH="21" sizeOverwriteV="21"/>
+    <alias name="ui.shape.r10.fill" ref="Pure-Edge" sizeOverwriteH="21" sizeOverwriteV="21"/>
+    <alias name="ui.shape.r10.left.fill" ref="arch.card.left" sizeOverwriteH="21" sizeOverwriteV="21"/>
+    <alias name="ui.shape.r10.right.fill" ref="arch.card.right" sizeOverwriteH="21" sizeOverwriteV="21"/>
+    <alias name="ui.shape.r14.edge" ref="Window-Accent-Edge" sizeOverwriteH="29" sizeOverwriteV="29"/>
+    <alias name="ui.shape.r14.edge2" ref="Window-Accent2px-Edge" sizeOverwriteH="29" sizeOverwriteV="29"/>
+    <alias name="ui.shape.r14.fill" ref="Pure-Edge" sizeOverwriteH="29" sizeOverwriteV="29"/>
+    <alias name="ui.shape.r16.edge" ref="Window-Accent-Edge" sizeOverwriteH="33" sizeOverwriteV="33"/>
+    <alias name="ui.shape.r16.edge2" ref="Window-Accent2px-Edge" sizeOverwriteH="33" sizeOverwriteV="33"/>
+    <alias name="ui.shape.r16.fill" ref="Pure-Edge" sizeOverwriteH="33" sizeOverwriteV="33"/>
+    <alias name="ui.shape.r2.fill" ref="arch.bar.small" sizeOverwriteH="5" sizeOverwriteV="5"/>
+    <alias name="ui.shape.r3.edge" ref="Window-Accent-Edge" sizeOverwriteH="7" sizeOverwriteV="7"/>
+    <alias name="ui.shape.r3.fill" ref="arch.bar.medium" sizeOverwriteH="7" sizeOverwriteV="7"/>
+    <alias name="ui.shape.r5.edge" ref="Window-Accent-Edge" sizeOverwriteH="11" sizeOverwriteV="11"/>
+    <alias name="ui.shape.r5.edge2" ref="Window-Accent2px-Edge" sizeOverwriteH="11" sizeOverwriteV="11"/>
+    <alias name="ui.shape.r5.fill" ref="Pure-Edge" sizeOverwriteH="11" sizeOverwriteV="11"/>
+    <alias name="ui.shape.r7.fill" ref="Pure-Edge" sizeOverwriteH="15" sizeOverwriteV="15"/>
+    <alias name="ui.shape.r8.edge" ref="Window-Accent-Edge" sizeOverwriteH="17" sizeOverwriteV="17"/>
+    <alias name="ui.shape.r8.edge2" ref="Window-Accent2px-Edge" sizeOverwriteH="17" sizeOverwriteV="17"/>
+    <alias name="ui.shape.r8.fill" ref="Pure-Edge" sizeOverwriteH="17" sizeOverwriteV="17"/>
+    <alias name="ui.shape.r9.edge" ref="Window-Accent-Edge" sizeOverwriteH="19" sizeOverwriteV="19"/>
+    <alias name="ui.shape.r9.fill" ref="Pure-Edge" sizeOverwriteH="19" sizeOverwriteV="19"/>
+  </images>
+  <images>
+    <!-- Kit composites bind images at load time. Rebind affected controls before HUD layouts load. -->
+    <alias name="ui.style.clear" ref="ui.shape.r8.fill" tint="ui.color.hover@0"/>
+    <alias name="ui.style.panel.fill" ref="ui.shape.r14.fill" tint="ui.color.panel@88"/>
+    <alias name="ui.style.panel.edge" ref="ui.shape.r14.edge" tint="ui.color.black@70"/>
+    <composed name="ui.style.panel">
+      <alias ref="ui.style.panel.fill"/>
+      <alias ref="ui.style.panel.edge"/>
+    </composed>
+    <alias name="ui.style.panel.shadow" ref="ui.shape.r14.fill" tint="ui.color.black@35"/>
+    <alias name="ui.style.panel.mobile.fill" ref="ui.shape.r16.fill" tint="ui.color.panel@88"/>
+    <alias name="ui.style.panel.mobile.edge" ref="ui.shape.r16.edge" tint="ui.color.black@70"/>
+    <composed name="ui.style.panel.mobile">
+      <alias ref="ui.style.panel.mobile.fill"/>
+      <alias ref="ui.style.panel.mobile.edge"/>
+    </composed>
+    <alias name="ui.style.popover.fill" ref="ui.shape.r14.fill" tint="ui.color.raised@95"/>
+    <alias name="ui.style.popover.edge" ref="ui.shape.r14.edge" tint="ui.color.black@70"/>
+    <composed name="ui.style.popover">
+      <alias ref="ui.style.popover.fill"/>
+      <alias ref="ui.style.popover.edge"/>
+    </composed>
+    <alias name="ui.style.row.open" ref="ui.shape.r8.fill" tint="ui.color.raised@100"/>
+    <alias name="hud.style.slot.mobile" ref="ui.shape.r10.fill" tint="ui.color.raised@100"/>
+    <alias name="hud.style.slot.mobile.hover" ref="Gradient" sizeOverwriteH="21" sizeOverwriteV="21"/>
+    <alias name="hud.style.slot.mobile.empty.fill" ref="ui.shape.r10.fill" tint="ui.color.deep@100"/>
+    <alias name="hud.style.slot.mobile.empty.dash" ref="hud.dashed.slot80" tint="ui.color.white@35"/>
+    <composed name="hud.style.slot.mobile.empty">
+      <alias ref="hud.style.slot.mobile.empty.fill"/>
+      <alias ref="hud.style.slot.mobile.empty.dash"/>
+    </composed>
+    <alias name="ui.style.bar.track" ref="ui.shape.r2.fill" tint="ui.color.deep@100"/>
+    <alias name="ui.style.bar.hp.high" ref="ui.shape.r2.fill" tint="ui.color.hpHigh@100"/>
+    <alias name="ui.style.bar.hp.mid" ref="ui.shape.r2.fill" tint="ui.color.accent@100"/>
+    <alias name="ui.style.bar.hp.low" ref="ui.shape.r2.fill" tint="ui.color.alert@100"/>
+    <alias name="ui.style.bar.exp" ref="ui.shape.r2.fill" tint="ui.color.exp@100"/>
+    <alias name="hud.style.badge" ref="ui.shape.r7.fill" tint="ui.color.accent@100"/>
+    <alias name="hud.style.badge.mobile" ref="ui.shape.r9.fill" tint="ui.color.accent@100"/>
+    <alias name="ui.style.chip" ref="ui.shape.r7.fill" tint="ui.color.hover@100"/>
+    <alias name="ui.style.key" ref="ui.shape.r5.fill" tint="ui.color.hover@100"/>
+    <alias name="hud.style.tag.fainted" ref="ui.shape.r5.fill" tint="ui.color.panel@100"/>
+    <alias name="hud.style.slot.mobile.pressed" ref="ui.shape.r10.fill" tint="ui.color.pressed@100"/>
+    <alias name="ui.style.ring.flash" ref="ui.shape.r8.edge" tint="ui.color.accent@100"/>
+    <alias name="hud.style.ring.select.mobile" ref="ui.shape.r10.edge" tint="ui.color.accent@100"/>
+    <alias name="ui.style.ring.flash.mobile" ref="ui.shape.r10.edge" tint="ui.color.accent@100"/>
+    <alias name="ui.style.ring.outline" ref="ui.shape.r14.edge2" tint="ui.color.accent@60"/>
+    <alias name="ui.style.ring.outline.mobile" ref="ui.shape.r16.edge2" tint="ui.color.accent@60"/>
+    <alias name="hud.style.bar.trail" ref="ui.shape.r2.fill" tint="ui.color.text@60"/>
+    <alias name="hud.style.bar.heal" ref="ui.shape.r2.fill" tint="ui.color.hpHigh@45"/>
+    <alias name="ui.style.panel.unlocked.edge" ref="ui.shape.r14.edge" tint="ui.color.accent@60"/>
+    <alias name="ui.style.button.fill" ref="ui.shape.r8.fill" tint="ui.color.hover@100"/>
+    <alias name="ui.style.button.hover" ref="Gradient" sizeOverwriteH="17" sizeOverwriteV="17"/>
+    <alias name="ui.style.button.pressed" ref="ui.shape.r8.fill" tint="ui.color.raised@100"/>
+    <select name="ui.style.button" transition="motion.release">
+      <alias ref="ui.style.button.pressed" if="pressed" transition="motion.press"/>
+      <alias ref="ui.style.button.hover" if="hover | keyHighlight"/>
+      <alias ref="ui.style.button.fill"/>
+    </select>
+    <alias name="ui.style.button.ghost.hover" ref="Gradient" sizeOverwriteH="17" sizeOverwriteV="17"/>
+    <select name="ui.style.button.ghost" transition="motion.release">
+      <alias ref="ui.style.button.pressed" if="pressed" transition="motion.press"/>
+      <alias ref="ui.style.button.ghost.hover" if="hover | keyHighlight"/>
+      <alias ref="ui.style.clear"/>
+    </select>
+    <alias name="ui.style.input.fill" ref="ui.shape.r8.fill" tint="ui.color.deep@100"/>
+    <alias name="ui.style.input.edge" ref="ui.shape.r8.edge" tint="ui.color.white@10"/>
+    <alias name="ui.style.input.edge.focus" ref="ui.shape.r8.edge" tint="ui.color.accent@100"/>
+    <composed name="ui.style.input">
+      <alias ref="ui.style.input.fill"/>
+      <alias ref="ui.style.input.edge"/>
+    </composed>
+    <composed name="ui.style.input.focus">
+      <alias ref="ui.style.input.fill"/>
+      <alias ref="ui.style.input.edge.focus"/>
+    </composed>
+    <alias name="ui.style.input.edge.error" ref="ui.shape.r8.edge" tint="ui.color.alert@100"/>
+    <composed name="ui.style.input.error">
+      <alias ref="ui.style.input.fill"/>
+      <alias ref="ui.style.input.edge.error"/>
+    </composed>
+    <select name="ui.style.input.state">
+      <alias ref="ui.style.input.error" if="error"/>
+      <alias ref="ui.style.input.focus" if="keyboardFocus"/>
+      <alias ref="ui.style.input"/>
+    </select>
+    <alias name="ui.style.key.edge" ref="ui.shape.r5.edge" tint="ui.color.white@35"/>
+    <alias name="ui.style.key.edge2" ref="ui.shape.r5.edge2" tint="ui.color.white@35"/>
+    <alias name="hud.style.nameplate" ref="ui.shape.r5.fill" tint="ui.color.deep@60"/>
+    <alias name="ui.style.goal.fill" ref="ui.shape.r14.fill" tint="ui.color.accent@10"/>
+    <alias name="ui.style.goal.edge" ref="ui.shape.r14.edge" tint="ui.color.black@70"/>
+    <composed name="ui.style.goal">
+      <alias ref="ui.style.goal.fill"/>
+      <alias ref="ui.style.goal.edge"/>
+    </composed>
+    <alias name="hud.style.party.mobile.empty.dash" ref="hud.dashed.party80" tint="ui.color.white@35"/>
+    <alias name="hud.style.party.mobile.drop" ref="hud.dashed.party80" tint="ui.color.accent@60"/>
+    <alias name="hud.style.page.mobile" ref="ui.shape.r10.fill" tint="ui.color.hover@100"/>
+    <alias name="hud.style.page.mobile.pressed" ref="ui.shape.r10.fill" tint="ui.color.raised@100"/>
+    <alias name="hud.style.slot.mobile.empty.pressed" ref="ui.shape.r10.fill" tint="ui.color.pressed@100"/>
+    <alias name="ui.style.button.primary.fill" ref="ui.shape.r8.fill" tint="ui.color.accent@100"/>
+    <alias name="ui.style.button.primary.wash" ref="ui.shape.r8.fill" tint="ui.color.white@10"/>
+    <alias name="ui.style.button.primary.shade" ref="ui.shape.r8.fill" tint="ui.color.black@20"/>
+    <composed name="ui.style.button.primary.hover">
+      <alias ref="ui.style.button.primary.fill"/>
+      <alias ref="ui.style.button.primary.wash"/>
+    </composed>
+    <composed name="ui.style.button.primary.pressed">
+      <alias ref="ui.style.button.primary.fill"/>
+      <alias ref="ui.style.button.primary.shade"/>
+    </composed>
+    <select name="ui.style.button.primary" transition="motion.release">
+      <alias ref="ui.style.button.primary.pressed" if="pressed" transition="motion.press"/>
+      <alias ref="ui.style.button.primary.hover" if="hover | keyHighlight"/>
+      <alias ref="ui.style.button.primary.fill"/>
+    </select>
+    <alias name="ui.style.check.box" ref="ui.shape.r5.fill" tint="ui.color.deep@100"/>
+    <alias name="ui.style.check.box.hover" ref="Gradient" sizeOverwriteH="11" sizeOverwriteV="11"/>
+    <alias name="ui.style.check.edge" ref="ui.shape.r5.edge" tint="ui.color.white@50"/>
+    <alias name="ui.style.check.on" ref="ui.shape.r5.fill" tint="ui.color.accent@100"/>
+    <alias name="ui.style.check.wash" ref="ui.shape.r5.fill" tint="ui.color.white@10"/>
+    <alias name="ui.style.check.shade" ref="ui.shape.r5.fill" tint="ui.color.black@20"/>
+    <composed name="ui.style.check.off">
+      <alias ref="ui.style.check.box"/>
+      <alias ref="ui.style.check.edge"/>
+    </composed>
+    <composed name="ui.style.check.off.hover">
+      <alias ref="ui.style.check.box.hover"/>
+      <alias ref="ui.style.check.edge"/>
+    </composed>
+    <composed name="ui.style.check.off.pressed">
+      <alias ref="ui.style.check.box"/>
+      <alias ref="ui.style.check.edge"/>
+      <alias ref="ui.style.check.shade"/>
+    </composed>
+    <composed name="ui.style.check.on.rest">
+      <alias ref="ui.style.check.on"/>
+      <alias ref="ui.style.check.mark"/>
+    </composed>
+    <composed name="ui.style.check.on.hover">
+      <alias ref="ui.style.check.on"/>
+      <alias ref="ui.style.check.wash"/>
+      <alias ref="ui.style.check.mark"/>
+    </composed>
+    <composed name="ui.style.check.on.pressed">
+      <alias ref="ui.style.check.on"/>
+      <alias ref="ui.style.check.shade"/>
+      <alias ref="ui.style.check.mark"/>
+    </composed>
+    <select name="ui.style.check" transition="motion.release">
+      <alias ref="ui.style.check.on.pressed" if="selected + pressed" transition="motion.press"/>
+      <alias ref="ui.style.check.on.hover" if="selected + (hover | keyHighlight)"/>
+      <alias ref="ui.style.check.on.rest" if="selected"/>
+      <alias ref="ui.style.check.off.pressed" if="pressed" transition="motion.press"/>
+      <alias ref="ui.style.check.off.hover" if="hover | keyHighlight"/>
+      <alias ref="ui.style.check.off"/>
+    </select>
+    <alias name="ui.style.switch.track.off" ref="ui.shape.r9.fill" tint="ui.color.hover@100"/>
+    <alias name="ui.style.switch.track.on" ref="ui.shape.r9.fill" tint="ui.color.accent@100"/>
+    <select name="ui.style.switch.track" transition="motion.release">
+      <alias ref="ui.style.switch.track.on" if="selected"/>
+      <alias ref="ui.style.switch.track.off"/>
+    </select>
+    <alias name="ui.style.switch.wash.hover" ref="ui.shape.r9.fill" tint="ui.color.white@10"/>
+    <alias name="ui.style.switch.wash.pressed" ref="ui.shape.r9.fill" tint="ui.color.black@20"/>
+    <select name="ui.style.switch.wash" transition="motion.release">
+      <alias ref="ui.style.switch.wash.pressed" if="pressed" transition="motion.press"/>
+      <alias ref="ui.style.switch.wash.hover" if="hover | keyHighlight"/>
+      <alias ref="ui.style.clear"/>
+    </select>
+    <alias name="ui.style.switch.knob.off" ref="ui.shape.r7.fill" tint="ui.color.dim@100" inset="2,2,2,16"/>
+    <alias name="ui.style.switch.knob.on" ref="ui.shape.r7.fill" tint="ui.color.panel@100" inset="2,16,2,2"/>
+    <select name="ui.style.switch.knob" transition="motion.release">
+      <alias ref="ui.style.switch.knob.on" if="selected"/>
+      <alias ref="ui.style.switch.knob.off"/>
+    </select>
+    <composed name="ui.style.switch">
+      <alias ref="ui.style.switch.track"/>
+      <alias ref="ui.style.switch.wash"/>
+      <alias ref="ui.style.switch.knob"/>
+    </composed>
+    <alias name="ui.style.ring.flash.check" ref="ui.shape.r5.edge" tint="ui.color.accent@100"/>
+    <alias name="ui.style.ring.flash.switch" ref="ui.shape.r9.edge" tint="ui.color.accent@100"/>
+    <alias name="ui.style.ring.focus" ref="ui.shape.r8.edge2" tint="ui.color.accent@100"/>
+    <alias name="ui.style.scrollbar.track" ref="ui.shape.r2.fill" tint="ui.color.deep@100"/>
+    <alias name="ui.style.scrollbar.thumb.rest" ref="ui.shape.r2.fill" tint="ui.color.hover@100"/>
+    <alias name="ui.style.scrollbar.thumb.hover" ref="ui.shape.r2.fill" tint="ui.color.pressed@100"/>
+    <alias name="ui.style.scrollbar.thumb.pressed" ref="ui.shape.r2.fill" tint="ui.color.raised@100"/>
+    <select name="ui.style.scrollbar.thumb" transition="motion.release">
+      <alias ref="ui.style.scrollbar.thumb.pressed" if="pressed" transition="motion.press"/>
+      <alias ref="ui.style.scrollbar.thumb.hover" if="hover"/>
+      <alias ref="ui.style.scrollbar.thumb.rest"/>
+    </select>
+  </images>
+</themes>

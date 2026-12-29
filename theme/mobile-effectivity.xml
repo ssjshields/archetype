@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<themes>
+  <!-- The client resolves localized effectivity textures relative to this file. -->
+  <images file="effectivity_buttons_lang" filter="linear">
+    <composed name="arch.mobile.eff.status">
+      <alias ref="Pure-Edge" tint="#439576"/>
+      <alias ref="Window-Accent-Edge" tint="#90ffffff"/>
+      <area inset="2,6,2,6" xywh="0,0,49,14"/>
+    </composed>
+    <composed name="arch.mobile.eff.immune">
+      <alias ref="Pure-Edge" tint="#646975"/>
+      <alias ref="Window-Accent-Edge" tint="#90ffffff"/>
+      <area inset="2,6,2,6" xywh="0,20,49,14"/>
+    </composed>
+    <composed name="arch.mobile.eff.nve">
+      <alias ref="Pure-Edge" tint="#ce2525"/>
+      <alias ref="Window-Accent-Edge" tint="#90ffffff"/>
+      <area inset="2,6,2,6" xywh="0,40,49,14"/>
+    </composed>
+    <composed name="arch.mobile.eff.e">
+      <alias ref="Pure-Edge" tint="#d5dadd"/>
+      <alias ref="Window-Accent-Edge" tint="#90ffffff"/>
+      <area inset="2,6,2,6" xywh="0,60,49,14" tint="#243139"/>
+    </composed>
+    <composed name="arch.mobile.eff.se">
+      <alias ref="Pure-Edge" tint="#df7800"/>
+      <alias ref="Window-Accent-Edge" tint="#90ffffff"/>
+      <area inset="2,6,2,6" xywh="0,80,49,14"/>
+    </composed>
+    <alias name="arch.mobile.eff.left.status" ref="arch.mobile.eff.status" inset="5,5,5,108"/>
+    <alias name="arch.mobile.eff.left.immune" ref="arch.mobile.eff.immune" inset="5,5,5,108"/>
+    <alias name="arch.mobile.eff.left.nve" ref="arch.mobile.eff.nve" inset="5,5,5,108"/>
+    <alias name="arch.mobile.eff.left.e" ref="arch.mobile.eff.e" inset="5,5,5,108"/>
+    <alias name="arch.mobile.eff.left.se" ref="arch.mobile.eff.se" inset="5,5,5,108"/>
+    <alias name="arch.mobile.eff.right.status" ref="arch.mobile.eff.status" inset="5,108,5,5"/>
+    <alias name="arch.mobile.eff.right.immune" ref="arch.mobile.eff.immune" inset="5,108,5,5"/>
+    <alias name="arch.mobile.eff.right.nve" ref="arch.mobile.eff.nve" inset="5,108,5,5"/>
+    <alias name="arch.mobile.eff.right.e" ref="arch.mobile.eff.e" inset="5,108,5,5"/>
+    <alias name="arch.mobile.eff.right.se" ref="arch.mobile.eff.se" inset="5,108,5,5"/>
+  </images>
+</themes>

@@ -58,6 +58,9 @@
     <param name="border"><border>5</border></param>
   </theme>
   <theme name="hud-dock-slot" ref="hud-dock-slot" overwrite="true">
+    <theme name="count" ref="count">
+      <param name="font"><font>hud.font.micro9-dock-badge</font></param>
+    </theme>
     <param name="background"><image>arch.dock.slot</image></param>
     <param name="litImage"><image>arch.lit</image></param>
     <param name="minWidth"><int>34</int></param>

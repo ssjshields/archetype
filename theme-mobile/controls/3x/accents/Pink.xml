@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<themes>
+  <images file="Pink.png" filter="linear">
+    <area name="ctl-a" xywh="1374,690,312,318" />
+    <area name="ctl-a-pressed" xywh="1692,690,312,318" />
+    <area name="ctl-b" xywh="1374,1014,288,294" />
+    <area name="ctl-b-pressed" xywh="1668,1014,288,294" />
+    <area name="ctl-dpad" xywh="6,6,678,678" />
+    <area name="ctl-dpad-down" xywh="690,6,678,678" />
+    <area name="ctl-dpad-left" xywh="1374,6,678,678" />
+    <area name="ctl-dpad-right" xywh="6,690,678,678" />
+    <area name="ctl-dpad-up" xywh="690,690,678,678" />
+  </images>
+</themes>

@@ -1,5 +1,3422 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <themes>
-	<!-- Mobile-only overrides. Loaded last by theme-mobile/theme.xml, so anything here wins on mobile only. -->
-	<!-- Desktop is not affected by this file. -->
+  <images>
+    <select name="arch.mobile.slot">
+      <alias ref="Party-Frame-Box-Disabled" inset="1,0,-3,0" if="empty | hole" />
+      <alias ref="arch.lit" if="hovered | lifted | armed | pressHeld | held | dropOk" />
+      <alias ref="ui-button.default" />
+    </select>
+    <composed name="arch.mobile.party">
+      <alias ref="hud-party-slot.lift-shadow" />
+      <alias ref="arch.mobile.slot" />
+    </composed>
+    <composed name="arch.mobile.quickslot">
+      <alias ref="arch.mobile.slot" />
+      <alias ref="arch.line" if="inUse" />
+      <alias ref="hud-phone-hotbar-slot.cursor" />
+      <alias ref="hud-phone-hotbar-slot.flash" />
+    </composed>
+    <composed name="arch.mobile.info">
+      <alias ref="alert-background-fade" inset="-6,-12,-6,-42"/>
+      <alias ref="arch.left" inset="-6,-12,-6,0"/>
+    </composed>
+    <composed name="arch.mobile.rail">
+      <alias ref="Sub-Color-Pure-Edge"/>
+      <alias ref="arch.left"/>
+      <alias ref="arch.right"/>
+    </composed>
+    <composed name="arch.mobile.side">
+      <alias ref="Sub-Color-Pure-Edge"/>
+      <alias ref="arch.right"/>
+    </composed>
+    <select name="arch.mobile.hp">
+      <alias ref="Pure-Edge" tint="hp-low-color" if="low"/>
+      <alias ref="Pure-Edge" tint="hp-mid-color" if="mid"/>
+      <alias ref="Pure-Edge" tint="hp-high-color"/>
+    </select>
+    <!-- Keep a continuous accent behind the inset face at fractional HUD scales. -->
+    <composed name="arch.mobile.battle.frame">
+      <alias ref="Pure-Edge" tint="main-color"/>
+      <select inset="2">
+        <alias ref="Sub-Color-Pure-Edge" if="disabled"/>
+        <alias ref="Gradient" if="targeted | selected | keyboardFocus | keyHighlight | hover | hovered | pressed | armed | held | open"/>
+        <alias ref="Button-Color-Pure-Edge"/>
+      </select>
+    </composed>
+    <alias name="arch.mobile.command" ref="arch.mobile.battle.frame" inset="4"/>
+  </images>
+  <theme name="logingui" ref="logingui" overwrite="true">
+    <param name="background">
+      <image>login-background-animation</image>
+    </param>
+    <theme name="login-window" ref="new-base-frame" overwrite="true" allowWildcard="true">
+      <param name="background"><image>Login-Window</image></param>
+      <param name="minWidth"><int>355</int></param>
+      <param name="minHeight"><int>154</int></param>
+      <param name="maxWidth"><int>355</int></param>
+      <param name="maxHeight"><int>154</int></param>
+      <param name="border"><border>0,0</border></param>
+      <theme name="dialoglayout" ref="dialoglayout">
+        <param name="defaultGap"><dimension>5,5</dimension></param>
+        <param name="border"><border>43,15,14,14</border></param>
+        <theme name="label" ref="arch-login-label">
+          <param name="border"><border>0,7,0,0</border></param>
+        </theme>
+        <theme name="combobox" ref="arch-login-combobox" allowWildcard="true">
+          <theme name="display" ref="display">
+            <param name="border"><border>5,17,5,0</border></param>
+          </theme>
+        </theme>
+        <theme name="editfield" ref="arch-login-editfield" allowWildcard="true">
+          <theme name="renderer" ref="renderer">
+            <param name="textAlignment"><enum type="alignment">center</enum></param>
+            <param name="border"><border>0,0,2,2</border></param>
+          </theme>
+        </theme>
+        <theme name="button" ref="arch-login-button">
+          <param name="minWidth"><int>100</int></param>
+        </theme>
+      </theme>
+    </theme>
+    <theme name="serverselect-window" ref="new-base-frame" overwrite="true" allowWildcard="true">
+      <param name="background"><image>Login-Server-Window</image></param>
+      <param name="border"><border>0,0</border></param>
+      <param name="minWidth"><int>355</int></param>
+      <param name="minHeight"><int>154</int></param>
+      <param name="maxWidth"><int>355</int></param>
+      <param name="maxHeight"><int>154</int></param>
+      <theme name="dialoglayout" ref="dialoglayout">
+        <param name="border"><border>37,0,0,0</border></param>
+        <param name="defaultGap"><dimension>0,21</dimension></param>
+        <theme name="label" ref="arch-login-label">
+          <param name="textAlignment"><enum type="alignment">CENTER</enum></param>
+          <param name="minWidth"><int>100</int></param>
+          <param name="maxWidth"><int>100</int></param>
+          <param name="minHeight"><int>36</int></param>
+        </theme>
+        <theme name="button" ref="arch-login-button">
+          <param name="font"><font>alphabeta-highlight-button</font></param>
+          <param name="border"><border>7,0</border></param>
+          <param name="minWidth"><int>100</int></param>
+          <param name="overlay"><image>Login-Server-Overlay</image></param>
+          <param name="maxHeight"><int>29</int></param>
+        </theme>
+      </theme>
+    </theme>
+  </theme>
+  <theme name="changelog-frame" ref="changelog-frame" overwrite="true">
+    <param name="titleAreaBottom"><int>26</int></param>
+    <theme name="title" ref="arch-login-label" overwrite="true">
+      <param name="font"><font>title-font</font></param>
+      <param name="textAlignment"><enum type="alignment">left</enum></param>
+      <param name="border"><border>0,17,0,5</border></param>
+    </theme>
+    <theme name="button" ref="arch-login-label" overwrite="true">
+      <param name="background"><image>ui-button.background</image></param>
+      <param name="border"><border>5</border></param>
+      <param name="font"><font>alphabeta-highlight-button</font></param>
+      <param name="minWidth"><int>250</int></param>
+      <param name="maxWidth"><int>250</int></param>
+      <param name="minHeight"><int>32</int></param>
+    </theme>
+  </theme>
+  <theme name="characterselectgui" ref="logingui" overwrite="true">
+    <param name="background">
+      <image>login-background-animation</image>
+    </param>
+    <param name="textAlignment">
+      <enum type="alignment">RIGHT</enum>
+    </param>
+    <theme name="login-panel" ref="new-base-frame" overwrite="true" allowWildcard="true">
+      <param name="background">
+        <image>arch.login.characters</image>
+      </param>
+      <param name="defaultGap">
+        <dimension>5,5</dimension>
+      </param>
+      <param name="smallGap">
+        <dimension>8,8</dimension>
+      </param>
+      <param name="mediumGap">
+        <dimension>10,10</dimension>
+      </param>
+      <param name="largeGap">
+        <dimension>15,15</dimension>
+      </param>
+      <param name="namedGaps">
+        <map />
+      </param>
+      <param name="border">
+        <border>40,10,10,10</border>
+      </param>
+      <theme name="container" ref="-dialog" allowWildcard="true">
+        <param name="border">
+          <border>7,7</border>
+        </param>
+        <param name="background">
+          <image>none</image>
+        </param>
+        <theme name="character-select-button" ref="-defaults" allowWildcard="true">
+          <param name="background">
+            <image>ui-inputbox.background</image>
+          </param>
+          <param name="font">
+            <font>alphabeta</font>
+          </param>
+          <param name="border">
+            <border>7,7</border>
+          </param>
+          <param name="minWidth">
+            <int>400</int>
+          </param>
+          <param name="minHeight">
+            <int>240</int>
+          </param>
+          <param name="textAlignment">
+            <enum type="alignment">BOTTOM</enum>
+          </param>
+          <theme name="dialoglayout" ref="-dialog" allowWildcard="true">
+            <theme name="label" ref="arch-login-label" allowWildcard="true">
+              <param name="font">
+                <font>pb-dark</font>
+              </param>
+            </theme>
+            <theme name="spritelabel" ref="-defaults" allowWildcard="true">
+              <param name="font">
+                <font>alphabeta</font>
+              </param>
+            </theme>
+          </theme>
+        </theme>
+        <theme name="button" ref="arch-login-button" allowWildcard="true">
+          <param name="font">
+            <font>alphabeta-highlight-button</font>
+          </param>
+          <param name="minHeight">
+            <int>32</int>
+          </param>
+          <param name="border">
+            <border>7,7</border>
+          </param>
+        </theme>
+      </theme>
+      <theme name="label" ref="arch-login-label" allowWildcard="true">
+        <param name="textAlignment">
+          <enum type="alignment">CENTER</enum>
+        </param>
+      </theme>
+    </theme>
+  </theme>
+  <theme name="queuegui" ref="queuegui" overwrite="true">
+    <param name="background">
+      <image>login-background-animation</image>
+    </param>
+  </theme>
+  <images>
+    <alias name="arch.mobile.drawer-external" ref="ui.icon.external.14" tint="ui.color.text@100" sizeOverwriteH="14" sizeOverwriteV="14"/>
+    <alias name="arch.mobile.drawer-divider" ref="arch.rule.horizontal.thick" inset="3,8,3,8"/>
+  </images>
+  <theme name="hud-drawer-external" ref="hud-drawer-external" overwrite="true">
+    <param name="image"><image>arch.mobile.drawer-external</image></param>
+  </theme>
+  <theme name="hud-drawer-divider" ref="hud-drawer-divider" overwrite="true">
+    <param name="background"><image>arch.mobile.drawer-divider</image></param>
+  </theme>
+  <theme name="hud-drawer-open" ref="hud-drawer-open" overwrite="true">
+    <param name="background"><image>arch.mobile.button</image></param>
+  </theme>
+  <!-- Use the centered 40px Archetype close artwork for both mobile headers. -->
+  <images>
+    <alias name="arch.mobile.close-glyph" ref="arch.header.x" sizeOverwriteH="32" sizeOverwriteV="32" tint="icon-color"/>
+  </images>
+  <theme name="hud-drawer-close" ref="hud-drawer-close" overwrite="true">
+    <param name="image"><image>arch.mobile.close-glyph</image></param>
+  </theme>
+  <theme name="hud-drawer-button" ref="hud-drawer-button" overwrite="true" allowWildcard="true">
+    <param name="background"><image>arch.mobile.button</image></param>
+  </theme>
+  <images>
+    <!-- Match the login gradient, leaving 16 + 64 + 16 for the touch header. -->
+    <composed name="arch.mobile.drawer">
+      <alias ref="Sub-Color-Pure-Edge"/>
+      <grid weightsX="1" weightsY="0,1">
+        <composed sizeOverwriteV="96">
+          <alias ref="alert-background-fade"/>
+        </composed>
+        <alias ref="none"/>
+      </grid>
+      <alias ref="arch.left"/>
+    </composed>
+    <grid name="arch.mobile.drawer-icon" weightsX="0,1" weightsY="1">
+      <composed sizeOverwriteH="64" sizeOverwriteV="64">
+        <alias ref="Sub-Color-Pure-Edge"/>
+        <alias ref="Window-Accent-Edge" tint="button-color"/>
+        <alias ref="ui.icon.menu.24" tint="icon-color" center="true" sizeOverwriteH="24" sizeOverwriteV="24"/>
+      </composed>
+      <alias ref="none"/>
+    </grid>
+  </images>
+  <theme name="hud-drawer-place-name" ref="hud-drawer-place-name" overwrite="true">
+    <param name="font"><font>hud.font.display20s-outline</font></param>
+  </theme>
+  <theme name="hud-drawer-place-tag" ref="hud-drawer-place-tag" overwrite="true">
+    <param name="font"><font>ui.font.caps12</font></param>
+  </theme>
+  <theme name="hud-drawer-place-clock" ref="hud-drawer-place-clock" overwrite="true">
+    <param name="font"><font>hud.font.title16s-outline</font></param>
+  </theme>
+  <theme name="hud-drawer-place-info" ref="hud-drawer-place-info" overwrite="true">
+    <param name="font"><font>hud.font.title16s-outline-world-text</font></param>
+  </theme>
+  <theme name="hud-drawer-title" ref="hud-drawer-title" overwrite="true">
+    <param name="font"><font>arch-drawer-title</font></param>
+    <param name="background"><image>arch.mobile.drawer-icon</image></param>
+    <param name="minHeight"><int>64</int></param>
+    <param name="border"><border>0,78,0,0</border></param>
+  </theme>
+  <!-- Logout uses the shared mobile confirmation card. Keep danger actions red. -->
+  <theme name="hud-confirm-panel" ref="hud-confirm-panel" overwrite="true">
+    <param name="background"><image>arch.mobile.panel</image></param>
+  </theme>
+  <theme name="hud-confirm-body-large" ref="hud-confirm-body-large" overwrite="true">
+    <param name="width"><int>440</int></param>
+    <param name="buttonHeight"><int>52</int></param>
+    <param name="buttonGap"><int>12</int></param>
+  </theme>
+  <theme name="hud-confirm-tile" ref="hud-confirm-tile" overwrite="true">
+    <param name="background"><image>ui-button.default</image></param>
+  </theme>
+  <theme name="hud-confirm-no-large" ref="hud-confirm-no-large" overwrite="true">
+    <param name="background"><image>arch.mobile.button</image></param>
+    <param name="border"><border>0,6</border></param>
+    <theme name="text" ref="text">
+      <param name="font"><font>arch-drawer-title</font></param>
+      <param name="textAlignment"><enum type="alignment">CENTER</enum></param>
+    </theme>
+  </theme>
+  <theme name="hud-confirm-yes-large" ref="hud-confirm-yes-large" overwrite="true">
+    <param name="background"><image>arch.lit</image></param>
+    <param name="border"><border>0,6</border></param>
+    <theme name="text" ref="text">
+      <param name="font"><font>arch-drawer-title</font></param>
+      <param name="textAlignment"><enum type="alignment">CENTER</enum></param>
+    </theme>
+  </theme>
+  <theme name="hud-confirm-yes-danger-large" ref="hud-confirm-yes-danger-large" overwrite="true">
+    <param name="background"><image>hud-confirm-yes-danger.background</image></param>
+    <param name="border"><border>0,6</border></param>
+    <theme name="text" ref="text">
+      <param name="font"><font>arch-drawer-title</font></param>
+      <param name="textAlignment"><enum type="alignment">CENTER</enum></param>
+    </theme>
+  </theme>
+  <theme name="hud-drawer-panel" ref="hud-drawer-panel" overwrite="true">
+    <!-- 80px controls + 26px gap leaves 10px below the 96px header. -->
+    <param name="headerGap"><int>26</int></param>
+    <param name="background"><image>arch.mobile.drawer</image></param>
+  </theme>
+  <theme name="hud-top-bar-sheet" ref="hud-top-bar-sheet" overwrite="true">
+    <param name="background">
+      <image>arch.mobile.panel</image>
+    </param>
+  </theme>
+  <theme name="hud-quick-panel" ref="hud-quick-panel" overwrite="true">
+    <param name="background">
+      <image>arch.mobile.panel</image>
+    </param>
+  </theme>
+  <!-- The Android chat toolbar and composer use top-level widget themes. -->
+  <images>
+    <grid name="arch.mobile.chat.frame" weightsX="1" weightsY="0,1,0">
+      <alias ref="arch.chat.header" sizeOverwriteV="60"/>
+      <alias ref="Sub-Color-Pure"/>
+      <alias ref="Button-Color-Pure" sizeOverwriteV="62"/>
+    </grid>
+    <composed name="arch.mobile.chat.tab" inset="4,2,4,2">
+      <alias ref="chat-tab.background"/>
+      <alias ref="arch.line" if="selected | active | keyboardFocus | pressed"/>
+    </composed>
+    <alias name="arch.mobile.chat.tool" ref="arch.mobile.button" inset="5"/>
+    <composed name="arch.mobile.chat.settings">
+      <alias ref="arch.mobile.chat.tool"/>
+      <alias ref="ui.icon.settings.24" tint="icon-color" inset="18"/>
+    </composed>
+    <composed name="arch.mobile.chat.sound">
+      <alias ref="arch.mobile.chat.tool"/>
+      <alias ref="ui.icon.sound.24" tint="icon-color" inset="18"/>
+    </composed>
+    <composed name="arch.mobile.chat.close" sizeOverwriteH="60" sizeOverwriteV="60">
+      <alias ref="arch.mobile.chat.tool"/>
+      <alias ref="arch.header.x" tint="icon-color" inset="16"/>
+    </composed>
+    <composed name="arch.mobile.chat.field">
+      <alias ref="arch.key" inset="2"/>
+      <alias ref="arch.line" inset="2" if="keyboardFocus"/>
+    </composed>
+  </images>
+  <theme name="chatframe" ref="chatframe" overwrite="true">
+    <param name="background"><image>arch.mobile.chat.frame</image></param>
+    <param name="border"><border>3,6,4,6</border></param>
+    <theme name="content" ref="content">
+      <theme name="scrollpane" ref="scrollpane">
+        <param name="border"><border>5,6,5,6</border></param>
+        <theme name="vscrollbar" ref="arch-chat-scrollbar" overwrite="true">
+          <param name="minWidth"><int>12</int></param>
+        </theme>
+        <theme name="textarea" ref="textarea">
+          <param name="fonts"><map>
+            <param name="default"><font>arch-chatfont</font></param>
+            <param name="color0"><font>arch-chatfont-green</font></param>
+            <param name="color1"><font>arch-chatfont</font></param>
+            <param name="color2"><font>arch-chatfont</font></param>
+            <param name="link"><font>arch-chatfont-blue</font></param>
+            <param name="normal"><font>arch-chatfont</font></param>
+            <param name="shout"><font>arch-chatfont-orange</font></param>
+            <param name="whisper"><font>arch-chatfont-lightgreen</font></param>
+            <param name="trade"><font>arch-chatfont-purple</font></param>
+            <param name="global"><font>arch-chatfont-teal</font></param>
+            <param name="channel"><font>arch-chatfont-yellow</font></param>
+            <param name="team"><font>arch-chatfont-brown</font></param>
+            <param name="system"><font>arch-chatfont-blue</font></param>
+            <param name="battle"><font>arch-chatfont-battle</font></param>
+            <param name="highlight"><font>arch-chatfont-highlight</font></param>
+          </map></param>
+        </theme>
+      </theme>
+    </theme>
+  </theme>
+  <theme name="chatframe-locked" ref="chatframe-locked" overwrite="true">
+    <param name="background"><image>arch.mobile.chat.frame</image></param>
+    <param name="border"><border>3,6,4,6</border></param>
+    <theme name="content" ref="content">
+      <theme name="scrollpane" ref="scrollpane">
+        <param name="border"><border>5,6,5,6</border></param>
+        <theme name="vscrollbar" ref="arch-chat-scrollbar" overwrite="true">
+          <param name="minWidth"><int>12</int></param>
+        </theme>
+        <theme name="textarea" ref="textarea">
+          <param name="fonts"><map>
+            <param name="default"><font>arch-chatfont</font></param>
+            <param name="color0"><font>arch-chatfont-green</font></param>
+            <param name="color1"><font>arch-chatfont</font></param>
+            <param name="color2"><font>arch-chatfont</font></param>
+            <param name="link"><font>arch-chatfont-blue</font></param>
+            <param name="normal"><font>arch-chatfont</font></param>
+            <param name="shout"><font>arch-chatfont-orange</font></param>
+            <param name="whisper"><font>arch-chatfont-lightgreen</font></param>
+            <param name="trade"><font>arch-chatfont-purple</font></param>
+            <param name="global"><font>arch-chatfont-teal</font></param>
+            <param name="channel"><font>arch-chatfont-yellow</font></param>
+            <param name="team"><font>arch-chatfont-brown</font></param>
+            <param name="system"><font>arch-chatfont-blue</font></param>
+            <param name="battle"><font>arch-chatfont-battle</font></param>
+            <param name="highlight"><font>arch-chatfont-highlight</font></param>
+          </map></param>
+        </theme>
+      </theme>
+    </theme>
+  </theme>
+  <theme name="top" ref="top" overwrite="true">
+    <param name="background"><image>none</image></param>
+    <param name="border"><border>0</border></param>
+    <theme name="spritetogglebutton" ref="spritetogglebutton" allowWildcard="true">
+      <param name="background"><image>arch.mobile.chat.tool</image></param>
+    </theme>
+    <theme name="hideButton" ref="hideButton" allowWildcard="true">
+      <param name="background"><image>arch.mobile.chat.close</image></param>
+      <param name="minWidth"><int>60</int></param>
+      <param name="minHeight"><int>60</int></param>
+    </theme>
+  </theme>
+  <theme name="togglebutton-normal" ref="togglebutton-normal" overwrite="true" allowWildcard="true">
+    <param name="background"><image>arch.mobile.chat.tab</image></param>
+    <param name="font"><font>arch-chat-tab</font></param>
+    <param name="border"><border>8,14,8,14</border></param>
+    <param name="minHeight"><int>56</int></param>
+    <param name="minWidth"><int>170</int></param>
+  </theme>
+  <theme name="togglebutton-settings" ref="togglebutton-settings" overwrite="true" allowWildcard="true">
+    <param name="background"><image>arch.mobile.chat.settings</image></param>
+    <param name="fadeColorInactive"><color>#FFFFFFFF</color></param>
+  </theme>
+  <theme name="togglebutton-notification" ref="togglebutton-notification" overwrite="true" allowWildcard="true">
+    <param name="background"><image>arch.mobile.chat.sound</image></param>
+    <param name="fadeColorInactive"><color>#FFFFFFFF</color></param>
+  </theme>
+  <theme name="bottom" ref="bottom" overwrite="true">
+    <param name="background"><image>none</image></param>
+    <param name="border"><border>4</border></param>
+    <theme name="button" ref="button" allowWildcard="true">
+      <param name="background"><image>arch.mobile.button</image></param>
+      <param name="font"><font>arch-chat-tab</font></param>
+      <param name="minHeight"><int>50</int></param>
+      <param name="minWidth"><int>110</int></param>
+      <param name="border"><border>4,10,4,10</border></param>
+    </theme>
+    <theme name="button-link" ref="button-link" allowWildcard="true">
+      <param name="background"><image>arch.mobile.button</image></param>
+      <param name="font"><font>arch-chat-tab</font></param>
+      <param name="minHeight"><int>50</int></param>
+      <param name="minWidth"><int>90</int></param>
+      <param name="border"><border>4,10,4,10</border></param>
+    </theme>
+    <theme name="chat-type-button" ref="chat-type-button" allowWildcard="true">
+      <param name="background"><image>arch.mobile.button</image></param>
+      <param name="font"><font>arch-chat-tab</font></param>
+      <param name="minHeight"><int>50</int></param>
+      <param name="minWidth"><int>130</int></param>
+      <param name="border"><border>4,10,4,10</border></param>
+    </theme>
+    <theme name="editfield" ref="editfield">
+      <param name="background"><image>arch.mobile.chat.field</image></param>
+      <param name="border"><border>5,12,5,12</border></param>
+      <theme name="renderer" ref="renderer">
+        <param name="font"><font>arch-mobile-tip</font></param>
+      </theme>
+    </theme>
+  </theme>
+  <theme name="hud-party-slot" ref="hud-party-slot" overwrite="true">
+    <param name="background">
+      <image>arch.mobile.party</image>
+    </param>
+    <theme name="hp" ref="hp">
+      <theme name="bar" ref="bar">
+        <param name="fillImage"><image>arch.mobile.hp</image></param>
+      </theme>
+    </theme>
+  </theme>
+  <theme name="hud-phone-hotbar-slot" ref="hud-phone-hotbar-slot" overwrite="true">
+    <param name="background">
+      <image>arch.mobile.quickslot</image>
+    </param>
+  </theme>
+  <theme name="hud-phone-hotbar-button" ref="hud-phone-hotbar-button" overwrite="true">
+    <param name="background">
+      <image>arch.mobile.button</image>
+    </param>
+  </theme>
+  <theme name="hud-phone-hotbar-button-page" ref="hud-phone-hotbar-button-page" overwrite="true">
+    <param name="background">
+      <image>arch.mobile.button</image>
+    </param>
+  </theme>
+  <theme name="hud-phone-hotbar-button-swap" ref="hud-phone-hotbar-button-swap" overwrite="true">
+    <param name="background">
+      <image>arch.mobile.button</image>
+    </param>
+  </theme>
+  <theme name="hud-quick-tile" ref="hud-quick-tile" overwrite="true">
+    <param name="background">
+      <image>arch.mobile.button</image>
+    </param>
+    <theme name="text" ref="text"><param name="font"><font>pb-dark</font></param></theme>
+  </theme>
+  <theme name="hud-quick-settings" ref="hud-quick-settings" overwrite="true">
+    <param name="background">
+      <image>arch.mobile.button</image>
+    </param>
+  </theme>
+  <theme name="hud-quick-full-menu" ref="hud-quick-full-menu" overwrite="true">
+    <param name="background">
+      <image>arch.mobile.button</image>
+    </param>
+  </theme>
+  <theme name="hud-quick-row" ref="hud-quick-row" overwrite="true">
+    <param name="background">
+      <image>arch.mobile.button</image>
+    </param>
+  </theme>
+  <theme name="hud-quick-row-back" ref="hud-quick-row-back" overwrite="true">
+    <param name="background">
+      <image>arch.mobile.button</image>
+    </param>
+  </theme>
+  <theme name="hud-quick-row-member" ref="hud-quick-row-member" overwrite="true">
+    <param name="background">
+      <image>arch.mobile.button</image>
+    </param>
+  </theme>
+  <theme name="hud-drawer-row" ref="hud-drawer-row" overwrite="true">
+    <param name="background">
+      <image>arch.mobile.button</image>
+    </param>
+    <theme name="text" ref="text">
+      <param name="font"><font>alphabeta-highlight-button</font></param>
+    </theme>
+  </theme>
+  <theme name="hud-drawer-row-quiet" ref="hud-drawer-row-quiet" overwrite="true">
+    <param name="background">
+      <image>arch.mobile.button</image>
+    </param>
+    <theme name="text" ref="text">
+      <param name="font"><font>alphabeta-highlight-button</font></param>
+    </theme>
+  </theme>
+  <theme name="hud-drawer-row-danger" ref="hud-drawer-row-danger" overwrite="true">
+    <param name="background">
+      <image>arch.mobile.button</image>
+    </param>
+    <theme name="text" ref="text">
+      <param name="font"><font>alphabeta-highlight-button</font></param>
+    </theme>
+  </theme>
+  <theme name="hud-drawer-row-wide" ref="hud-drawer-row-wide" overwrite="true">
+    <param name="background">
+      <image>arch.mobile.button</image>
+    </param>
+    <theme name="text" ref="text">
+      <param name="font"><font>alphabeta-highlight-button</font></param>
+    </theme>
+  </theme>
+  <theme name="hud-drawer-row-wide-quiet" ref="hud-drawer-row-wide-quiet" overwrite="true">
+    <param name="background">
+      <image>arch.mobile.button</image>
+    </param>
+    <theme name="text" ref="text">
+      <param name="font"><font>alphabeta-highlight-button</font></param>
+    </theme>
+  </theme>
+  <theme name="hud-drawer-row-wide-danger" ref="hud-drawer-row-wide-danger" overwrite="true">
+    <param name="background">
+      <image>arch.mobile.button</image>
+    </param>
+    <theme name="text" ref="text">
+      <param name="font"><font>alphabeta-highlight-button</font></param>
+    </theme>
+  </theme>
+  <theme name="hud-top-bar-cell" ref="hud-top-bar-cell" overwrite="true">
+    <param name="background">
+      <image>arch.mobile.button</image>
+    </param>
+  </theme>
+  <theme name="hud-top-bar-cell-egg" ref="hud-top-bar-cell-egg" overwrite="true">
+    <param name="background">
+      <image>arch.mobile.button</image>
+    </param>
+    <theme name="text" ref="text"><param name="font"><font>pb-dark</font></param></theme>
+  </theme>
+  <images>
+    <alias name="arch.hud.chat.white" ref="ui.icon.chat.24" tint="#FFFFFFFF"/>
+    <alias name="arch.hud.encounter.white" ref="ui.icon.encounter.24" tint="#FFFFFFFF"/>
+    <select name="arch.hud.charge">
+      <alias ref="white.background" tint="ui.color.hpHigh@100" if="charging"/>
+      <alias ref="white.background" tint="ui.color.alert@100" if="low"/>
+      <alias ref="white.background" tint="ui.color.text@100"/>
+    </select>
+  </images>
+  <theme name="hud-top-bar-cell-encounter" ref="hud-top-bar-cell-encounter" overwrite="true">
+    <param name="background">
+      <image>arch.mobile.button</image>
+    </param>
+    <theme name="number" ref="number"><param name="font"><font>pb-dark</font></param></theme>
+    <theme name="icon" ref="icon">
+      <param name="image"><image>arch.hud.encounter.white</image></param>
+    </theme>
+  </theme>
+  <theme name="hud-top-bar-cell-chat" ref="hud-top-bar-cell-chat" overwrite="true">
+    <param name="background">
+      <image>arch.mobile.button</image>
+    </param>
+    <theme name="icon" ref="icon">
+      <param name="image"><image>arch.hud.chat.white</image></param>
+    </theme>
+  </theme>
+  <theme name="hud-top-bar-cell-grid" ref="hud-top-bar-cell-grid" overwrite="true">
+    <param name="background">
+      <image>arch.mobile.button</image>
+    </param>
+  </theme>
+  <theme name="hud-top-bar-cell-staff" ref="hud-top-bar-cell-staff" overwrite="true">
+    <param name="background">
+      <image>arch.mobile.button</image>
+    </param>
+  </theme>
+  <theme name="hud-top-bar-cell-battery" ref="hud-top-bar-cell-battery" overwrite="true">
+    <param name="background">
+      <image>arch.mobile.button</image>
+    </param>
+    <theme name="text" ref="text"><param name="font"><font>pb-dark</font></param></theme>
+    <theme name="level" ref="level">
+      <param name="fillImage"><image>arch.hud.charge</image></param>
+      <param name="border"><border>9,4,9,8</border></param>
+    </theme>
+  </theme>
+  <theme name="hud-top-bar-cell-chip" ref="hud-top-bar-cell-chip" overwrite="true">
+    <param name="background">
+      <image>arch.mobile.button</image>
+    </param>
+  </theme>
+  <!-- Android reserves 60px for the header controls. -->
+  <images>
+    <composed name="arch.management.frame">
+      <alias ref="Window-Main-Background" inset="-2"/>
+      <alias ref="Sub-Color-Pure-Edge" inset="64,2,2,2"/>
+    </composed>
+    <composed name="arch.mods.panel">
+      <alias ref="arch.management.frame"/>
+      <grid weightsX="0,1" weightsY="0,1" inset="8,15,0,0">
+        <composed sizeOverwriteH="48" sizeOverwriteV="48">
+          <alias ref="Sub-Color-Pure-Edge"/>
+          <alias ref="ui.icon.mods.24" tint="icon-color" inset="13,11,11,13"/>
+        </composed>
+        <alias ref="none"/>
+        <alias ref="none"/>
+        <alias ref="none"/>
+      </grid>
+    </composed>
+    <composed name="arch.client.title">
+      <grid weightsX="0,1" weightsY="0,1" inset="8,15,0,0">
+        <composed sizeOverwriteH="48" sizeOverwriteV="48">
+          <alias ref="Sub-Color-Pure-Edge"/>
+          <alias ref="ui.icon.client.24" tint="icon-color" inset="12"/>
+        </composed>
+        <alias ref="none"/>
+        <alias ref="none"/>
+        <alias ref="none"/>
+      </grid>
+    </composed>
+    <composed name="arch.settings.panel">
+      <alias ref="arch.management.frame"/>
+      <grid weightsX="0,1" weightsY="0,1" inset="8,68,0,0">
+        <composed sizeOverwriteH="48" sizeOverwriteV="48">
+          <alias ref="Sub-Color-Pure-Edge"/>
+          <alias ref="ui.icon.settings.24" tint="icon-color" inset="12"/>
+        </composed>
+        <alias ref="none"/>
+        <alias ref="none"/>
+        <alias ref="none"/>
+      </grid>
+    </composed>
+    <composed name="arch.client.settings">
+      <alias ref="arch.mobile.button" inset="6,6,2,6"/>
+      <alias ref="ui.icon.settings.24" tint="icon-color" inset="20,18,16,18"/>
+    </composed>
+    <composed name="arch.mods.save">
+      <alias ref="arch.mobile.button" inset="6,6,2,6"/>
+      <alias ref="mobile.icons.save" inset="12,10,12,14" tint="icon-color"/>
+    </composed>
+    <composed name="arch.mods.close">
+      <alias ref="arch.mobile.button" inset="6,6,2,6"/>
+      <alias ref="arch.mobile.close-glyph" inset="16,14,12,14"/>
+    </composed>
+  </images>
+  <theme name="mods-panel" ref="mods-panel" overwrite="true">
+    <param name="background"><image>arch.mods.panel</image></param>
+    <param name="titleAreaTop"><int>0</int></param>
+    <param name="titleAreaLeft"><int>76</int></param>
+    <param name="titleAreaBottom"><int>64</int></param>
+    <theme name="title" ref="title">
+      <param name="font"><font>arch-drawer-title</font></param>
+      <param name="textAlignment"><enum type="alignment">LEFT</enum></param>
+    </theme>
+    <theme name="closeButton" ref="closeButton">
+      <param name="background"><image>arch.mods.close</image></param>
+    </theme>
+    <theme name="mobile-close-icon" ref="mobile-close-icon">
+      <param name="background"><image>arch.mods.close</image></param>
+    </theme>
+    <theme name="mobile-save-icon" ref="mobile-save-icon">
+      <param name="background"><image>arch.mods.save</image></param>
+    </theme>
+    <theme name="dialoglayout" ref="dialoglayout">
+      <param name="border"><border>76,15,10,15</border></param>
+      <theme name="scrollpane" ref="scrollpane">
+        <theme name="settings-label-area" ref="settings-label-area">
+          <theme name="dialoglayout" ref="dialoglayout">
+            <theme name="label-settings-title" ref="label-settings-title">
+              <param name="background"><image>ui-button.default</image></param>
+              <param name="font"><font>pb-dark</font></param>
+              <param name="border"><border>8,12</border></param>
+            </theme>
+            <theme name="label-settings-value-modbuttons" ref="label-settings-value-modbuttons">
+              <theme name="button" ref="arch-login-button">
+                <param name="minHeight"><int>48</int></param>
+                <param name="background"><image>arch.mobile.button</image></param>
+              </theme>
+              <theme name="button-symbol" ref="button-symbol">
+                <param name="background"><image>arch.mobile.button</image></param>
+              </theme>
+            </theme>
+          </theme>
+        </theme>
+      </theme>
+      <theme name="label" ref="label">
+        <param name="font"><font>pb-dark</font></param>
+      </theme>
+      <theme name="button" ref="button">
+        <param name="background"><image>arch.mobile.button</image></param>
+        <param name="font"><font>alphabeta-highlight-button</font></param>
+        <param name="minWidth"><int>200</int></param>
+        <param name="minHeight"><int>60</int></param>
+        <param name="border"><border>0,12</border></param>
+        <param name="textAlignment"><enum type="alignment">CENTER</enum></param>
+      </theme>
+    </theme>
+  </theme>
+  <!-- The card already draws the player's name through dialoglayout.trainer-name. -->
+  <theme name="trainercard" ref="trainercard" overwrite="true">
+    <param name="titleAreaTop"><int>0</int></param>
+    <param name="titleAreaBottom"><int>0</int></param>
+    <param name="titleAreaLeft"><int>0</int></param>
+    <param name="titleAreaRight"><int>0</int></param>
+  </theme>
+  <theme name="rom-panel" ref="rom-panel" overwrite="true">
+    <param name="background"><image>arch.management.frame</image></param>
+    <param name="titleAreaTop"><int>0</int></param>
+    <param name="titleAreaLeft"><int>0</int></param>
+    <param name="titleAreaBottom"><int>64</int></param>
+    <theme name="title" ref="title">
+      <param name="background"><image>arch.client.title</image></param>
+      <param name="border"><border>0,76,0,0</border></param>
+      <param name="font"><font>arch-drawer-title</font></param>
+      <param name="textAlignment"><enum type="alignment">LEFT</enum></param>
+    </theme>
+    <theme name="closeButton" ref="closeButton">
+      <param name="background"><image>arch.mods.close</image></param>
+    </theme>
+    <theme name="mobile-close-icon" ref="mobile-close-icon">
+      <param name="background"><image>arch.mods.close</image></param>
+    </theme>
+    <theme name="mobile-save-icon" ref="mobile-save-icon">
+      <param name="background"><image>arch.mods.save</image></param>
+    </theme>
+    <theme name="mobile-gear-icon" ref="mobile-gear-icon">
+      <param name="background"><image>arch.client.settings</image></param>
+    </theme>
+    <theme name="dialoglayout" ref="dialoglayout">
+      <param name="border"><border>76,15,12,15</border></param>
+      <theme name="dialoglayout" ref="dialoglayout">
+        <param name="background"><image>none</image></param>
+        <param name="border"><border>15,15,15,15</border></param>
+        <theme name="button" ref="button">
+          <param name="minWidth"><int>340</int></param>
+          <param name="minHeight"><int>60</int></param>
+          <param name="font"><font>arch-drawer-title</font></param>
+          <param name="background"><image>arch.mobile.button</image></param>
+        </theme>
+        <theme name="label-settings-title" ref="label-settings-title" allowWildcard="true">
+          <param name="background"><image>ui-button.default</image></param>
+          <param name="font"><font>arch-drawer-title</font></param>
+          <param name="border"><border>6,16,6,16</border></param>
+          <param name="textAlignment"><enum type="alignment">CENTER</enum></param>
+        </theme>
+        <theme name="label" ref="label" allowWildcard="true">
+          <param name="minWidth"><int>340</int></param>
+          <param name="minHeight"><int>52</int></param>
+          <param name="background"><image>ui-button.default</image></param>
+          <param name="font"><font>arch-drawer-title</font></param>
+          <param name="border"><border>6,16,6,16</border></param>
+          <param name="textAlignment"><enum type="alignment">CENTER</enum></param>
+        </theme>
+        <theme name="label-set" ref="label-set" allowWildcard="true">
+          <param name="minWidth"><int>340</int></param>
+          <param name="minHeight"><int>52</int></param>
+          <param name="background"><image>ui-button.default</image></param>
+          <param name="font"><font>arch-drawer-title</font></param>
+          <param name="border"><border>6,16,6,16</border></param>
+          <param name="textAlignment"><enum type="alignment">CENTER</enum></param>
+        </theme>
+        <theme name="combobox" ref="combobox" allowWildcard="true">
+          <param name="font"><font>arch-drawer-title</font></param>
+          <param name="background"><image>arch.mobile.button</image></param>
+          <theme name="display" ref="display">
+            <param name="font"><font>arch-drawer-title</font></param>
+          </theme>
+        </theme>
+        <theme name="combobox-small" ref="combobox-small" allowWildcard="true">
+          <param name="minWidth"><int>390</int></param>
+          <param name="minHeight"><int>60</int></param>
+          <param name="font"><font>arch-drawer-title</font></param>
+          <param name="background"><image>arch.mobile.button</image></param>
+          <theme name="display" ref="display">
+            <param name="font"><font>arch-drawer-title</font></param>
+          </theme>
+        </theme>
+      </theme>
+    </theme>
+  </theme>
+  <theme name="settings-panel" ref="settings-panel" overwrite="true">
+    <param name="background"><image>arch.settings.panel</image></param>
+    <param name="titleAreaTop"><int>0</int></param>
+    <param name="titleAreaLeft"><int>76</int></param>
+    <param name="titleAreaBottom"><int>64</int></param>
+    <theme name="title" ref="title">
+      <param name="font"><font>arch-drawer-title</font></param>
+      <param name="textAlignment"><enum type="alignment">LEFT</enum></param>
+    </theme>
+    <theme name="closeButton" ref="closeButton">
+      <param name="background"><image>arch.mods.close</image></param>
+    </theme>
+    <theme name="mobile-close-icon" ref="mobile-close-icon">
+      <param name="background"><image>arch.mods.close</image></param>
+    </theme>
+    <theme name="mobile-save-icon" ref="mobile-save-icon">
+      <param name="background"><image>arch.mods.save</image></param>
+    </theme>
+    <theme name="dialoglayout" ref="dialoglayout">
+      <theme name="tabbedpane" ref="tabbedpane">
+        <param name="border"><border>76,12,10,12</border></param>
+        <theme name="container" ref="container">
+          <!-- Leave room for the header and margins on a 720-unit viewport. -->
+          <theme name="settings-scrollpane" ref="settings-scrollpane">
+            <param name="minWidth"><int>0</int></param>
+            <param name="maxWidth"><int>0</int></param>
+            <param name="minHeight"><int>630</int></param>
+          </theme>
+        </theme>
+        <theme name="tabbox" ref="tabbox">
+          <theme name="tabbutton" ref="tabbutton">
+            <param name="background"><image>arch.mobile.tab</image></param>
+            <param name="font"><font>arch-drawer-title</font></param>
+          </theme>
+        </theme>
+      </theme>
+    </theme>
+  </theme>
+  <theme name="label-settings-title" ref="label-settings-title" overwrite="true" allowWildcard="true">
+    <param name="minWidth"><int>600</int></param>
+    <param name="font"><font>arch-drawer-title</font></param>
+    <param name="background"><image>ui-button.default</image></param>
+    <param name="textAlignment"><enum type="alignment">CENTER</enum></param>
+  </theme>
+  <theme name="label-settings-title-small" ref="label-settings-title-small" overwrite="true" allowWildcard="true">
+    <param name="font"><font>arch-drawer-title</font></param>
+    <param name="background"><image>ui-button.default</image></param>
+    <param name="textAlignment"><enum type="alignment">CENTER</enum></param>
+  </theme>
+  <theme name="label-settings-header" ref="label-settings-header" overwrite="true" allowWildcard="true">
+    <param name="minWidth"><int>150</int></param>
+    <param name="textAlignment"><enum type="alignment">CENTER</enum></param>
+    <param name="font"><font>arch-drawer-title</font></param>
+  </theme>
+  <theme name="label-settings-value" ref="label-settings-value" overwrite="true" allowWildcard="true">
+    <param name="font"><font>arch-drawer-title</font></param>
+    <theme name="label" ref="label">
+      <param name="font"><font>arch-drawer-title</font></param>
+    </theme>
+    <!-- Let toggles grow with the value column while keeping the Other grid compact. -->
+    <theme name="togglebutton" ref="togglebutton">
+      <param name="minWidth"><int>150</int></param>
+      <param name="maxWidth"><int>680</int></param>
+    </theme>
+    <theme name="button" ref="button">
+      <param name="minWidth"><int>680</int></param>
+      <param name="font"><font>arch-drawer-title</font></param>
+      <param name="background"><image>arch.mobile.button</image></param>
+    </theme>
+    <theme name="combobox" ref="combobox">
+      <param name="minWidth"><int>680</int></param>
+      <param name="maxWidth"><int>680</int></param>
+      <param name="font"><font>arch-drawer-title</font></param>
+      <param name="background"><image>arch.mobile.button</image></param>
+      <theme name="display" ref="display">
+        <param name="font"><font>arch-drawer-title</font></param>
+      </theme>
+    </theme>
+  </theme>
+  <theme name="label-settings-value-small" ref="label-settings-value-small" overwrite="true" allowWildcard="true">
+    <param name="font"><font>arch-drawer-title</font></param>
+    <theme name="label" ref="label">
+      <param name="font"><font>arch-drawer-title</font></param>
+    </theme>
+    <theme name="button" ref="button">
+      <param name="font"><font>arch-drawer-title</font></param>
+      <param name="background"><image>arch.mobile.button</image></param>
+    </theme>
+    <theme name="combobox" ref="combobox">
+      <param name="font"><font>arch-drawer-title</font></param>
+      <param name="background"><image>arch.mobile.button</image></param>
+      <theme name="display" ref="display">
+        <param name="font"><font>arch-drawer-title</font></param>
+      </theme>
+    </theme>
+  </theme>
+  <theme name="settings-collapsiblemenu" ref="settings-collapsiblemenu" overwrite="true" allowWildcard="true">
+    <theme name="expandbutton-open" ref="expandbutton-open">
+      <param name="background"><image>arch.settings.expanded</image></param>
+    </theme>
+    <theme name="label" ref="label">
+      <param name="font"><font>arch-drawer-title</font></param>
+    </theme>
+  </theme>
+  <theme name="label-settings-vai" ref="label-settings-vai" overwrite="true" allowWildcard="true">
+    <param name="minWidth"><int>680</int></param>
+    <param name="font"><font>arch-drawer-title</font></param>
+    <theme name="decButton" ref="decButton">
+      <param name="font"><font>arch-drawer-title</font></param>
+      <param name="background"><image>arch.mobile.button</image></param>
+    </theme>
+    <theme name="incButton" ref="incButton">
+      <param name="font"><font>arch-drawer-title</font></param>
+      <param name="background"><image>arch.mobile.button</image></param>
+    </theme>
+    <theme name="valueDisplay" ref="valueDisplay">
+      <param name="font"><font>arch-drawer-title</font></param>
+      <param name="background"><image>arch.mobile.button</image></param>
+    </theme>
+    <theme name="valueEdit" ref="valueEdit">
+      <theme name="renderer" ref="renderer">
+        <param name="font"><font>arch-drawer-title</font></param>
+      </theme>
+    </theme>
+  </theme>
+  <theme name="hud-phone-hotbar-panel" ref="hud-phone-hotbar-panel" overwrite="true">
+    <param name="background"><image>arch.mobile.rail</image></param>
+    <param name="shadowImage"><image>none</image></param>
+    <param name="fillImage"><image>none</image></param>
+    <param name="edgeImage"><image>none</image></param>
+    <param name="awakeOpacity"><float>1.0</float></param>
+    <param name="restOpacity"><float>1.0</float></param>
+  </theme>
+  <theme name="hud-party-column-panel" ref="hud-party-column-panel" overwrite="true">
+    <param name="background"><image>arch.mobile.side</image></param>
+    <param name="shadowImage"><image>none</image></param>
+    <param name="fillImage"><image>none</image></param>
+    <param name="edgeImage"><image>none</image></param>
+    <param name="awakeOpacity"><float>1.0</float></param>
+    <param name="restOpacity"><float>1.0</float></param>
+  </theme>
+  <theme name="hud-top-bar-panel" ref="hud-top-bar-panel" overwrite="true">
+    <param name="background"><image>arch.mobile.rail</image></param>
+    <param name="shadowImage"><image>none</image></param>
+    <param name="fillImage"><image>none</image></param>
+    <param name="edgeImage"><image>none</image></param>
+    <param name="awakeOpacity"><float>1.0</float></param>
+    <param name="restOpacity"><float>1.0</float></param>
+  </theme>
+  <theme name="hud-buff-panel" ref="hud-buff-panel" overwrite="true">
+    <param name="background"><image>arch.mobile.side</image></param>
+    <param name="shadowImage"><image>none</image></param>
+    <param name="fillImage"><image>none</image></param>
+    <param name="edgeImage"><image>none</image></param>
+    <param name="awakeOpacity"><float>1.0</float></param>
+    <param name="restOpacity"><float>1.0</float></param>
+  </theme>
+  <theme name="hud-encounter-card" ref="hud-encounter-card" overwrite="true">
+    <param name="background"><image>arch.mobile.side</image></param>
+    <param name="shadowImage"><image>none</image></param>
+    <param name="fillImage"><image>none</image></param>
+    <param name="edgeImage"><image>none</image></param>
+    <param name="awakeOpacity"><float>1.0</float></param>
+    <param name="restOpacity"><float>1.0</float></param>
+  </theme>
+  <theme name="hud-info" ref="hud-info" overwrite="true">
+    <param name="background"><image>arch.mobile.info</image></param>
+  </theme>
+  <theme name="hud-encounter-card-head" ref="hud-encounter-card-head" overwrite="true">
+    <param name="background"><image>arch.mobile.header</image></param>
+    <param name="border"><border>3,6,3,6</border></param>
+  </theme>
+  <images>
+    <composed name="arch.mobile.counter.share" inset="2,1">
+      <alias ref="Gradient-Pure" tint="main-color"/>
+      <alias ref="hud-encounter-species.flash" if="flash"/>
+    </composed>
+  </images>
+  <theme name="hud-encounter-species" ref="hud-encounter-species" overwrite="true">
+    <param name="background"><image>arch.key</image></param>
+    <param name="minHeight"><int>26</int></param>
+    <param name="maxHeight"><int>26</int></param>
+    <theme name="share" ref="share">
+      <param name="background"><image>arch.mobile.counter.share</image></param>
+    </theme>
+    <theme name="name" ref="name">
+      <param name="font"><font>arch-mobile-tip</font></param>
+    </theme>
+    <theme name="label" ref="label">
+      <param name="font"><font>arch-mobile-tip</font></param>
+    </theme>
+  </theme>
+  <theme name="hud-battle-band-battery" ref="hud-battle-band-battery" overwrite="true">
+    <param name="background"><image>Sub-Color-Pure-Edge</image></param>
+  </theme>
+  <theme name="hud-battle-band-battery-level" ref="hud-battle-band-battery-level" overwrite="true">
+    <param name="fillImage"><image>arch.hud.charge</image></param>
+    <param name="border"><border>8,3,8,7</border></param>
+  </theme>
+  <theme name="hud-buff-slot" ref="hud-buff-slot" overwrite="true">
+    <param name="background"><image>ui-button.default</image></param>
+  </theme>
+  <!-- Mobile battle status. Keep the heart clear of four-digit HP totals. -->
+  <images file="../../theme/res/custom/battle/Battle-UI-Bug-Fix-Overlay.png" filter="nearest">
+    <area name="arch.mobile.hp.ticks" xywh="*" inset="3,0,0,0" tint="sub-color"/>
+  </images>
+  <images file="../../theme/res/custom/battle/EXP-Overlay.png" filter="nearest">
+    <area name="arch.mobile.xp.ticks" xywh="*" inset="-20,12,17,12" tint="sub-color"/>
+  </images>
+  <images file="../../theme/res/custom/battle/battle-hud.png" filter="nearest">
+    <area name="arch.mobile.heart.small" xywh="0,50,16,16" center="true"/>
+    <area name="arch.mobile.heart.large" xywh="20,50,18,18" center="true"/>
+    <animation name="arch.mobile.heart" timeSource="enabled" tint="main-color">
+      <frame duration="1400" ref="arch.mobile.heart.small"/>
+      <frame duration="100" ref="arch.mobile.heart.large"/>
+    </animation>
+    <composed name="arch.mobile.health">
+      <alias ref="Sub-Color-Pure" inset="15,60,6,60"/>
+      <alias ref="arch.mobile.heart" inset="13,0,0,62"/>
+    </composed>
+    <alias name="arch.mobile.track" ref="Button-Color-Pure" inset="3,0,0,0"/>
+    <alias name="arch.mobile.xp.track" ref="Button-Color-Pure" inset="-20,12,17,12"/>
+    <alias name="arch.mobile.high" inset="3,0,0,0" ref="progressbar.progressImage" tint="hp-high-color"/>
+    <alias name="arch.mobile.mid" inset="3,0,0,0" ref="progressbar.progressImage" tint="hp-mid-color"/>
+    <alias name="arch.mobile.low" inset="3,0,0,0" ref="progressbar.progressImage" tint="hp-low-color"/>
+    <alias name="arch.mobile.xp" inset="-20,0,17,0" ref="progressbar.progressImage" tint="xp-color"/>
+  </images>
+  <theme name="battle-gui-self" ref="battle-gui-self" overwrite="true">
+    <param name="background"><image>arch.mobile.health</image></param>
+    <theme name="health-label" ref="health-label">
+      <param name="font"><font>pb-dark</font></param>
+    </theme>
+  </theme>
+  <theme name="redlabel" ref="redlabel" overwrite="true" allowWildcard="true">
+    <param name="font"><font>battle-name</font></param>
+    <param name="border"><border>0,36,7,0</border></param>
+  </theme>
+  <theme name="redlabel-large" ref="redlabel-large" overwrite="true" allowWildcard="true">
+    <param name="font"><font>battle-name</font></param>
+    <param name="border"><border>0,36,7,0</border></param>
+  </theme>
+  <theme name="health-progressbar" ref="health-progressbar" overwrite="true" allowWildcard="true">
+    <param name="background"><image>arch.mobile.track</image></param>
+    <param name="progressImage"><image>arch.mobile.high</image></param>
+    <param name="overlay"><image>arch.mobile.hp.ticks</image></param>
+    <param name="border"><border>0</border></param>
+  </theme>
+  <theme name="health-progressbar-orange" ref="health-progressbar-orange" overwrite="true" allowWildcard="true">
+    <param name="background"><image>arch.mobile.track</image></param>
+    <param name="progressImage"><image>arch.mobile.mid</image></param>
+    <param name="overlay"><image>arch.mobile.hp.ticks</image></param>
+    <param name="border"><border>0</border></param>
+  </theme>
+  <theme name="health-progressbar-red" ref="health-progressbar-red" overwrite="true" allowWildcard="true">
+    <param name="background"><image>arch.mobile.track</image></param>
+    <param name="progressImage"><image>arch.mobile.low</image></param>
+    <param name="overlay"><image>arch.mobile.hp.ticks</image></param>
+    <param name="border"><border>0</border></param>
+  </theme>
+  <theme name="xp-progressbar" ref="xp-progressbar" overwrite="true" allowWildcard="true">
+    <param name="background"><image>arch.mobile.xp.track</image></param>
+    <param name="progressImage"><image>arch.mobile.xp</image></param>
+    <param name="overlay"><image>arch.mobile.xp.ticks</image></param>
+    <param name="border"><border>0,12,0,12</border></param>
+  </theme>
+
+  <images>
+    <composed name="arch.mobile.action.fight" sizeOverwriteH="116" sizeOverwriteV="116">
+      <alias ref="arch.mobile.command" inset="8"/>
+      <alias ref="ui.icon.battle.24" tint="icon-color" inset="24,42,60,42"/>
+    </composed>
+    <composed name="arch.mobile.action.switch" sizeOverwriteH="116" sizeOverwriteV="116">
+      <alias ref="arch.mobile.command" inset="8"/>
+      <alias ref="ui.icon.swap.24" tint="icon-color" inset="24,42,60,42"/>
+    </composed>
+    <composed name="arch.mobile.action.run" sizeOverwriteH="116" sizeOverwriteV="116">
+      <alias ref="arch.mobile.command" inset="8"/>
+      <alias ref="ui.icon.exit.24" tint="icon-color" inset="24,42,60,42"/>
+    </composed>
+    <composed name="arch.mobile.action.bag" sizeOverwriteH="116" sizeOverwriteV="116">
+      <alias ref="arch.mobile.command" inset="8"/>
+      <alias ref="ui.icon.bag.24" tint="icon-color" inset="24,42,60,42"/>
+    </composed>
+    <composed name="arch.mobile.action.shift" sizeOverwriteH="116" sizeOverwriteV="116">
+      <alias ref="arch.mobile.command" inset="8"/>
+      <alias ref="ui.icon.swap.24" tint="icon-color" inset="24,42,60,42"/>
+    </composed>
+    <composed name="arch.mobile.action.sheet" sizeOverwriteH="116" sizeOverwriteV="116">
+      <alias ref="arch.mobile.command" inset="8"/>
+      <alias ref="ui.icon.info.24" tint="icon-color" inset="24,42,60,42"/>
+    </composed>
+    <composed name="arch.mobile.action.carving" sizeOverwriteH="116" sizeOverwriteV="116">
+      <alias ref="arch.mobile.command" inset="8"/>
+      <alias ref="ui.icon.battle.24" tint="icon-color" inset="24,42,60,42"/>
+    </composed>
+    <composed name="arch.mobile.action.rotate" sizeOverwriteH="116" sizeOverwriteV="116">
+      <alias ref="arch.mobile.command" inset="8"/>
+      <alias ref="ui.icon.swap.24" tint="icon-color" inset="24,42,60,42"/>
+    </composed>
+    <composed name="arch.mobile.action.win" sizeOverwriteH="116" sizeOverwriteV="116">
+      <alias ref="arch.mobile.command" inset="8"/>
+      <alias ref="ui.icon.check.24" tint="icon-color" inset="24,42,60,42"/>
+    </composed>
+    <composed name="arch.mobile.action.bait" sizeOverwriteH="116" sizeOverwriteV="116">
+      <alias ref="arch.mobile.command" inset="8"/>
+      <alias ref="ui.icon.gift.24" tint="icon-color" inset="24,42,60,42"/>
+    </composed>
+    <composed name="arch.mobile.action.rock" sizeOverwriteH="116" sizeOverwriteV="116">
+      <alias ref="arch.mobile.command" inset="8"/>
+      <alias ref="ui.icon.battle.24" tint="icon-color" inset="24,42,60,42"/>
+    </composed>
+    <composed name="arch.mobile.action.ball" sizeOverwriteH="116" sizeOverwriteV="116">
+      <alias ref="arch.mobile.command" inset="8"/>
+      <alias ref="ui.icon.bag.24" tint="icon-color" inset="24,42,60,42"/>
+    </composed>
+    <composed name="arch.mobile.action.button-return" sizeOverwriteH="116" sizeOverwriteV="116">
+      <alias ref="arch.mobile.command" inset="8"/>
+      <alias ref="ui.icon.back.24" tint="icon-color" inset="42"/>
+    </composed>
+  </images>
+  <theme name="battle-fight" ref="battle-fight" overwrite="true" allowWildcard="true">
+    <param name="background"><image>arch.mobile.action.fight</image></param>
+    <param name="overlay"><image>none</image></param>
+    <param name="font"><font>arch-drawer-title</font></param>
+  </theme>
+  <theme name="battle-switch" ref="battle-switch" overwrite="true" allowWildcard="true">
+    <param name="background"><image>arch.mobile.action.switch</image></param>
+    <param name="overlay"><image>none</image></param>
+    <param name="font"><font>arch-drawer-title</font></param>
+  </theme>
+  <theme name="battle-run" ref="battle-run" overwrite="true" allowWildcard="true">
+    <param name="background"><image>arch.mobile.action.run</image></param>
+    <param name="overlay"><image>none</image></param>
+    <param name="font"><font>arch-drawer-title</font></param>
+  </theme>
+  <theme name="battle-bag" ref="battle-bag" overwrite="true" allowWildcard="true">
+    <param name="background"><image>arch.mobile.action.bag</image></param>
+    <param name="overlay"><image>none</image></param>
+    <param name="font"><font>arch-drawer-title</font></param>
+  </theme>
+  <theme name="battle-shift" ref="battle-shift" overwrite="true" allowWildcard="true">
+    <param name="background"><image>arch.mobile.action.shift</image></param>
+    <param name="overlay"><image>none</image></param>
+    <param name="font"><font>arch-drawer-title</font></param>
+  </theme>
+  <theme name="battle-sheet" ref="battle-sheet" overwrite="true" allowWildcard="true">
+    <param name="background"><image>arch.mobile.action.sheet</image></param>
+    <param name="overlay"><image>none</image></param>
+    <param name="font"><font>arch-drawer-title</font></param>
+  </theme>
+  <theme name="battle-carving" ref="battle-carving" overwrite="true" allowWildcard="true">
+    <param name="background"><image>arch.mobile.action.carving</image></param>
+    <param name="overlay"><image>none</image></param>
+    <param name="font"><font>arch-drawer-title</font></param>
+  </theme>
+  <theme name="battle-rotate" ref="battle-rotate" overwrite="true" allowWildcard="true">
+    <param name="background"><image>arch.mobile.action.rotate</image></param>
+    <param name="overlay"><image>none</image></param>
+    <param name="font"><font>arch-drawer-title</font></param>
+  </theme>
+  <theme name="battle-win" ref="battle-win" overwrite="true" allowWildcard="true">
+    <param name="background"><image>arch.mobile.action.win</image></param>
+    <param name="overlay"><image>none</image></param>
+    <param name="font"><font>arch-drawer-title</font></param>
+  </theme>
+  <theme name="battle-bait" ref="battle-bait" overwrite="true" allowWildcard="true">
+    <param name="background"><image>arch.mobile.action.bait</image></param>
+    <param name="overlay"><image>none</image></param>
+    <param name="font"><font>arch-drawer-title</font></param>
+  </theme>
+  <theme name="battle-rock" ref="battle-rock" overwrite="true" allowWildcard="true">
+    <param name="background"><image>arch.mobile.action.rock</image></param>
+    <param name="overlay"><image>none</image></param>
+    <param name="font"><font>arch-drawer-title</font></param>
+  </theme>
+  <theme name="battle-ball" ref="battle-ball" overwrite="true" allowWildcard="true">
+    <param name="background"><image>arch.mobile.action.ball</image></param>
+    <param name="overlay"><image>none</image></param>
+    <param name="font"><font>arch-drawer-title</font></param>
+  </theme>
+  <theme name="battle-button-return" ref="battle-button-return" overwrite="true" allowWildcard="true">
+    <param name="background"><image>arch.mobile.action.button-return</image></param>
+    <param name="overlay"><image>none</image></param>
+    <param name="font"><font>arch-drawer-title</font></param>
+  </theme>
+  <theme name="battle-move-button" ref="battle-move-button" overwrite="true" allowWildcard="true">
+    <param name="background"><image>arch.mobile.command</image></param>
+    <param name="overlay"><image>none</image></param>
+    <param name="font"><font>move-name</font></param>
+    <param name="font2"><font>alphabeta-main-system-2</font></param>
+    <param name="border"><border>46,18,20,18</border></param>
+    <theme name="eff-status" ref="eff-status"><param name="background"><image>arch.mobile.eff.status</image></param></theme>
+    <theme name="eff-i" ref="eff-i"><param name="background"><image>arch.mobile.eff.immune</image></param></theme>
+    <theme name="eff-nve" ref="eff-nve"><param name="background"><image>arch.mobile.eff.nve</image></param></theme>
+    <theme name="eff-e" ref="eff-e"><param name="background"><image>arch.mobile.eff.e</image></param></theme>
+    <theme name="eff-se" ref="eff-se"><param name="background"><image>arch.mobile.eff.se</image></param></theme>
+  </theme>
+  <theme name="battle-move-button-left" ref="battle-move-button" overwrite="true" allowWildcard="true">
+    <param name="textAlignment"><enum type="alignment">TOPRIGHT</enum></param>
+    <param name="textAlignment2"><enum type="alignment">BOTTOMRIGHT</enum></param>
+    <theme name="eff-status" ref="eff-status"><param name="background"><image>arch.mobile.eff.left.status</image></param></theme>
+    <theme name="eff-i" ref="eff-i"><param name="background"><image>arch.mobile.eff.left.immune</image></param></theme>
+    <theme name="eff-nve" ref="eff-nve"><param name="background"><image>arch.mobile.eff.left.nve</image></param></theme>
+    <theme name="eff-e" ref="eff-e"><param name="background"><image>arch.mobile.eff.left.e</image></param></theme>
+    <theme name="eff-se" ref="eff-se"><param name="background"><image>arch.mobile.eff.left.se</image></param></theme>
+  </theme>
+  <theme name="battle-move-button-left-type0" ref="battle-move-button-left" overwrite="true" allowWildcard="true">
+  </theme>
+  <theme name="battle-move-button-left-type1" ref="battle-move-button-left" overwrite="true" allowWildcard="true">
+  </theme>
+  <theme name="battle-move-button-left-type2" ref="battle-move-button-left" overwrite="true" allowWildcard="true">
+  </theme>
+  <theme name="battle-move-button-left-type3" ref="battle-move-button-left" overwrite="true" allowWildcard="true">
+  </theme>
+  <theme name="battle-move-button-left-type4" ref="battle-move-button-left" overwrite="true" allowWildcard="true">
+  </theme>
+  <theme name="battle-move-button-left-type5" ref="battle-move-button-left" overwrite="true" allowWildcard="true">
+  </theme>
+  <theme name="battle-move-button-left-type6" ref="battle-move-button-left" overwrite="true" allowWildcard="true">
+  </theme>
+  <theme name="battle-move-button-left-type7" ref="battle-move-button-left" overwrite="true" allowWildcard="true">
+  </theme>
+  <theme name="battle-move-button-left-type8" ref="battle-move-button-left" overwrite="true" allowWildcard="true">
+  </theme>
+  <theme name="battle-move-button-left-type10" ref="battle-move-button-left" overwrite="true" allowWildcard="true">
+  </theme>
+  <theme name="battle-move-button-left-type11" ref="battle-move-button-left" overwrite="true" allowWildcard="true">
+  </theme>
+  <theme name="battle-move-button-left-type12" ref="battle-move-button-left" overwrite="true" allowWildcard="true">
+  </theme>
+  <theme name="battle-move-button-left-type13" ref="battle-move-button-left" overwrite="true" allowWildcard="true">
+  </theme>
+  <theme name="battle-move-button-left-type14" ref="battle-move-button-left" overwrite="true" allowWildcard="true">
+  </theme>
+  <theme name="battle-move-button-left-type15" ref="battle-move-button-left" overwrite="true" allowWildcard="true">
+  </theme>
+  <theme name="battle-move-button-left-type16" ref="battle-move-button-left" overwrite="true" allowWildcard="true">
+  </theme>
+  <theme name="battle-move-button-left-type17" ref="battle-move-button-left" overwrite="true" allowWildcard="true">
+  </theme>
+  <theme name="battle-move-button-left-type18" ref="battle-move-button-left" overwrite="true" allowWildcard="true">
+  </theme>
+  <theme name="battle-move-button-left-type9" ref="battle-move-button-left" overwrite="true" allowWildcard="true">
+  </theme>
+  <theme name="battle-move-button-right" ref="battle-move-button" overwrite="true" allowWildcard="true">
+    <param name="textAlignment"><enum type="alignment">TOPLEFT</enum></param>
+    <param name="textAlignment2"><enum type="alignment">BOTTOMLEFT</enum></param>
+    <theme name="eff-status" ref="eff-status"><param name="background"><image>arch.mobile.eff.right.status</image></param></theme>
+    <theme name="eff-i" ref="eff-i"><param name="background"><image>arch.mobile.eff.right.immune</image></param></theme>
+    <theme name="eff-nve" ref="eff-nve"><param name="background"><image>arch.mobile.eff.right.nve</image></param></theme>
+    <theme name="eff-e" ref="eff-e"><param name="background"><image>arch.mobile.eff.right.e</image></param></theme>
+    <theme name="eff-se" ref="eff-se"><param name="background"><image>arch.mobile.eff.right.se</image></param></theme>
+  </theme>
+  <theme name="battle-move-button-right-type0" ref="battle-move-button-right" overwrite="true" allowWildcard="true">
+  </theme>
+  <theme name="battle-move-button-right-type1" ref="battle-move-button-right" overwrite="true" allowWildcard="true">
+  </theme>
+  <theme name="battle-move-button-right-type2" ref="battle-move-button-right" overwrite="true" allowWildcard="true">
+  </theme>
+  <theme name="battle-move-button-right-type3" ref="battle-move-button-right" overwrite="true" allowWildcard="true">
+  </theme>
+  <theme name="battle-move-button-right-type4" ref="battle-move-button-right" overwrite="true" allowWildcard="true">
+  </theme>
+  <theme name="battle-move-button-right-type5" ref="battle-move-button-right" overwrite="true" allowWildcard="true">
+  </theme>
+  <theme name="battle-move-button-right-type6" ref="battle-move-button-right" overwrite="true" allowWildcard="true">
+  </theme>
+  <theme name="battle-move-button-right-type7" ref="battle-move-button-right" overwrite="true" allowWildcard="true">
+  </theme>
+  <theme name="battle-move-button-right-type8" ref="battle-move-button-right" overwrite="true" allowWildcard="true">
+  </theme>
+  <theme name="battle-move-button-right-type10" ref="battle-move-button-right" overwrite="true" allowWildcard="true">
+  </theme>
+  <theme name="battle-move-button-right-type11" ref="battle-move-button-right" overwrite="true" allowWildcard="true">
+  </theme>
+  <theme name="battle-move-button-right-type12" ref="battle-move-button-right" overwrite="true" allowWildcard="true">
+  </theme>
+  <theme name="battle-move-button-right-type13" ref="battle-move-button-right" overwrite="true" allowWildcard="true">
+  </theme>
+  <theme name="battle-move-button-right-type14" ref="battle-move-button-right" overwrite="true" allowWildcard="true">
+  </theme>
+  <theme name="battle-move-button-right-type15" ref="battle-move-button-right" overwrite="true" allowWildcard="true">
+  </theme>
+  <theme name="battle-move-button-right-type16" ref="battle-move-button-right" overwrite="true" allowWildcard="true">
+  </theme>
+  <theme name="battle-move-button-right-type17" ref="battle-move-button-right" overwrite="true" allowWildcard="true">
+  </theme>
+  <theme name="battle-move-button-right-type18" ref="battle-move-button-right" overwrite="true" allowWildcard="true">
+  </theme>
+  <theme name="battle-move-button-right-type9" ref="battle-move-button-right" overwrite="true" allowWildcard="true">
+  </theme>
+  <theme name="hud-phone-hotbar-badge" ref="hud-phone-hotbar-badge" overwrite="true">
+    <param name="background"><image>arch.key</image></param>
+  </theme>
+  <!-- Android loads its tooltip and battle controls after the shape definitions. -->
+  <images>
+    <composed name="arch.mobile.tooltip">
+      <alias ref="tooltip-shadow.background" inset="-2"/>
+      <alias ref="Button-Color-Pure-Edge" inset="0,0,4,0"/>
+      <alias ref="Window-Accent-Edge" tint="accent-color" inset="0,0,4,0"/>
+      <alias ref="tooltip-bottom.background" tint="main-color" inset="-2"/>
+    </composed>
+    <alias name="arch.mobile.battle.row" ref="arch.mobile.battle.frame" inset="2"/>
+  </images>
+  <theme name="tooltipwindow" ref="tooltipwindow" overwrite="true">
+    <param name="background"><image>arch.mobile.tooltip</image></param>
+    <param name="font"><font>arch-mobile-tip</font></param>
+    <param name="border"><border>7,10,11,10</border></param>
+    <theme name="label" ref="label">
+      <param name="font"><font>arch-mobile-tip</font></param>
+    </theme>
+    <theme name="title" ref="title">
+      <param name="font"><font>arch-drawer-title</font></param>
+    </theme>
+    <theme name="dialoglayout" ref="dialoglayout">
+      <theme name="label" ref="label">
+        <param name="font"><font>arch-mobile-tip</font></param>
+      </theme>
+    </theme>
+  </theme>
+  <theme name="label-tooltip" ref="label-tooltip" overwrite="true" allowWildcard="true">
+    <param name="font"><font>arch-mobile-tip</font></param>
+  </theme>
+  <theme name="battle-button" ref="battle-button" overwrite="true" allowWildcard="true">
+    <param name="background"><image>arch.mobile.battle.row</image></param>
+    <param name="font"><font>alphabeta-highlight-button</font></param>
+    <param name="font2"><font>pb-dark-highlight-button</font></param>
+    <theme name="label" ref="label" allowWildcard="true">
+      <param name="font"><font>alphabeta-chat-highlight-button</font></param>
+      <param name="border"><border>5,6,5,6</border></param>
+    </theme>
+    <theme name="monsterframe-hp-progressbar" ref="-defaults" allowWildcard="true">
+      <param name="background"><image>switch-hpbar-green.background</image></param>
+      <param name="progressImage"><image>switch-hpbar-green.progressImage</image></param>
+      <param name="overlay"><image>none</image></param>
+      <param name="border"><border>0,7,0,4</border></param>
+      <param name="minWidth"><int>50</int></param>
+    </theme>
+    <theme name="monsterframe-hp-progressbar-orange" ref="-defaults" allowWildcard="true">
+      <param name="background"><image>switch-hpbar-orange.background</image></param>
+      <param name="progressImage"><image>switch-hpbar-orange.progressImage</image></param>
+      <param name="overlay"><image>none</image></param>
+      <param name="border"><border>0,7,0,4</border></param>
+      <param name="minWidth"><int>50</int></param>
+    </theme>
+    <theme name="monsterframe-hp-progressbar-red" ref="-defaults" allowWildcard="true">
+      <param name="background"><image>switch-hpbar-red.background</image></param>
+      <param name="progressImage"><image>switch-hpbar-red.progressImage</image></param>
+      <param name="overlay"><image>none</image></param>
+      <param name="border"><border>0,7,0,4</border></param>
+      <param name="minWidth"><int>50</int></param>
+    </theme>
+  </theme>
+  <theme name="battle-button-ui" ref="battle-button-ui" overwrite="true" allowWildcard="true">
+    <param name="background"><image>arch.mobile.battle.row</image></param>
+    <param name="font"><font>alphabeta-highlight-button</font></param>
+    <param name="font2"><font>pb-dark-highlight-button</font></param>
+    <theme name="label" ref="label" allowWildcard="true">
+      <param name="font"><font>alphabeta-chat-highlight-button</font></param>
+      <param name="border"><border>5,6,5,6</border></param>
+    </theme>
+    <theme name="monsterframe-hp-progressbar" ref="-defaults" allowWildcard="true">
+      <param name="background"><image>switch-hpbar-green.background</image></param>
+      <param name="progressImage"><image>switch-hpbar-green.progressImage</image></param>
+      <param name="overlay"><image>none</image></param>
+      <param name="border"><border>0,7,0,4</border></param>
+      <param name="minWidth"><int>50</int></param>
+    </theme>
+    <theme name="monsterframe-hp-progressbar-orange" ref="-defaults" allowWildcard="true">
+      <param name="background"><image>switch-hpbar-orange.background</image></param>
+      <param name="progressImage"><image>switch-hpbar-orange.progressImage</image></param>
+      <param name="overlay"><image>none</image></param>
+      <param name="border"><border>0,7,0,4</border></param>
+      <param name="minWidth"><int>50</int></param>
+    </theme>
+    <theme name="monsterframe-hp-progressbar-red" ref="-defaults" allowWildcard="true">
+      <param name="background"><image>switch-hpbar-red.background</image></param>
+      <param name="progressImage"><image>switch-hpbar-red.progressImage</image></param>
+      <param name="overlay"><image>none</image></param>
+      <param name="border"><border>0,7,0,4</border></param>
+      <param name="minWidth"><int>50</int></param>
+    </theme>
+  </theme>
+  <theme name="battle-button-enemy" ref="battle-button-enemy" overwrite="true" allowWildcard="true">
+    <param name="background"><image>arch.mobile.battle.row</image></param>
+    <param name="font"><font>alphabeta-highlight-button</font></param>
+    <param name="font2"><font>pb-dark-highlight-button</font></param>
+    <theme name="label" ref="label" allowWildcard="true">
+      <param name="font"><font>alphabeta-chat-highlight-button</font></param>
+      <param name="border"><border>5,6,5,6</border></param>
+    </theme>
+    <theme name="monsterframe-hp-progressbar" ref="-defaults" allowWildcard="true">
+      <param name="background"><image>switch-hpbar-green.background</image></param>
+      <param name="progressImage"><image>switch-hpbar-green.progressImage</image></param>
+      <param name="overlay"><image>none</image></param>
+      <param name="border"><border>0,7,0,4</border></param>
+      <param name="minWidth"><int>50</int></param>
+    </theme>
+    <theme name="monsterframe-hp-progressbar-orange" ref="-defaults" allowWildcard="true">
+      <param name="background"><image>switch-hpbar-orange.background</image></param>
+      <param name="progressImage"><image>switch-hpbar-orange.progressImage</image></param>
+      <param name="overlay"><image>none</image></param>
+      <param name="border"><border>0,7,0,4</border></param>
+      <param name="minWidth"><int>50</int></param>
+    </theme>
+    <theme name="monsterframe-hp-progressbar-red" ref="-defaults" allowWildcard="true">
+      <param name="background"><image>switch-hpbar-red.background</image></param>
+      <param name="progressImage"><image>switch-hpbar-red.progressImage</image></param>
+      <param name="overlay"><image>none</image></param>
+      <param name="border"><border>0,7,0,4</border></param>
+      <param name="minWidth"><int>50</int></param>
+    </theme>
+  </theme>
+  <theme name="battle-panel" ref="battle-panel" overwrite="true" allowWildcard="true">
+    <theme name="dialoglayout" ref="dialoglayout">
+      <theme name="scrollpane" ref="scrollpane">
+        <theme name="label-black" ref="label-black" allowWildcard="true">
+          <param name="font"><font>battle-name</font></param>
+        </theme>
+      </theme>
+      <theme name="button" ref="button">
+        <param name="background"><image>arch.mobile.battle.row</image></param>
+        <param name="font"><font>alphabeta-highlight-button</font></param>
+        <param name="textAlignment"><enum type="alignment">CENTER</enum></param>
+        <param name="minHeight"><int>52</int></param>
+      </theme>
+    </theme>
+    <theme name="scrollpane" ref="scrollpane">
+      <theme name="dialoglayout" ref="dialoglayout">
+        <theme name="button" ref="button">
+          <param name="background"><image>arch.mobile.battle.row</image></param>
+          <param name="font"><font>alphabeta-highlight-button</font></param>
+          <param name="textAlignment"><enum type="alignment">CENTER</enum></param>
+        </theme>
+      </theme>
+    </theme>
+    <theme name="label-black" ref="label-black" allowWildcard="true">
+      <param name="font"><font>arch-drawer-title</font></param>
+    </theme>
+    <theme name="label" ref="label" allowWildcard="true">
+      <param name="font"><font>arch-drawer-title</font></param>
+    </theme>
+    <theme name="button" ref="button">
+      <param name="background"><image>arch.mobile.battle.row</image></param>
+      <param name="font"><font>alphabeta-highlight-button</font></param>
+      <param name="textAlignment"><enum type="alignment">CENTER</enum></param>
+    </theme>
+  </theme>
+  <theme name="battle-panel-dark" ref="battle-panel-dark" overwrite="true" allowWildcard="true">
+    <theme name="dialoglayout" ref="dialoglayout">
+      <theme name="label" ref="label" allowWildcard="true">
+        <param name="font"><font>arch-drawer-title</font></param>
+      </theme>
+    </theme>
+  </theme>
+  <!-- Mobile chat preferences and sound notifications. -->
+  <images>
+    <select name="arch.mobile.chat.side-tab">
+      <alias ref="arch.left" inset="4,1,4,0" if="selected | active | keyboardFocus | pressed | hover"/>
+      <alias ref="none"/>
+    </select>
+    <composed name="arch.mobile.chat.title">
+      <grid weightsX="0,1" weightsY="0,1" inset="8,15,0,0">
+        <composed sizeOverwriteH="48" sizeOverwriteV="48">
+          <alias ref="Sub-Color-Pure-Edge"/>
+          <alias ref="ui.icon.chat.24" tint="icon-color" inset="12"/>
+        </composed>
+        <alias ref="none"/>
+        <alias ref="none"/>
+        <alias ref="none"/>
+      </grid>
+    </composed>
+    <composed name="arch.mobile.sound.title">
+      <grid weightsX="0,1" weightsY="0,1" inset="6,15,0,0">
+        <composed sizeOverwriteH="48" sizeOverwriteV="48">
+          <alias ref="Sub-Color-Pure-Edge"/>
+          <alias ref="ui.icon.sound.24" tint="icon-color" inset="12"/>
+        </composed>
+        <alias ref="none"/>
+        <alias ref="none"/>
+        <alias ref="none"/>
+      </grid>
+    </composed>
+  </images>
+  <theme name="chat-tab-settings" ref="chat-tab-settings" overwrite="true">
+    <param name="background"><image>arch.management.frame</image></param>
+    <param name="titleAreaTop"><int>0</int></param>
+    <param name="titleAreaLeft"><int>0</int></param>
+    <param name="titleAreaBottom"><int>64</int></param>
+    <param name="titleAreaRight"><int>-70</int></param>
+    <theme name="title" ref="title" allowWildcard="true">
+      <param name="font"><font>arch-drawer-title</font></param>
+      <param name="border"><border>0,76,0,0</border></param>
+      <param name="background"><image>arch.mobile.chat.title</image></param>
+      <param name="textAlignment"><enum type="alignment">LEFT</enum></param>
+    </theme>
+    <theme name="closeButton" ref="closeButton">
+      <param name="background"><image>arch.mods.close</image></param>
+    </theme>
+    <theme name="dialoglayout" ref="dialoglayout">
+      <param name="border"><border>72,10,6,10</border></param>
+      <theme name="tabbedpane" ref="tabbedpane">
+        <param name="maxWidth"><int>1600</int></param>
+        <theme name="tabbox" ref="tabbox">
+          <theme name="tabbutton" ref="tabbutton">
+            <param name="background"><image>arch.mobile.chat.side-tab</image></param>
+            <param name="font"><font>arch-drawer-title</font></param>
+            <param name="minWidth"><int>190</int></param>
+            <param name="minHeight"><int>48</int></param>
+            <param name="border"><border>2,14,2,6</border></param>
+            <param name="textAlignment"><enum type="alignment">LEFT</enum></param>
+          </theme>
+        </theme>
+        <theme name="scrollControls" ref="scrollControls">
+          <theme name="scrollLeft" ref="scrollLeft">
+            <param name="background"><image>arch.mobile.button</image></param>
+          </theme>
+          <theme name="scrollRight" ref="scrollRight">
+            <param name="background"><image>arch.mobile.button</image></param>
+          </theme>
+        </theme>
+        <theme name="container" ref="container">
+          <param name="border"><border>0,10,4,6</border></param>
+          <theme name="dialoglayout" ref="dialoglayout">
+            <param name="maxWidth"><int>1400</int></param>
+            <param name="defaultGap"><dimension>6,3</dimension></param>
+            <param name="smallGap"><dimension>6,4</dimension></param>
+            <param name="mediumGap"><dimension>8,5</dimension></param>
+            <param name="largeGap"><dimension>10,8</dimension></param>
+            <theme name="button" ref="button">
+              <param name="background"><image>arch.mobile.button</image></param>
+              <param name="font"><font>arch-drawer-title</font></param>
+              <param name="minHeight"><int>46</int></param>
+            </theme>
+          </theme>
+        </theme>
+      </theme>
+    </theme>
+  </theme>
+  <theme name="label-chat-settings-title" ref="label-chat-settings-title" overwrite="true" allowWildcard="true">
+    <param name="background"><image>ui-button.default</image></param>
+    <param name="font"><font>arch-drawer-title</font></param>
+    <param name="border"><border>4,16,4,16</border></param>
+    <param name="minHeight"><int>46</int></param>
+    <param name="minWidth"><int>530</int></param>
+  </theme>
+  <theme name="label-chat-settings-special" ref="label-chat-settings-special" overwrite="true" allowWildcard="true">
+    <param name="background"><image>ui-button.default</image></param>
+    <param name="font"><font>arch-drawer-title</font></param>
+    <param name="border"><border>4,16,4,16</border></param>
+    <param name="minHeight"><int>46</int></param>
+    <param name="minWidth"><int>530</int></param>
+  </theme>
+  <theme name="label-chat-settings-transparency" ref="label-chat-settings-transparency" overwrite="true" allowWildcard="true">
+    <param name="background"><image>arch.mobile.header</image></param>
+    <param name="font"><font>arch-drawer-title</font></param>
+    <param name="border"><border>4,16,4,16</border></param>
+    <param name="minHeight"><int>46</int></param>
+  </theme>
+  <theme name="label-chat-settings-color" ref="label-chat-settings-color" overwrite="true" allowWildcard="true">
+    <param name="background"><image>ui-button.default</image></param>
+    <param name="font"><font>arch-drawer-title</font></param>
+    <param name="border"><border>4,16,4,16</border></param>
+    <param name="minHeight"><int>46</int></param>
+    <param name="minWidth"><int>620</int></param>
+  </theme>
+  <theme name="label-chat-settings-button" ref="label-chat-settings-button" overwrite="true" allowWildcard="true">
+    <param name="font"><font>arch-drawer-title</font></param>
+    <param name="minHeight"><int>46</int></param>
+    <theme name="editfield" ref="editfield">
+      <param name="background"><image>arch.mobile.chat.field</image></param>
+      <param name="minHeight"><int>48</int></param>
+      <param name="border"><border>4,8</border></param>
+      <param name="minWidth"><int>680</int></param>
+      <theme name="renderer" ref="renderer">
+        <param name="font"><font>arch-drawer-title</font></param>
+      </theme>
+    </theme>
+    <theme name="combobox" ref="combobox">
+      <param name="maxWidth"><int>720</int></param>
+      <param name="minWidth"><int>680</int></param>
+      <param name="background"><image>arch.mobile.button</image></param>
+      <param name="font"><font>arch-drawer-title</font></param>
+      <theme name="display" ref="display">
+        <param name="font"><font>arch-drawer-title</font></param>
+      </theme>
+    </theme>
+  </theme>
+  <theme name="chat-settings-row" ref="chat-settings-row" overwrite="true">
+    <param name="maxWidth"><int>1400</int></param>
+    <param name="defaultGap"><dimension>6,3</dimension></param>
+    <param name="smallGap"><dimension>6,4</dimension></param>
+    <param name="mediumGap"><dimension>8,5</dimension></param>
+    <param name="largeGap"><dimension>10,8</dimension></param>
+    <param name="minHeight"><int>46</int></param>
+    <theme name="label" ref="label-chat-settings-color"/>
+    <theme name="togglebutton" ref="togglebutton">
+      <param name="background"><image>ui-checkbox.background</image></param>
+      <param name="border"><border>0</border></param>
+      <param name="minWidth"><int>104</int></param>
+      <param name="minHeight"><int>46</int></param>
+    </theme>
+    <theme name="valueadjuster" ref="valueadjuster">
+      <param name="minWidth"><int>640</int></param>
+      <param name="maxWidth"><int>720</int></param>
+      <param name="font"><font>arch-drawer-title</font></param>
+      <theme name="decButton" ref="decButton">
+        <param name="minWidth"><int>64</int></param>
+        <param name="background"><image>arch.mobile.button</image></param>
+        <param name="font"><font>arch-drawer-title</font></param>
+      </theme>
+      <theme name="incButton" ref="incButton">
+        <param name="minWidth"><int>64</int></param>
+        <param name="background"><image>arch.mobile.button</image></param>
+        <param name="font"><font>arch-drawer-title</font></param>
+      </theme>
+      <theme name="valueDisplay" ref="valueDisplay">
+        <param name="background"><image>arch.mobile.button</image></param>
+        <param name="font"><font>arch-drawer-title</font></param>
+      </theme>
+      <theme name="valueEdit" ref="valueEdit">
+        <theme name="renderer" ref="renderer">
+          <param name="font"><font>arch-drawer-title</font></param>
+        </theme>
+      </theme>
+    </theme>
+    <theme name="button" ref="button">
+      <param name="minWidth"><int>640</int></param>
+      <param name="background"><image>arch.mobile.button</image></param>
+      <param name="font"><font>arch-drawer-title</font></param>
+      <param name="minHeight"><int>46</int></param>
+    </theme>
+  </theme>
+  <theme name="chat-settings-color-popup" ref="chat-settings-color-popup" overwrite="true">
+    <param name="background"><image>arch.mobile.panel</image></param>
+  </theme>
+  <theme name="chat-settings-popup-button" ref="chat-settings-popup-button" overwrite="true" allowWildcard="true">
+    <param name="background"><image>arch.mobile.button</image></param>
+    <param name="font"><font>arch-drawer-title</font></param>
+  </theme>
+  <theme name="chat-settings-popup-button-primary" ref="chat-settings-popup-button-primary" overwrite="true" allowWildcard="true">
+    <param name="background"><image>Gradient</image></param>
+    <param name="font"><font>arch-drawer-title</font></param>
+  </theme>
+  <theme name="chat-settings-area" ref="chat-settings-area" overwrite="true">
+    <param name="maxWidth"><int>1400</int></param>
+    <param name="defaultGap"><dimension>6,3</dimension></param>
+    <param name="smallGap"><dimension>6,4</dimension></param>
+    <param name="mediumGap"><dimension>8,5</dimension></param>
+    <param name="largeGap"><dimension>10,8</dimension></param>
+    <theme name="dialoglayout" ref="dialoglayout">
+      <param name="maxWidth"><int>1400</int></param>
+      <param name="defaultGap"><dimension>6,3</dimension></param>
+      <param name="smallGap"><dimension>6,4</dimension></param>
+      <param name="mediumGap"><dimension>8,5</dimension></param>
+      <param name="largeGap"><dimension>10,8</dimension></param>
+      <theme name="button" ref="button">
+        <param name="background"><image>arch.mobile.button</image></param>
+        <param name="font"><font>arch-drawer-title</font></param>
+        <param name="minHeight"><int>46</int></param>
+      </theme>
+    </theme>
+    <theme name="button" ref="button">
+      <param name="background"><image>arch.mobile.button</image></param>
+      <param name="font"><font>arch-drawer-title</font></param>
+      <param name="minHeight"><int>46</int></param>
+    </theme>
+  </theme>
+  <theme name="chat-settings-color-swatch" ref="chat-settings-color-swatch" overwrite="true">
+    <param name="minWidth"><int>640</int></param>
+    <param name="minHeight"><int>46</int></param>
+  </theme>
+  <theme name="label-chat-settings-preview" ref="label-chat-settings-preview" overwrite="true" allowWildcard="true">
+    <param name="font"><font>arch-drawer-title</font></param>
+  </theme>
+  <!-- Android presents word-ping in a screen with a trailing back action. -->
+  <theme name="base-screen-frame" ref="base-screen-frame" overwrite="true" allowWildcard="true">
+    <param name="background"><image>arch.management.frame</image></param>
+    <theme name="header" ref="header">
+      <param name="minHeight"><int>64</int></param>
+      <param name="border"><border>2,0,2,4</border></param>
+      <theme name="title" ref="title">
+        <param name="background"><image>arch.mobile.sound.title</image></param>
+        <param name="minHeight"><int>60</int></param>
+        <param name="border"><border>0,76,0,0</border></param>
+        <param name="textAlignment"><enum type="alignment">LEFT</enum></param>
+        <param name="font"><font>arch-drawer-title</font></param>
+      </theme>
+      <theme name="back" ref="back">
+        <param name="background"><image>arch.mobile.chat.close</image></param>
+        <param name="overlay"><image>none</image></param>
+      </theme>
+    </theme>
+  </theme>
+  <theme name="word-ping" ref="word-ping" overwrite="true" allowWildcard="true">
+    <param name="border"><border>16,24,16,24</border></param>
+    <theme name="label-settings-title" ref="label-settings-title">
+      <param name="minWidth"><int>520</int></param>
+      <param name="maxWidth"><int>32767</int></param>
+      <param name="minHeight"><int>60</int></param>
+      <param name="textAlignment"><enum type="alignment">CENTER</enum></param>
+      <param name="background"><image>ui-button.default</image></param>
+      <param name="font"><font>arch-drawer-title</font></param>
+      <param name="border"><border>6,16,6,16</border></param>
+    </theme>
+    <theme name="label" ref="label">
+      <param name="border"><border>6,12,8,12</border></param>
+      <param name="font"><font>arch-drawer-title</font></param>
+    </theme>
+    <theme name="togglebutton" ref="togglebutton">
+      <param name="minWidth"><int>520</int></param>
+      <param name="maxWidth"><int>32767</int></param>
+      <param name="minHeight"><int>60</int></param>
+      <param name="background"><image>ui-checkbox.background</image></param>
+      <param name="border"><border>0</border></param>
+    </theme>
+    <theme name="button" ref="button">
+      <param name="background"><image>Gradient</image></param>
+      <param name="font"><font>arch-drawer-title</font></param>
+      <param name="minHeight"><int>60</int></param>
+    </theme>
+    <theme name="scrollpane" ref="scrollpane">
+      <param name="background"><image>ui-button.default</image></param>
+      <theme name="editfield" ref="editfield" allowWildcard="true">
+        <param name="font"><font>arch-drawer-title</font></param>
+        <theme name="renderer" ref="renderer">
+          <param name="font"><font>arch-drawer-title</font></param>
+        </theme>
+      </theme>
+    </theme>
+  </theme>
+  <!-- Mobile context menus, including the chat channel picker. -->
+  <images>
+    <composed name="arch.mobile.popup.frame">
+      <alias ref="Pure-Edge" tint="main-color"/>
+      <alias ref="Sub-Color-Pure-Edge" inset="2"/>
+    </composed>
+    <select name="arch.mobile.popup.row" inset="2,0,2,0">
+      <alias ref="arch.key" if="disabled"/>
+      <alias ref="Gradient" if="hover | hovered | pressed | armed | keyboardFocus | open"/>
+      <alias ref="arch.mobile.header" if="selected"/>
+      <alias ref="ui-button.default"/>
+    </select>
+  </images>
+  <theme name="menupopup" ref="menupopup" overwrite="true" allowWildcard="true">
+    <param name="background"><image>arch.mobile.popup.frame</image></param>
+    <param name="border"><border>7,9,7,9</border></param>
+    <theme name="button" ref="button">
+      <param name="background"><image>arch.mobile.popup.row</image></param>
+      <param name="font"><font>arch-chat-tab</font></param>
+      <param name="border"><border>6,14,6,14</border></param>
+      <param name="minHeight"><int>50</int></param>
+    </theme>
+    <theme name="checkbox" ref="checkbox">
+      <param name="background"><image>arch.mobile.popup.row</image></param>
+      <param name="font"><font>arch-chat-tab</font></param>
+      <param name="border"><border>6,14,6,14</border></param>
+      <param name="minHeight"><int>50</int></param>
+    </theme>
+    <theme name="submenu" ref="submenu">
+      <param name="background"><image>arch.mobile.popup.row</image></param>
+      <param name="font"><font>arch-chat-tab</font></param>
+      <param name="border"><border>6,14,6,14</border></param>
+      <param name="minHeight"><int>50</int></param>
+    </theme>
+  </theme>
+  <!-- Android Bag, Mail and Gift Shop -->
+  <images>
+    <composed name="arch.mobile.store.card">
+      <alias ref="Pure-Edge" tint="main-color"/>
+      <alias ref="Sub-Color-Pure-Edge" inset="1"/>
+    </composed>
+    <composed name="arch.mobile.bag.search" inset="7,4,7,4">
+      <alias ref="Sub-Color-Pure-Edge"/>
+      <grid weightsX="1,0" weightsY="1" inset="0,0,0,10">
+        <alias ref="none"/>
+        <alias ref="ui.icon.search.24" sizeOverwriteH="24" center="true" tint="icon-color"/>
+      </grid>
+    </composed>
+    <composed name="arch.mobile.bag.title">
+      <grid weightsX="0,1" weightsY="0,1" inset="8,15,0,0">
+        <composed sizeOverwriteH="48" sizeOverwriteV="48">
+          <alias ref="Sub-Color-Pure-Edge"/>
+          <alias ref="ui.icon.bag.24" tint="icon-color" inset="12"/>
+        </composed>
+        <alias ref="none"/>
+        <alias ref="none"/>
+        <alias ref="none"/>
+      </grid>
+    </composed>
+    <composed name="arch.mobile.mail.title">
+      <grid weightsX="0,1" weightsY="0,1" inset="8,15,0,0">
+        <composed sizeOverwriteH="48" sizeOverwriteV="48">
+          <alias ref="Sub-Color-Pure-Edge"/>
+          <alias ref="ui.icon.mail.24" tint="icon-color" inset="12"/>
+        </composed>
+        <alias ref="none"/>
+        <alias ref="none"/>
+        <alias ref="none"/>
+      </grid>
+    </composed>
+    <composed name="arch.mobile.gift.title">
+      <grid weightsX="0,1" weightsY="0,1" inset="8,15,0,0">
+        <composed sizeOverwriteH="48" sizeOverwriteV="48">
+          <alias ref="Sub-Color-Pure-Edge"/>
+          <alias ref="ui.icon.gift.24" tint="icon-color" inset="12"/>
+        </composed>
+        <alias ref="none"/>
+        <alias ref="none"/>
+        <alias ref="none"/>
+      </grid>
+    </composed>
+  </images>
+  <theme name="mobile-inventory-tabbedframe" ref="mobile-inventory-tabbedframe" overwrite="true">
+    <param name="background"><image>arch.management.frame</image></param>
+    <param name="titleAreaTop"><int>0</int></param>
+    <param name="titleAreaLeft"><int>0</int></param>
+    <param name="titleAreaBottom"><int>64</int></param>
+    <param name="closeButtonY"><int>0</int></param>
+    <theme name="title" ref="title">
+      <param name="background"><image>arch.mobile.bag.title</image></param>
+      <param name="font"><font>arch-drawer-title</font></param>
+      <param name="border"><border>0,76,0,0</border></param>
+      <param name="textAlignment"><enum type="alignment">LEFT</enum></param>
+    </theme>
+    <theme name="closeButton" ref="closeButton">
+      <param name="background"><image>arch.mods.close</image></param>
+    </theme>
+    <theme name="dialoglayout" ref="dialoglayout">
+      <param name="border"><border>70,8,8,8</border></param>
+      <theme name="tabbedpane" ref="tabbedpane">
+        <theme name="tabbox" ref="tabbox">
+          <theme name="tabbutton" ref="tabbutton">
+            <param name="background"><image>arch.mobile.chat.tab</image></param>
+            <param name="font"><font>arch-drawer-title</font></param>
+          </theme>
+        </theme>
+        <theme name="container" ref="container">
+          <theme name="dialoglayout" ref="dialoglayout">
+            <theme name="scrollpane" ref="scrollpane">
+              <theme name="dialoglayout" ref="dialoglayout">
+                <theme name="label" ref="label">
+                  <param name="font"><font>arch-drawer-title</font></param>
+                  <param name="border"><border>4,6</border></param>
+                </theme>
+              </theme>
+            </theme>
+          </theme>
+        </theme>
+      </theme>
+    </theme>
+    <theme name="label" ref="label">
+      <param name="font"><font>arch-drawer-title</font></param>
+    </theme>
+    <theme name="editfield" ref="editfield">
+      <param name="background"><image>arch.mobile.bag.search</image></param>
+      <param name="border"><border>8,16,8,44</border></param>
+      <theme name="renderer" ref="renderer">
+        <param name="font"><font>arch-drawer-title</font></param>
+      </theme>
+    </theme>
+  </theme>
+  <theme name="inventory-button" ref="inventory-button" overwrite="true" allowWildcard="true">
+    <param name="font"><font>arch-drawer-title</font></param>
+    <param name="background"><image>arch.mobile.button</image></param>
+  </theme>
+  <theme name="inventory-item-info" ref="inventory-item-info" overwrite="true" allowWildcard="true">
+    <theme name="label" ref="label">
+      <param name="font"><font>arch-drawer-title</font></param>
+    </theme>
+    <theme name="scrollpane" ref="scrollpane">
+      <theme name="label" ref="label">
+        <param name="font"><font>arch-mobile-tip</font></param>
+      </theme>
+    </theme>
+    <theme name="button" ref="button">
+      <param name="background"><image>arch.mobile.button</image></param>
+      <param name="font"><font>arch-drawer-title</font></param>
+    </theme>
+  </theme>
+  <theme name="mail-window" ref="mail-window" overwrite="true">
+    <param name="background"><image>arch.management.frame</image></param>
+    <param name="titleAreaTop"><int>0</int></param>
+    <param name="titleAreaLeft"><int>0</int></param>
+    <param name="titleAreaBottom"><int>64</int></param>
+    <param name="closeButtonY"><int>0</int></param>
+    <theme name="title" ref="title">
+      <param name="background"><image>arch.mobile.mail.title</image></param>
+      <param name="font"><font>arch-drawer-title</font></param>
+      <param name="border"><border>0,76,0,0</border></param>
+      <param name="textAlignment"><enum type="alignment">LEFT</enum></param>
+    </theme>
+    <theme name="closeButton" ref="closeButton">
+      <param name="background"><image>arch.mods.close</image></param>
+    </theme>
+    <theme name="dialoglayout" ref="dialoglayout">
+      <param name="border"><border>66,6,6,6</border></param>
+      <theme name="tabbedpane" ref="tabbedpane">
+        <theme name="tabbox" ref="tabbox">
+          <theme name="tabbutton" ref="tabbutton">
+            <param name="background"><image>arch.mobile.chat.tab</image></param>
+            <param name="font"><font>arch-drawer-title</font></param>
+          </theme>
+          <param name="border"><border>0,10,0,6</border></param>
+        </theme>
+        <theme name="container" ref="container">
+          <theme name="dialoglayout" ref="dialoglayout">
+            <theme name="label" ref="label">
+              <param name="font"><font>arch-drawer-title</font></param>
+            </theme>
+            <theme name="button-small2" ref="button-small2">
+              <param name="background"><image>arch.mobile.button</image></param>
+              <param name="font"><font>arch-mobile-tip</font></param>
+            </theme>
+          </theme>
+        </theme>
+      </theme>
+    </theme>
+  </theme>
+  <theme name="mail-inner" ref="mail-inner" overwrite="true" allowWildcard="true">
+    <theme name="dialoglayout" ref="dialoglayout">
+      <param name="unreadRowBackground"><image>arch.mobile.header</image></param>
+      <param name="contentRowBackground"><image>arch.mobile.button</image></param>
+      <theme name="mail-header-label" ref="mail-header-label">
+        <param name="font"><font>arch-mobile-tip</font></param>
+      </theme>
+      <theme name="mail-row-sender" ref="mail-row-sender">
+        <param name="font"><font>arch-drawer-title</font></param>
+      </theme>
+      <theme name="mail-row-subject" ref="mail-row-subject">
+        <param name="font"><font>arch-mobile-tip</font></param>
+      </theme>
+      <theme name="mail-row-date" ref="mail-row-date">
+        <param name="font"><font>arch-mobile-tip</font></param>
+      </theme>
+      <theme name="label" ref="label">
+        <param name="font"><font>arch-drawer-title</font></param>
+      </theme>
+      <theme name="label-field" ref="label-field">
+        <param name="font"><font>arch-mobile-tip</font></param>
+      </theme>
+      <theme name="label-title" ref="label-title">
+        <param name="font"><font>arch-mobile-tip</font></param>
+      </theme>
+      <theme name="label-value" ref="label-value">
+        <param name="font"><font>arch-mobile-tip</font></param>
+      </theme>
+      <theme name="button" ref="button">
+        <param name="font"><font>arch-drawer-title</font></param>
+        <param name="background"><image>arch.mobile.button</image></param>
+      </theme>
+      <theme name="button-small2" ref="button-small2">
+        <param name="font"><font>arch-drawer-title</font></param>
+        <param name="background"><image>arch.mobile.button</image></param>
+      </theme>
+      <theme name="editfield" ref="editfield">
+        <param name="background"><image>arch.key</image></param>
+      </theme>
+      <theme name="scrollpane" ref="scrollpane">
+        <theme name="editfield" ref="editfield">
+          <param name="background"><image>arch.key</image></param>
+        </theme>
+      </theme>
+    </theme>
+  </theme>
+  <theme name="read-mail" ref="read-mail" overwrite="true">
+    <theme name="dialoglayout" ref="dialoglayout">
+      <param name="unreadRowBackground"><image>arch.mobile.header</image></param>
+      <param name="contentRowBackground"><image>arch.mobile.button</image></param>
+      <theme name="mail-header-label" ref="mail-header-label">
+        <param name="font"><font>arch-mobile-tip</font></param>
+      </theme>
+      <theme name="mail-row-sender" ref="mail-row-sender">
+        <param name="font"><font>arch-drawer-title</font></param>
+      </theme>
+      <theme name="mail-row-subject" ref="mail-row-subject">
+        <param name="font"><font>arch-mobile-tip</font></param>
+      </theme>
+      <theme name="mail-row-date" ref="mail-row-date">
+        <param name="font"><font>arch-mobile-tip</font></param>
+      </theme>
+      <theme name="label" ref="label">
+        <param name="font"><font>arch-drawer-title</font></param>
+      </theme>
+      <theme name="label-field" ref="label-field">
+        <param name="font"><font>arch-mobile-tip</font></param>
+      </theme>
+      <theme name="label-title" ref="label-title">
+        <param name="font"><font>arch-mobile-tip</font></param>
+      </theme>
+      <theme name="label-value" ref="label-value">
+        <param name="font"><font>arch-mobile-tip</font></param>
+      </theme>
+      <theme name="button" ref="button">
+        <param name="font"><font>arch-drawer-title</font></param>
+        <param name="background"><image>arch.mobile.button</image></param>
+      </theme>
+      <theme name="button-small2" ref="button-small2">
+        <param name="font"><font>arch-drawer-title</font></param>
+        <param name="background"><image>arch.mobile.button</image></param>
+      </theme>
+      <theme name="editfield" ref="editfield">
+        <param name="background"><image>arch.key</image></param>
+      </theme>
+      <theme name="scrollpane" ref="scrollpane">
+        <theme name="editfield" ref="editfield">
+          <param name="background"><image>arch.key</image></param>
+        </theme>
+      </theme>
+    </theme>
+    <theme name="button" ref="button">
+      <param name="font"><font>arch-drawer-title</font></param>
+      <param name="background"><image>arch.mobile.button</image></param>
+    </theme>
+    <theme name="editfield" ref="editfield">
+      <param name="background"><image>arch.key</image></param>
+      <theme name="renderer" ref="renderer">
+        <param name="font"><font>arch-drawer-title</font></param>
+      </theme>
+    </theme>
+    <theme name="body-editfield" ref="body-editfield">
+      <param name="background"><image>arch.key</image></param>
+      <theme name="renderer" ref="renderer">
+        <param name="font"><font>arch-drawer-title</font></param>
+      </theme>
+    </theme>
+  </theme>
+  <theme name="write-mail" ref="write-mail" overwrite="true">
+    <theme name="dialoglayout" ref="dialoglayout">
+      <theme name="mail-header-label" ref="mail-header-label">
+        <param name="font"><font>arch-mobile-tip</font></param>
+      </theme>
+      <theme name="mail-row-sender" ref="mail-row-sender">
+        <param name="font"><font>arch-drawer-title</font></param>
+      </theme>
+      <theme name="mail-row-subject" ref="mail-row-subject">
+        <param name="font"><font>arch-mobile-tip</font></param>
+      </theme>
+      <theme name="mail-row-date" ref="mail-row-date">
+        <param name="font"><font>arch-mobile-tip</font></param>
+      </theme>
+      <theme name="label" ref="label">
+        <param name="font"><font>arch-drawer-title</font></param>
+      </theme>
+      <theme name="label-field" ref="label-field">
+        <param name="font"><font>arch-mobile-tip</font></param>
+      </theme>
+      <theme name="label-title" ref="label-title">
+        <param name="font"><font>arch-mobile-tip</font></param>
+      </theme>
+      <theme name="label-value" ref="label-value">
+        <param name="font"><font>arch-mobile-tip</font></param>
+      </theme>
+      <theme name="button" ref="button">
+        <param name="font"><font>arch-drawer-title</font></param>
+        <param name="background"><image>arch.mobile.button</image></param>
+      </theme>
+      <theme name="button-small2" ref="button-small2">
+        <param name="font"><font>arch-drawer-title</font></param>
+        <param name="background"><image>arch.mobile.button</image></param>
+      </theme>
+      <theme name="editfield" ref="editfield">
+        <param name="background"><image>arch.key</image></param>
+        <theme name="renderer" ref="renderer">
+          <param name="font"><font>arch-drawer-title</font></param>
+        </theme>
+      </theme>
+      <theme name="scrollpane" ref="scrollpane">
+        <theme name="editfield" ref="editfield">
+          <param name="background"><image>arch.key</image></param>
+          <theme name="renderer" ref="renderer">
+            <param name="font"><font>arch-drawer-title</font></param>
+          </theme>
+        </theme>
+      </theme>
+      <theme name="mobile-bottom-button" ref="mobile-bottom-button">
+        <param name="font"><font>arch-drawer-title</font></param>
+        <param name="background"><image>arch.mobile.button</image></param>
+      </theme>
+    </theme>
+  </theme>
+  <theme name="mobile-gameshop" ref="mobile-gameshop" overwrite="true">
+    <param name="background"><image>arch.management.frame</image></param>
+    <param name="titleAreaTop"><int>0</int></param>
+    <param name="titleAreaLeft"><int>0</int></param>
+    <param name="titleAreaBottom"><int>64</int></param>
+    <param name="closeButtonY"><int>0</int></param>
+    <theme name="title" ref="title">
+      <param name="background"><image>arch.mobile.gift.title</image></param>
+      <param name="font"><font>arch-drawer-title</font></param>
+      <param name="border"><border>0,76,0,0</border></param>
+      <param name="textAlignment"><enum type="alignment">LEFT</enum></param>
+    </theme>
+    <theme name="closeButton" ref="closeButton">
+      <param name="background"><image>arch.mods.close</image></param>
+    </theme>
+    <theme name="dialoglayout" ref="dialoglayout">
+      <param name="border"><border>44,6,64,6</border></param>
+      <theme name="tabbedpane" ref="tabbedpane">
+        <theme name="tabbox" ref="tabbox">
+          <theme name="tabbutton" ref="tabbutton">
+            <param name="background"><image>arch.mobile.chat.tab</image></param>
+            <param name="font"><font>arch-drawer-title</font></param>
+          </theme>
+        </theme>
+        <theme name="container" ref="container">
+          <theme name="dialoglayout" ref="dialoglayout">
+            <theme name="dialoglayout" ref="dialoglayout">
+              <theme name="tabbedpane" ref="tabbedpane">
+                <theme name="tabbox" ref="tabbox">
+                  <theme name="tabbutton" ref="tabbutton">
+                    <param name="background"><image>arch.mobile.chat.tab</image></param>
+                    <param name="font"><font>arch-drawer-title</font></param>
+                  </theme>
+                </theme>
+              </theme>
+            </theme>
+          </theme>
+        </theme>
+      </theme>
+    </theme>
+    <theme name="points" ref="points">
+      <param name="font"><font>arch-drawer-title</font></param>
+    </theme>
+    <theme name="sortby" ref="sortby">
+      <param name="font"><font>arch-drawer-title</font></param>
+    </theme>
+    <theme name="combobox" ref="combobox">
+      <param name="background"><image>arch.mobile.button</image></param>
+      <param name="font"><font>arch-drawer-title</font></param>
+      <theme name="display" ref="display">
+        <param name="font"><font>arch-drawer-title</font></param>
+      </theme>
+    </theme>
+    <theme name="button" ref="button">
+      <param name="background"><image>arch.mobile.button</image></param>
+      <param name="font"><font>arch-drawer-title</font></param>
+    </theme>
+  </theme>
+  <theme name="gameshop-item" ref="gameshop-item" overwrite="true" allowWildcard="true">
+    <param name="background"><image>arch.mobile.store.card</image></param>
+    <theme name="button" ref="button">
+      <param name="font"><font>arch-drawer-title</font></param>
+      <param name="background"><image>arch.mobile.button</image></param>
+    </theme>
+    <theme name="item-name" ref="item-name">
+      <param name="font"><font>arch-drawer-title</font></param>
+    </theme>
+  </theme>
+  <theme name="gameshop-item-limited" ref="gameshop-item-limited" overwrite="true" allowWildcard="true">
+    <param name="background"><image>arch.mobile.store.card</image></param>
+    <theme name="button" ref="button">
+      <param name="font"><font>arch-drawer-title</font></param>
+      <param name="background"><image>arch.mobile.button</image></param>
+    </theme>
+    <theme name="item-name" ref="item-name">
+      <param name="font"><font>arch-drawer-title</font></param>
+    </theme>
+    <theme name="limited-time" ref="limited-time">
+      <param name="font"><font>arch-mobile-tip</font></param>
+      <param name="background"><image>ui-button.default</image></param>
+    </theme>
+  </theme>
+  <theme name="gameshop-item-seasonal" ref="gameshop-item-seasonal" overwrite="true" allowWildcard="true">
+    <param name="background"><image>arch.mobile.store.card</image></param>
+    <theme name="button" ref="button">
+      <param name="font"><font>arch-drawer-title</font></param>
+      <param name="background"><image>arch.mobile.button</image></param>
+    </theme>
+    <theme name="item-name" ref="item-name">
+      <param name="font"><font>arch-drawer-title</font></param>
+    </theme>
+    <theme name="limited-time" ref="limited-time">
+      <param name="font"><font>arch-mobile-tip</font></param>
+      <param name="background"><image>ui-button.default</image></param>
+    </theme>
+  </theme>
+  <theme name="gameshop-item-sale" ref="gameshop-item-sale" overwrite="true" allowWildcard="true">
+    <param name="background"><image>arch.mobile.store.card</image></param>
+    <theme name="button" ref="button">
+      <param name="font"><font>arch-drawer-title</font></param>
+      <param name="background"><image>arch.mobile.button</image></param>
+    </theme>
+    <theme name="item-name" ref="item-name">
+      <param name="font"><font>arch-drawer-title</font></param>
+    </theme>
+    <theme name="limited-time" ref="limited-time">
+      <param name="font"><font>arch-mobile-tip</font></param>
+      <param name="background"><image>ui-button.default</image></param>
+    </theme>
+  </theme>
+  <theme name="gameshop-item-new" ref="gameshop-item-new" overwrite="true" allowWildcard="true">
+    <param name="background"><image>arch.mobile.store.card</image></param>
+    <theme name="button" ref="button">
+      <param name="font"><font>arch-drawer-title</font></param>
+      <param name="background"><image>arch.mobile.button</image></param>
+    </theme>
+    <theme name="item-name" ref="item-name">
+      <param name="font"><font>arch-drawer-title</font></param>
+    </theme>
+    <theme name="limited-time" ref="limited-time">
+      <param name="font"><font>arch-mobile-tip</font></param>
+      <param name="background"><image>ui-button.default</image></param>
+    </theme>
+  </theme>
+  <theme name="gameshop-item-addon" ref="gameshop-item-addon" overwrite="true">
+    <param name="background"><image>arch.mobile.store.card</image></param>
+    <theme name="dialoglayout" ref="dialoglayout">
+      <theme name="button" ref="button">
+        <param name="font"><font>arch-drawer-title</font></param>
+        <param name="background"><image>arch.mobile.button</image></param>
+      </theme>
+      <theme name="item-name" ref="item-name">
+        <param name="font"><font>arch-drawer-title</font></param>
+      </theme>
+      <theme name="item-name-extra" ref="item-name-extra">
+        <param name="font"><font>arch-mobile-tip</font></param>
+      </theme>
+    </theme>
+  </theme>
+  <theme name="gameshop-item-addon-limited" ref="gameshop-item-addon-limited" overwrite="true">
+    <param name="background"><image>arch.mobile.store.card</image></param>
+    <theme name="dialoglayout" ref="dialoglayout">
+      <theme name="button" ref="button">
+        <param name="font"><font>arch-drawer-title</font></param>
+        <param name="background"><image>arch.mobile.button</image></param>
+      </theme>
+      <theme name="item-name" ref="item-name">
+        <param name="font"><font>arch-drawer-title</font></param>
+      </theme>
+      <theme name="item-name-extra" ref="item-name-extra">
+        <param name="font"><font>arch-mobile-tip</font></param>
+      </theme>
+      <theme name="limited-time" ref="limited-time">
+        <param name="font"><font>arch-mobile-tip</font></param>
+        <param name="background"><image>ui-button.default</image></param>
+      </theme>
+    </theme>
+  </theme>
+  <theme name="gameshop-item-addon-seasonal" ref="gameshop-item-addon-seasonal" overwrite="true">
+    <param name="background"><image>arch.mobile.store.card</image></param>
+    <theme name="dialoglayout" ref="dialoglayout">
+      <theme name="button" ref="button">
+        <param name="font"><font>arch-drawer-title</font></param>
+        <param name="background"><image>arch.mobile.button</image></param>
+      </theme>
+      <theme name="item-name" ref="item-name">
+        <param name="font"><font>arch-drawer-title</font></param>
+      </theme>
+      <theme name="item-name-extra" ref="item-name-extra">
+        <param name="font"><font>arch-mobile-tip</font></param>
+      </theme>
+      <theme name="limited-time" ref="limited-time">
+        <param name="font"><font>arch-mobile-tip</font></param>
+        <param name="background"><image>ui-button.default</image></param>
+      </theme>
+    </theme>
+  </theme>
+  <theme name="gameshop-item-addon-sale" ref="gameshop-item-addon-sale" overwrite="true">
+    <param name="background"><image>arch.mobile.store.card</image></param>
+    <theme name="dialoglayout" ref="dialoglayout">
+      <theme name="button" ref="button">
+        <param name="font"><font>arch-drawer-title</font></param>
+        <param name="background"><image>arch.mobile.button</image></param>
+      </theme>
+      <theme name="item-name" ref="item-name">
+        <param name="font"><font>arch-drawer-title</font></param>
+      </theme>
+      <theme name="item-name-extra" ref="item-name-extra">
+        <param name="font"><font>arch-mobile-tip</font></param>
+      </theme>
+      <theme name="limited-time" ref="limited-time">
+        <param name="font"><font>arch-mobile-tip</font></param>
+        <param name="background"><image>ui-button.default</image></param>
+      </theme>
+    </theme>
+  </theme>
+  <theme name="gameshop-item-addon-new" ref="gameshop-item-addon-new" overwrite="true">
+    <param name="background"><image>arch.mobile.store.card</image></param>
+    <theme name="dialoglayout" ref="dialoglayout">
+      <theme name="button" ref="button">
+        <param name="font"><font>arch-drawer-title</font></param>
+        <param name="background"><image>arch.mobile.button</image></param>
+      </theme>
+      <theme name="item-name" ref="item-name">
+        <param name="font"><font>arch-drawer-title</font></param>
+      </theme>
+      <theme name="item-name-extra" ref="item-name-extra">
+        <param name="font"><font>arch-mobile-tip</font></param>
+      </theme>
+      <theme name="limited-time" ref="limited-time">
+        <param name="font"><font>arch-mobile-tip</font></param>
+        <param name="background"><image>ui-button.default</image></param>
+      </theme>
+    </theme>
+  </theme>
+  <!-- Android summary, Pokedex and encounter tracker -->
+  <images>
+    <composed name="arch.mobile.summary.title">
+      <grid weightsX="0,1" weightsY="0,1" inset="8,15,0,0">
+        <composed sizeOverwriteH="48" sizeOverwriteV="48">
+          <alias ref="Sub-Color-Pure-Edge"/>
+          <alias ref="ui.icon.summary.24" tint="icon-color" inset="12"/>
+        </composed>
+        <alias ref="none"/>
+        <alias ref="none"/>
+        <alias ref="none"/>
+      </grid>
+    </composed>
+    <composed name="arch.mobile.summary.info">
+      <alias ref="arch.mobile.chat.tab"/>
+      <alias ref="mobile.monster.tab1.default" inset="17"/>
+    </composed>
+    <composed name="arch.mobile.summary.history">
+      <alias ref="arch.mobile.chat.tab"/>
+      <alias ref="mobile.monster.tab2.default" inset="17"/>
+    </composed>
+    <composed name="arch.mobile.summary.stats2">
+      <alias ref="arch.mobile.chat.tab"/>
+      <alias ref="mobile.monster.tab3.default" inset="17"/>
+    </composed>
+    <composed name="arch.mobile.summary.attack">
+      <alias ref="arch.mobile.chat.tab"/>
+      <alias ref="mobile.monster.tab4.default" inset="17"/>
+    </composed>
+    <composed name="arch.mobile.summary.stats">
+      <alias ref="arch.mobile.chat.tab"/>
+      <alias ref="mobile.monster.tab5.default" inset="17"/>
+    </composed>
+    <composed name="arch.mobile.summary.stats3">
+      <alias ref="arch.mobile.chat.tab"/>
+      <alias ref="mobile.monster.tab6.default" inset="17"/>
+    </composed>
+    <composed name="arch.mobile.summary.ribbons">
+      <alias ref="arch.mobile.chat.tab"/>
+      <alias ref="mobile.monster.tab7.default" inset="17"/>
+    </composed>
+    <composed name="arch.mobile.summary.stats4">
+      <alias ref="arch.mobile.chat.tab"/>
+      <alias ref="mobile.monster.tab8.default" inset="17"/>
+    </composed>
+    <composed name="arch.mobile.summary.particles">
+      <alias ref="arch.mobile.chat.tab"/>
+      <alias ref="mobile.monster.tab9.default" inset="17"/>
+    </composed>
+    <composed name="arch.mobile.dex.title">
+      <grid weightsX="0,1" weightsY="0,1" inset="8,15,0,0">
+        <composed sizeOverwriteH="48" sizeOverwriteV="48">
+          <alias ref="Sub-Color-Pure-Edge"/>
+          <alias ref="ui.icon.dex.24" tint="icon-color" inset="12"/>
+        </composed>
+        <alias ref="none"/>
+        <alias ref="none"/>
+        <alias ref="none"/>
+      </grid>
+    </composed>
+    <composed name="arch.mobile.encounter.title">
+      <grid weightsX="0,1" weightsY="0,1" inset="8,15,0,0">
+        <composed sizeOverwriteH="48" sizeOverwriteV="48">
+          <alias ref="Sub-Color-Pure-Edge"/>
+          <alias ref="ui.icon.encounter.24" tint="icon-color" inset="12"/>
+        </composed>
+        <alias ref="none"/>
+        <alias ref="none"/>
+        <alias ref="none"/>
+      </grid>
+    </composed>
+  </images>
+  <theme name="monster-frame-mobile" ref="monster-frame-mobile" overwrite="true">
+    <param name="background"><image>arch.management.frame</image></param>
+    <param name="titleAreaTop"><int>0</int></param>
+    <param name="titleAreaLeft"><int>0</int></param>
+    <param name="titleAreaRight"><int>-1</int></param>
+    <param name="titleAreaBottom"><int>64</int></param>
+    <param name="closeButtonY"><int>0</int></param>
+    <theme name="title" ref="title">
+      <param name="background"><image>arch.mobile.summary.title</image></param>
+      <param name="font"><font>arch-drawer-title</font></param>
+      <param name="border"><border>0,76,0,0</border></param>
+      <param name="textAlignment"><enum type="alignment">LEFT</enum></param>
+    </theme>
+    <theme name="closeButton" ref="closeButton">
+      <param name="background"><image>arch.mods.close</image></param>
+    </theme>
+    <theme name="nameplate" ref="nameplate">
+      <theme name="label-level" ref="label-level">
+        <param name="font"><font>arch-drawer-title</font></param>
+      </theme>
+      <theme name="label-monster-name" ref="label-monster-name">
+        <param name="font"><font>arch-drawer-title</font></param>
+      </theme>
+    </theme>
+    <theme name="itemplate" ref="itemplate">
+      <theme name="label" ref="label">
+        <param name="font"><font>arch-drawer-title</font></param>
+      </theme>
+      <theme name="label2" ref="label2">
+        <param name="font"><font>arch-drawer-title</font></param>
+      </theme>
+    </theme>
+    <theme name="tabbedpane" ref="tabbedpane">
+      <theme name="tabbox" ref="tabbox">
+        <param name="border"><border>2,350,2,6</border></param>
+      </theme>
+    </theme>
+  </theme>
+  <theme name="monster-frame-tab-info" ref="monster-frame-tab-info" overwrite="true">
+    <param name="background"><image>arch.mobile.summary.info</image></param>
+  </theme>
+  <theme name="monster-frame-tab-history" ref="monster-frame-tab-history" overwrite="true">
+    <param name="background"><image>arch.mobile.summary.history</image></param>
+  </theme>
+  <theme name="monster-frame-tab-stats2" ref="monster-frame-tab-stats2" overwrite="true">
+    <param name="background"><image>arch.mobile.summary.stats2</image></param>
+  </theme>
+  <theme name="monster-frame-tab-attack" ref="monster-frame-tab-attack" overwrite="true">
+    <param name="background"><image>arch.mobile.summary.attack</image></param>
+  </theme>
+  <theme name="monster-frame-tab-stats" ref="monster-frame-tab-stats" overwrite="true">
+    <param name="background"><image>arch.mobile.summary.stats</image></param>
+  </theme>
+  <theme name="monster-frame-tab-stats3" ref="monster-frame-tab-stats3" overwrite="true">
+    <param name="background"><image>arch.mobile.summary.stats3</image></param>
+  </theme>
+  <theme name="monster-frame-tab-ribbons" ref="monster-frame-tab-ribbons" overwrite="true">
+    <param name="background"><image>arch.mobile.summary.ribbons</image></param>
+  </theme>
+  <theme name="monster-frame-tab-stats4" ref="monster-frame-tab-stats4" overwrite="true">
+    <param name="background"><image>arch.mobile.summary.stats4</image></param>
+  </theme>
+  <theme name="monster-frame-tab-particles" ref="monster-frame-tab-particles" overwrite="true">
+    <param name="background"><image>arch.mobile.summary.particles</image></param>
+  </theme>
+  <theme name="label-monster-area" ref="label-monster-area" overwrite="true">
+    <theme name="label-monster-title" ref="label-monster-title">
+      <param name="font"><font>arch-drawer-title</font></param>
+      <param name="background"><image>none</image></param>
+    </theme>
+    <theme name="label-monster-title-full" ref="label-monster-title-full">
+      <param name="font"><font>arch-drawer-title</font></param>
+      <param name="background"><image>none</image></param>
+    </theme>
+    <theme name="label-monster-value" ref="label-monster-value">
+      <param name="font"><font>arch-mobile-tip</font></param>
+      <param name="background"><image>ui-button.default</image></param>
+    </theme>
+    <theme name="label-monster-value-center" ref="label-monster-value-center">
+      <param name="font"><font>arch-mobile-tip</font></param>
+      <param name="background"><image>ui-button.default</image></param>
+    </theme>
+    <theme name="label-monster-value-tooltip" ref="label-monster-value-tooltip">
+      <param name="font"><font>arch-mobile-tip</font></param>
+      <param name="background"><image>ui-button.default</image></param>
+    </theme>
+    <theme name="label-monster-desc" ref="label-monster-desc">
+      <param name="font"><font>arch-mobile-tip</font></param>
+      <param name="background"><image>ui-button.default</image></param>
+    </theme>
+    <theme name="label-monster-ability-desc" ref="label-monster-ability-desc">
+      <param name="font"><font>arch-mobile-tip</font></param>
+      <param name="background"><image>ui-button.default</image></param>
+    </theme>
+    <theme name="button" ref="button">
+      <param name="font"><font>arch-drawer-title</font></param>
+      <param name="background"><image>arch.mobile.button</image></param>
+    </theme>
+  </theme>
+  <theme name="monsterframe-xp-progressbar" ref="monsterframe-xp-progressbar" overwrite="true" allowWildcard="true">
+    <param name="background"><image>ui-button.default</image></param>
+    <param name="overlay"><image>none</image></param>
+    <param name="progressImage"><image>Gradient</image></param>
+  </theme>
+  <theme name="monsterdex-frame" ref="monsterdex-frame" overwrite="true">
+    <param name="background"><image>arch.management.frame</image></param>
+    <param name="titleAreaTop"><int>0</int></param>
+    <param name="titleAreaLeft"><int>0</int></param>
+    <param name="titleAreaBottom"><int>64</int></param>
+    <param name="closeButtonY"><int>0</int></param>
+    <theme name="title" ref="title">
+      <param name="background"><image>arch.mobile.dex.title</image></param>
+      <param name="font"><font>arch-drawer-title</font></param>
+      <param name="border"><border>0,76,0,0</border></param>
+      <param name="textAlignment"><enum type="alignment">LEFT</enum></param>
+    </theme>
+    <theme name="closeButton" ref="closeButton">
+      <param name="background"><image>arch.mods.close</image></param>
+    </theme>
+    <theme name="tabbedpane" ref="tabbedpane">
+      <theme name="tabbox" ref="tabbox">
+        <theme name="tabbutton" ref="tabbutton">
+          <param name="background"><image>arch.mobile.chat.tab</image></param>
+          <param name="font"><font>arch-drawer-title</font></param>
+        </theme>
+      </theme>
+      <theme name="container" ref="container">
+        <theme name="dialoglayout" ref="dialoglayout">
+          <theme name="button" ref="button">
+            <param name="font"><font>arch-drawer-title</font></param>
+            <param name="background"><image>arch.mobile.button</image></param>
+          </theme>
+        </theme>
+      </theme>
+    </theme>
+    <theme name="dialoglayout" ref="dialoglayout">
+      <param name="border"><border>50,20,5,6</border></param>
+      <theme name="pager" ref="pager">
+        <theme name="button" ref="button">
+          <param name="font"><font>arch-mobile-tip</font></param>
+          <param name="background"><image>arch.mobile.button</image></param>
+        </theme>
+      </theme>
+      <theme name="label" ref="label">
+        <param name="font"><font>arch-drawer-title</font></param>
+      </theme>
+      <theme name="combobox" ref="combobox">
+        <param name="font"><font>arch-drawer-title</font></param>
+        <param name="background"><image>arch.mobile.button</image></param>
+      </theme>
+      <theme name="combobox-small" ref="combobox-small">
+        <param name="font"><font>arch-drawer-title</font></param>
+        <param name="background"><image>arch.mobile.button</image></param>
+      </theme>
+    </theme>
+  </theme>
+  <theme name="monstergear-pic" ref="monstergear-pic" overwrite="true">
+    <param name="background"><image>arch.key</image></param>
+    <param name="font"><font>arch-drawer-title</font></param>
+  </theme>
+  <theme name="monsterdex-button" ref="monsterdex-button" overwrite="true" allowWildcard="true">
+    <param name="background"><image>PokeDex-Button</image></param>
+    <param name="font"><font>arch-mobile-tip</font></param>
+  </theme>
+  <theme name="monsterdex-button-caught" ref="monsterdex-button-caught" overwrite="true" allowWildcard="true">
+    <param name="background"><image>PokeDex-Caught</image></param>
+    <param name="font"><font>arch-mobile-tip</font></param>
+  </theme>
+  <theme name="monsterdex-button-caught-ot" ref="monsterdex-button-caught-ot" overwrite="true" allowWildcard="true">
+    <param name="background"><image>PokeDex-Caught-OT</image></param>
+    <param name="font"><font>arch-mobile-tip</font></param>
+  </theme>
+  <theme name="monsterdex-button-caught-alpha" ref="monsterdex-button-caught-alpha" overwrite="true" allowWildcard="true">
+    <param name="background"><image>PokeDex-Caught-Alpha</image></param>
+    <param name="font"><font>arch-mobile-tip</font></param>
+  </theme>
+  <theme name="monsterdex-button-caught-shiny" ref="monsterdex-button-caught-shiny" overwrite="true" allowWildcard="true">
+    <param name="background"><image>PokeDex-Caught-Shiny</image></param>
+    <param name="font"><font>arch-mobile-tip</font></param>
+  </theme>
+  <theme name="monsterdex-button-caught-costume" ref="monsterdex-button-caught-costume" overwrite="true" allowWildcard="true">
+    <param name="background"><image>PokeDex-Caught-Costume</image></param>
+    <param name="font"><font>arch-mobile-tip</font></param>
+  </theme>
+  <theme name="label-title-dex" ref="label-title-dex" overwrite="true" allowWildcard="true">
+    <param name="font"><font>arch-drawer-title</font></param>
+    <param name="background"><image>ui-button.default</image></param>
+  </theme>
+  <theme name="label-title-dex-long" ref="label-title-dex-long" overwrite="true" allowWildcard="true">
+    <param name="font"><font>arch-mobile-tip</font></param>
+    <param name="background"><image>ui-button.default</image></param>
+  </theme>
+  <theme name="label-title-dex-small" ref="label-title-dex-small" overwrite="true" allowWildcard="true">
+    <param name="font"><font>arch-mobile-tip</font></param>
+    <param name="background"><image>ui-button.default</image></param>
+  </theme>
+  <theme name="label-title-dex-type" ref="label-title-dex-type" overwrite="true" allowWildcard="true">
+    <param name="font"><font>arch-mobile-tip</font></param>
+    <param name="background"><image>ui-button.default</image></param>
+  </theme>
+  <theme name="label-title-dex-smallest" ref="label-title-dex-smallest" overwrite="true" allowWildcard="true">
+    <param name="font"><font>arch-mobile-tip</font></param>
+    <param name="background"><image>ui-button.default</image></param>
+  </theme>
+  <theme name="label-title-dex-medium" ref="label-title-dex-medium" overwrite="true" allowWildcard="true">
+    <param name="font"><font>arch-mobile-tip</font></param>
+    <param name="background"><image>ui-button.default</image></param>
+  </theme>
+  <theme name="label-title-dex-name" ref="label-title-dex-name" overwrite="true" allowWildcard="true">
+    <param name="font"><font>arch-mobile-tip</font></param>
+    <param name="background"><image>ui-button.default</image></param>
+  </theme>
+  <theme name="label-value-dex" ref="label-value-dex" overwrite="true" allowWildcard="true">
+    <param name="font"><font>arch-mobile-tip</font></param>
+    <param name="background"><image>arch.key</image></param>
+  </theme>
+  <theme name="label-value-dex-long" ref="label-value-dex-long" overwrite="true" allowWildcard="true">
+    <param name="font"><font>arch-mobile-tip</font></param>
+    <param name="background"><image>arch.key</image></param>
+  </theme>
+  <theme name="label-value-dex-small" ref="label-value-dex-small" overwrite="true" allowWildcard="true">
+    <param name="font"><font>arch-mobile-tip</font></param>
+    <param name="background"><image>arch.key</image></param>
+  </theme>
+  <theme name="label-value-dex-type" ref="label-value-dex-type" overwrite="true" allowWildcard="true">
+    <param name="font"><font>arch-mobile-tip</font></param>
+    <param name="background"><image>arch.key</image></param>
+  </theme>
+  <theme name="label-value-dex-smallest" ref="label-value-dex-smallest" overwrite="true" allowWildcard="true">
+    <param name="font"><font>arch-mobile-tip</font></param>
+    <param name="background"><image>arch.key</image></param>
+  </theme>
+  <theme name="label-value-dex-medium" ref="label-value-dex-medium" overwrite="true" allowWildcard="true">
+    <param name="font"><font>arch-mobile-tip</font></param>
+    <param name="background"><image>arch.key</image></param>
+  </theme>
+  <theme name="label-value-dex-name" ref="label-value-dex-name" overwrite="true" allowWildcard="true">
+    <param name="font"><font>arch-mobile-tip</font></param>
+    <param name="background"><image>arch.key</image></param>
+  </theme>
+  <theme name="label-value-dex2" ref="label-value-dex2" overwrite="true" allowWildcard="true">
+    <param name="font"><font>arch-mobile-tip</font></param>
+    <param name="background"><image>arch.key</image></param>
+  </theme>
+  <theme name="encounter-counter-frame" ref="encounter-counter-frame" overwrite="true">
+    <param name="background"><image>arch.management.frame</image></param>
+    <param name="titleAreaTop"><int>0</int></param>
+    <param name="titleAreaLeft"><int>0</int></param>
+    <param name="titleAreaBottom"><int>64</int></param>
+    <param name="closeButtonY"><int>0</int></param>
+    <theme name="title" ref="title">
+      <param name="background"><image>arch.mobile.encounter.title</image></param>
+      <param name="font"><font>arch-drawer-title</font></param>
+      <param name="border"><border>0,76,0,0</border></param>
+      <param name="textAlignment"><enum type="alignment">LEFT</enum></param>
+    </theme>
+    <theme name="closeButton" ref="closeButton">
+      <param name="background"><image>arch.mods.close</image></param>
+    </theme>
+    <param name="border"><border>72,8,6,8</border></param>
+    <param name="maxHeight"><int>32767</int></param>
+    <theme name="tabbedpane" ref="tabbedpane">
+      <theme name="tabbox" ref="tabbox">
+        <theme name="tabbutton" ref="tabbutton">
+          <param name="background"><image>arch.mobile.chat.tab</image></param>
+          <param name="font"><font>arch-drawer-title</font></param>
+        </theme>
+      </theme>
+      <theme name="container" ref="container">
+        <theme name="encounter-counter-summary" ref="encounter-counter-summary">
+          <theme name="label" ref="label">
+            <param name="font"><font>arch-drawer-title</font></param>
+          </theme>
+          <theme name="combobox" ref="combobox">
+            <param name="background"><image>arch.mobile.button</image></param>
+            <param name="font"><font>arch-drawer-title</font></param>
+          </theme>
+          <theme name="cell-right" ref="cell-right">
+            <param name="minWidth"><int>140</int></param>
+            <param name="font"><font>arch-drawer-title</font></param>
+            <param name="background"><image>arch.key</image></param>
+          </theme>
+          <theme name="scrollpane" ref="scrollpane">
+            <theme name="header-column" ref="header-column">
+              <param name="font"><font>arch-mobile-tip</font></param>
+              <param name="background"><image>ui-button.default</image></param>
+            </theme>
+            <theme name="header-column-sort-default" ref="header-column-sort-default">
+              <param name="font"><font>arch-mobile-tip</font></param>
+              <param name="background"><image>ui-button.default</image></param>
+            </theme>
+            <theme name="header-column-sort-desc" ref="header-column-sort-desc">
+              <param name="font"><font>arch-mobile-tip</font></param>
+              <param name="background"><image>ui-button.default</image></param>
+            </theme>
+            <theme name="header-column-sort-asc" ref="header-column-sort-asc">
+              <param name="font"><font>arch-mobile-tip</font></param>
+              <param name="background"><image>ui-button.default</image></param>
+            </theme>
+            <theme name="cell" ref="cell">
+              <param name="font"><font>arch-drawer-title</font></param>
+              <param name="background"><image>arch.key</image></param>
+            </theme>
+            <theme name="cell-center" ref="cell-center">
+              <param name="font"><font>arch-drawer-title</font></param>
+              <param name="background"><image>arch.key</image></param>
+            </theme>
+            <theme name="cell-button" ref="cell-button">
+              <param name="font"><font>arch-drawer-title</font></param>
+              <param name="background"><image>arch.mobile.button</image></param>
+            </theme>
+          </theme>
+        </theme>
+        <theme name="encounter-counter-history" ref="encounter-counter-history">
+          <theme name="label" ref="label">
+            <param name="font"><font>arch-drawer-title</font></param>
+          </theme>
+          <theme name="combobox" ref="combobox">
+            <param name="background"><image>arch.mobile.button</image></param>
+            <param name="font"><font>arch-drawer-title</font></param>
+          </theme>
+          <theme name="cell-right" ref="cell-right">
+            <param name="minWidth"><int>140</int></param>
+            <param name="font"><font>arch-drawer-title</font></param>
+            <param name="background"><image>arch.key</image></param>
+          </theme>
+          <theme name="scrollpane" ref="scrollpane">
+            <theme name="header-column" ref="header-column">
+              <param name="font"><font>arch-mobile-tip</font></param>
+              <param name="background"><image>ui-button.default</image></param>
+            </theme>
+            <theme name="header-column-sort-default" ref="header-column-sort-default">
+              <param name="font"><font>arch-mobile-tip</font></param>
+              <param name="background"><image>ui-button.default</image></param>
+            </theme>
+            <theme name="header-column-sort-desc" ref="header-column-sort-desc">
+              <param name="font"><font>arch-mobile-tip</font></param>
+              <param name="background"><image>ui-button.default</image></param>
+            </theme>
+            <theme name="header-column-sort-asc" ref="header-column-sort-asc">
+              <param name="font"><font>arch-mobile-tip</font></param>
+              <param name="background"><image>ui-button.default</image></param>
+            </theme>
+            <theme name="cell" ref="cell">
+              <param name="font"><font>arch-drawer-title</font></param>
+              <param name="background"><image>arch.key</image></param>
+            </theme>
+          </theme>
+        </theme>
+      </theme>
+    </theme>
+  </theme>
+  <!-- Use the desktop ball artwork with the same accent as the card and bars. -->
+  <images file="../../theme/res/custom/counter/Pokeball-Icon2.png" filter="linear">
+    <area name="arch.mobile.ball.fill" xywh="0,0,32,32" tint="main-color"/>
+    <composed name="arch.mobile.ball" sizeOverwriteH="16" sizeOverwriteV="16">
+      <alias ref="arch.mobile.ball.fill"/>
+      <alias ref="arch.ball.outline"/>
+    </composed>
+  </images>
+  <theme name="hud-encounter-card-icon" ref="hud-encounter-card-icon" overwrite="true">
+    <param name="image"><image>arch.mobile.ball</image></param>
+    <param name="tint"><select><color>ui.color.white@100</color></select></param>
+  </theme>
+  <theme name="hud-encounter-card-type" ref="hud-encounter-card-type" overwrite="true">
+    <param name="font"><font>arch-mobile-tip</font></param>
+  </theme>
+  <theme name="hud-encounter-card-total" ref="hud-encounter-card-total" overwrite="true">
+    <param name="font"><font>arch-mobile-tip</font></param>
+  </theme>
+  <!-- Android party preview, social, team, GTL and trade -->
+  <images>
+    <composed name="arch.mobile.party.details">
+      <alias ref="Sub-Color-Pure-Edge"/>
+      <grid weightsX="1" weightsY="0,1" inset="4">
+        <alias ref="arch.mobile.header" sizeOverwriteV="88"/>
+        <alias ref="none"/>
+      </grid>
+    </composed>
+    <alias name="arch.mobile.party.rule" ref="white.background" tint="main-color"/>
+    <alias name="arch.mobile.slot" ref="arch.mobile.button" inset="3"/>
+    <alias name="arch.mobile.toolbar" ref="arch.mobile.button" inset="5,2"/>
+    <alias name="arch.mobile.action" ref="arch.mobile.button" inset="1"/>
+    <composed name="arch.mobile.map.title">
+      <grid weightsX="0,1" weightsY="0,1" inset="8,15,0,0">
+        <composed sizeOverwriteH="48" sizeOverwriteV="48">
+          <alias ref="Sub-Color-Pure-Edge"/>
+          <alias ref="ui.icon.map.24" tint="icon-color" inset="12"/>
+        </composed>
+        <alias ref="none"/>
+        <alias ref="none"/>
+        <alias ref="none"/>
+      </grid>
+    </composed>
+    <composed name="arch.mobile.friends.title">
+      <grid weightsX="0,1" weightsY="0,1" inset="8,15,0,0">
+        <composed sizeOverwriteH="48" sizeOverwriteV="48">
+          <alias ref="Sub-Color-Pure-Edge"/>
+          <alias ref="ui.icon.friends.24" tint="icon-color" inset="12"/>
+        </composed>
+        <alias ref="none"/>
+        <alias ref="none"/>
+        <alias ref="none"/>
+      </grid>
+    </composed>
+    <composed name="arch.mobile.team.title">
+      <grid weightsX="0,1" weightsY="0,1" inset="8,15,0,0">
+        <composed sizeOverwriteH="48" sizeOverwriteV="48">
+          <alias ref="Sub-Color-Pure-Edge"/>
+          <alias ref="ui.icon.team.24" tint="icon-color" inset="12"/>
+        </composed>
+        <alias ref="none"/>
+        <alias ref="none"/>
+        <alias ref="none"/>
+      </grid>
+    </composed>
+    <composed name="arch.mobile.gtl.title">
+      <grid weightsX="0,1" weightsY="0,1" inset="8,15,0,0">
+        <composed sizeOverwriteH="48" sizeOverwriteV="48">
+          <alias ref="Sub-Color-Pure-Edge"/>
+          <alias ref="ui.icon.gtl.24" tint="icon-color" inset="12"/>
+        </composed>
+        <alias ref="none"/>
+        <alias ref="none"/>
+        <alias ref="none"/>
+      </grid>
+    </composed>
+    <composed name="arch.mobile.swap.title">
+      <grid weightsX="0,1" weightsY="0,1" inset="8,15,0,0">
+        <composed sizeOverwriteH="48" sizeOverwriteV="48">
+          <alias ref="Sub-Color-Pure-Edge"/>
+          <alias ref="ui.icon.swap.24" tint="icon-color" inset="12"/>
+        </composed>
+        <alias ref="none"/>
+        <alias ref="none"/>
+        <alias ref="none"/>
+      </grid>
+    </composed>
+  </images>
+  <theme name="hud-party-card" ref="hud-party-card" overwrite="true" allowWildcard="true">
+    <param name="background"><image>arch.mobile.party.details</image></param>
+    <theme name="tile" ref="tile">
+      <param name="background"><image>arch.key</image></param>
+    </theme>
+    <theme name="slot" ref="slot">
+      <param name="background"><image>arch.key</image></param>
+    </theme>
+    <theme name="name" ref="name">
+      <param name="font"><font>arch-drawer-title</font></param>
+    </theme>
+    <theme name="level" ref="level">
+      <param name="font"><font>arch-mobile-tip</font></param>
+    </theme>
+    <theme name="move" ref="move">
+      <param name="font"><font>arch-mobile-tip</font></param>
+    </theme>
+    <theme name="value" ref="value">
+      <param name="font"><font>arch-mobile-tip</font></param>
+    </theme>
+    <theme name="exp-value" ref="exp-value">
+      <param name="font"><font>arch-mobile-tip</font></param>
+    </theme>
+    <theme name="nature" ref="nature">
+      <param name="font"><font>arch-mobile-tip</font></param>
+    </theme>
+    <theme name="item" ref="item">
+      <param name="font"><font>arch-mobile-tip</font></param>
+    </theme>
+    <theme name="item-caption" ref="item-caption">
+      <param name="font"><font>arch-mobile-tip</font></param>
+    </theme>
+    <theme name="label" ref="label">
+      <param name="font"><font>arch-mobile-tip</font></param>
+    </theme>
+    <theme name="suffix" ref="suffix">
+      <param name="font"><font>arch-mobile-tip</font></param>
+    </theme>
+    <theme name="head" ref="head">
+      <param name="font"><font>arch-mobile-tip</font></param>
+    </theme>
+    <theme name="caption" ref="caption">
+      <param name="font"><font>arch-mobile-tip</font></param>
+    </theme>
+    <theme name="divider" ref="divider">
+      <param name="background"><image>arch.mobile.party.rule</image></param>
+    </theme>
+  </theme>
+  <theme name="hud-party-sheet-panel" ref="hud-party-sheet-panel" overwrite="true" allowWildcard="true">
+    <param name="background"><image>arch.mobile.side</image></param>
+  </theme>
+  <theme name="hud-party-sheet-seam" ref="hud-party-sheet-seam" overwrite="true" allowWildcard="true">
+    <param name="background"><image>arch.mobile.party.rule</image></param>
+  </theme>
+  <theme name="hud-party-sheet-caption" ref="hud-party-sheet-caption" overwrite="true">
+    <param name="font"><font>arch-mobile-tip</font></param>
+  </theme>
+  <theme name="hud-party-sheet-row" ref="hud-party-sheet-row" overwrite="true">
+    <param name="background"><image>arch.mobile.button</image></param>
+    <param name="overlay"><image>none</image></param>
+    <theme name="text" ref="text">
+      <param name="font"><font>arch-mobile-tip</font></param>
+    </theme>
+  </theme>
+  <theme name="hud-party-sheet-row-bare" ref="hud-party-sheet-row-bare" overwrite="true">
+    <param name="background"><image>arch.mobile.button</image></param>
+    <param name="overlay"><image>none</image></param>
+    <theme name="text" ref="text">
+      <param name="font"><font>arch-mobile-tip</font></param>
+    </theme>
+  </theme>
+  <theme name="hud-party-sheet-row-inline" ref="hud-party-sheet-row-inline" overwrite="true">
+    <param name="background"><image>arch.mobile.button</image></param>
+    <param name="overlay"><image>none</image></param>
+    <theme name="text" ref="text">
+      <param name="font"><font>arch-mobile-tip</font></param>
+    </theme>
+  </theme>
+  <theme name="hud-party-sheet-row-on" ref="hud-party-sheet-row-on" overwrite="true">
+    <param name="background"><image>arch.mobile.header</image></param>
+    <param name="overlay"><image>none</image></param>
+  </theme>
+  <theme name="hud-party-sheet-row-chip" ref="hud-party-sheet-row-chip" overwrite="true">
+    <param name="background"><image>arch.mobile.button</image></param>
+    <param name="overlay"><image>none</image></param>
+  </theme>
+  <theme name="hud-party-sheet-row-stacked" ref="hud-party-sheet-row-stacked" overwrite="true">
+    <param name="background"><image>arch.mobile.button</image></param>
+    <param name="overlay"><image>none</image></param>
+  </theme>
+  <theme name="hud-party-sheet-row-cancel" ref="hud-party-sheet-row-cancel" overwrite="true">
+    <param name="background"><image>arch.mobile.button</image></param>
+    <param name="overlay"><image>none</image></param>
+    <theme name="text" ref="text">
+      <param name="font"><font>arch-mobile-tip</font></param>
+    </theme>
+  </theme>
+  <theme name="mobile-table" ref="mobile-table" overwrite="true" allowWildcard="true">
+    <theme name="stringcellrenderer" ref="stringcellrenderer">
+      <param name="font"><font>arch-mobile-tip</font></param>
+      <param name="background"><image>arch.key</image></param>
+    </theme>
+    <theme name="columnHeader" ref="columnHeader">
+      <param name="font"><font>arch-mobile-tip</font></param>
+      <param name="background"><image>ui-button.default</image></param>
+    </theme>
+    <theme name="button" ref="button">
+      <param name="font"><font>arch-mobile-tip</font></param>
+      <param name="background"><image>arch.mobile.button</image></param>
+    </theme>
+    <theme name="box-layout-row" ref="box-layout-row">
+      <param name="background"><image>arch.key</image></param>
+      <theme name="label" ref="label">
+        <param name="font"><font>arch-mobile-tip</font></param>
+      </theme>
+    </theme>
+  </theme>
+  <theme name="member-table" ref="member-table" overwrite="true">
+    <theme name="stringcellrenderer" ref="stringcellrenderer">
+      <param name="font"><font>arch-mobile-tip</font></param>
+      <param name="background"><image>arch.key</image></param>
+    </theme>
+    <theme name="columnHeader" ref="columnHeader">
+      <param name="font"><font>arch-mobile-tip</font></param>
+      <param name="background"><image>ui-button.default</image></param>
+    </theme>
+    <theme name="button" ref="button">
+      <param name="font"><font>arch-mobile-tip</font></param>
+      <param name="background"><image>arch.mobile.button</image></param>
+    </theme>
+    <theme name="box-layout-row" ref="box-layout-row">
+      <param name="background"><image>arch.key</image></param>
+      <theme name="label" ref="label">
+        <param name="font"><font>arch-mobile-tip</font></param>
+      </theme>
+    </theme>
+  </theme>
+  <theme name="editfield-search" ref="editfield-search" overwrite="true">
+    <param name="background"><image>arch.mobile.bag.search</image></param>
+  </theme>
+  <theme name="social-window" ref="social-window" overwrite="true">
+    <param name="background"><image>arch.management.frame</image></param>
+    <param name="titleAreaTop"><int>0</int></param>
+    <param name="titleAreaLeft"><int>0</int></param>
+    <param name="titleAreaBottom"><int>64</int></param>
+    <param name="closeButtonY"><int>0</int></param>
+    <theme name="title" ref="title">
+      <param name="background"><image>arch.mobile.friends.title</image></param>
+      <param name="font"><font>arch-drawer-title</font></param>
+      <param name="border"><border>0,76,0,0</border></param>
+      <param name="textAlignment"><enum type="alignment">LEFT</enum></param>
+    </theme>
+    <theme name="closeButton" ref="closeButton">
+      <param name="background"><image>arch.mods.close</image></param>
+    </theme>
+    <theme name="dialoglayout" ref="dialoglayout">
+      <theme name="tabbedpane" ref="tabbedpane">
+        <theme name="tabbox" ref="tabbox">
+          <param name="border"><border>68,5,0,0</border></param>
+          <theme name="tabbutton" ref="tabbutton">
+            <param name="background"><image>arch.mobile.chat.tab</image></param>
+            <param name="font"><font>arch-drawer-title</font></param>
+          </theme>
+        </theme>
+        <theme name="container" ref="container">
+          <theme name="dialoglayout" ref="dialoglayout">
+            <param name="border"><border>2,10,6,20</border></param>
+            <theme name="label" ref="label">
+              <param name="font"><font>arch-drawer-title</font></param>
+            </theme>
+            <theme name="button" ref="button">
+              <param name="background"><image>arch.mobile.toolbar</image></param>
+              <param name="font"><font>arch-mobile-tip</font></param>
+            </theme>
+            <theme name="editfield" ref="editfield">
+              <param name="background"><image>arch.mobile.chat.field</image></param>
+              <theme name="renderer" ref="renderer">
+                <param name="font"><font>arch-mobile-tip</font></param>
+              </theme>
+            </theme>
+            <theme name="editfield-search" ref="editfield-search">
+              <param name="background"><image>arch.mobile.bag.search</image></param>
+            </theme>
+          </theme>
+          <param name="minWidth"><int>900</int></param>
+          <param name="maxWidth"><int>1900</int></param>
+        </theme>
+      </theme>
+    </theme>
+  </theme>
+  <theme name="guildwindow" ref="guildwindow" overwrite="true">
+    <param name="background"><image>arch.management.frame</image></param>
+    <param name="titleAreaTop"><int>0</int></param>
+    <param name="titleAreaLeft"><int>0</int></param>
+    <param name="titleAreaBottom"><int>64</int></param>
+    <param name="closeButtonY"><int>0</int></param>
+    <theme name="title" ref="title">
+      <param name="background"><image>arch.mobile.team.title</image></param>
+      <param name="font"><font>arch-drawer-title</font></param>
+      <param name="border"><border>0,76,0,0</border></param>
+      <param name="textAlignment"><enum type="alignment">LEFT</enum></param>
+    </theme>
+    <theme name="closeButton" ref="closeButton">
+      <param name="background"><image>arch.mods.close</image></param>
+    </theme>
+    <theme name="dialoglayout" ref="dialoglayout">
+      <theme name="tabbedpane" ref="tabbedpane">
+        <theme name="tabbox" ref="tabbox">
+          <param name="border"><border>68,5,0,0</border></param>
+          <theme name="tabbutton" ref="tabbutton">
+            <param name="background"><image>arch.mobile.chat.tab</image></param>
+            <param name="font"><font>arch-drawer-title</font></param>
+          </theme>
+        </theme>
+        <theme name="container" ref="container">
+          <theme name="dialoglayout" ref="dialoglayout">
+            <param name="border"><border>2,10,6,20</border></param>
+            <theme name="label" ref="label">
+              <param name="font"><font>arch-drawer-title</font></param>
+            </theme>
+            <theme name="button" ref="button">
+              <param name="background"><image>arch.mobile.toolbar</image></param>
+              <param name="font"><font>arch-mobile-tip</font></param>
+            </theme>
+            <theme name="editfield" ref="editfield">
+              <param name="background"><image>arch.mobile.chat.field</image></param>
+              <theme name="renderer" ref="renderer">
+                <param name="font"><font>arch-mobile-tip</font></param>
+              </theme>
+            </theme>
+            <theme name="scrollpane" ref="scrollpane">
+              <theme name="dialoglayout" ref="dialoglayout">
+                <theme name="button" ref="button">
+                  <param name="background"><image>arch.mobile.button</image></param>
+                  <param name="font"><font>arch-mobile-tip</font></param>
+                </theme>
+                <theme name="label-value-small" ref="label-value-small">
+                  <param name="background"><image>arch.key</image></param>
+                </theme>
+                <theme name="label-title-small" ref="label-title-small">
+                  <param name="background"><image>ui-button.default</image></param>
+                  <param name="font"><font>arch-mobile-tip</font></param>
+                </theme>
+                <theme name="label-value-small2" ref="label-value-small2">
+                  <param name="background"><image>arch.key</image></param>
+                </theme>
+                <theme name="label-title-small2" ref="label-title-small2">
+                  <param name="background"><image>ui-button.default</image></param>
+                  <param name="font"><font>arch-mobile-tip</font></param>
+                </theme>
+                <theme name="label-value-small3" ref="label-value-small3">
+                  <param name="background"><image>arch.key</image></param>
+                </theme>
+                <theme name="label-title-small3" ref="label-title-small3">
+                  <param name="background"><image>ui-button.default</image></param>
+                  <param name="font"><font>arch-mobile-tip</font></param>
+                </theme>
+                <theme name="label-value-small4" ref="label-value-small4">
+                  <param name="background"><image>arch.key</image></param>
+                </theme>
+                <theme name="label-title-small4" ref="label-title-small4">
+                  <param name="background"><image>ui-button.default</image></param>
+                  <param name="font"><font>arch-mobile-tip</font></param>
+                </theme>
+                <theme name="label-value-icon" ref="label-value-icon">
+                  <param name="background"><image>arch.key</image></param>
+                </theme>
+                <theme name="label-title-icon" ref="label-title-icon">
+                  <param name="background"><image>ui-button.default</image></param>
+                  <param name="font"><font>arch-mobile-tip</font></param>
+                </theme>
+                <theme name="label-title-perm" ref="label-title-perm">
+                  <param name="background"><image>ui-button.default</image></param>
+                  <param name="font"><font>arch-mobile-tip</font></param>
+                </theme>
+                <theme name="editfield" ref="editfield">
+                  <param name="background"><image>arch.key</image></param>
+                </theme>
+              </theme>
+            </theme>
+          </theme>
+          <param name="border"><border>0,10,0,72</border></param>
+        </theme>
+      </theme>
+    </theme>
+    <theme name="settings-frame" ref="settings-frame">
+      <theme name="changemotd" ref="changemotd">
+        <theme name="button" ref="button">
+          <param name="background"><image>arch.mobile.button</image></param>
+          <param name="font"><font>arch-drawer-title</font></param>
+        </theme>
+        <theme name="scrollpane" ref="scrollpane">
+          <theme name="editfield" ref="editfield">
+            <theme name="renderer" ref="renderer">
+              <param name="font"><font>arch-mobile-tip</font></param>
+            </theme>
+          </theme>
+        </theme>
+      </theme>
+    </theme>
+  </theme>
+  <images>
+    <alias name="arch.mobile.gtl.control" ref="arch.mobile.button" inset="7,3,5,3"/>
+    <alias name="arch.mobile.gtl.page" ref="arch.mobile.button" inset="0,1,8,1"/>
+  </images>
+  <images>
+    <grid name="arch.mobile.map.footer" weightsX="1" weightsY="1,0">
+      <alias ref="none"/>
+      <alias ref="Pure-Bottom-Edge-2px" tint="main-color" sizeOverwriteV="2"/>
+    </grid>
+  </images>
+  <theme name="town-map" ref="town-map" overwrite="true">
+    <param name="border"><border>64,4,8,4</border></param>
+    <param name="overlay"><image>arch.mobile.map.footer</image></param>
+    <param name="background"><image>arch.management.frame</image></param>
+    <param name="titleAreaTop"><int>0</int></param>
+    <param name="titleAreaLeft"><int>0</int></param>
+    <param name="titleAreaBottom"><int>64</int></param>
+    <param name="closeButtonY"><int>0</int></param>
+    <theme name="title" ref="title">
+      <param name="background"><image>arch.mobile.map.title</image></param>
+      <param name="font"><font>arch-drawer-title</font></param>
+      <param name="border"><border>0,76,0,0</border></param>
+      <param name="textAlignment"><enum type="alignment">LEFT</enum></param>
+    </theme>
+    <theme name="closeButton" ref="closeButton">
+      <param name="background"><image>arch.mods.close</image></param>
+    </theme>
+    <theme name="dialoglayout" ref="dialoglayout">
+      <param name="border"><border>0,0,4,0</border></param>
+      <theme name="townmap-swarm-indicator" ref="townmap-swarm-indicator" allowWildcard="true">
+        <param name="background"><image>Gradient</image></param>
+        <param name="border"><border>3,10</border></param>
+        <theme name="townmap-label" ref="townmap-label" allowWildcard="true">
+          <param name="font"><font>hud.font.title16s-outline</font></param>
+          <param name="border"><border>3,8</border></param>
+        </theme>
+      </theme>
+      <theme name="boxlayout" ref="boxlayout">
+        <theme name="townmap-label" ref="townmap-label" allowWildcard="true">
+          <param name="font"><font>hud.font.display20s-outline</font></param>
+        </theme>
+      </theme>
+      <theme name="townmap-label" ref="townmap-label" allowWildcard="true">
+        <param name="font"><font>hud.font.display20s-outline</font></param>
+      </theme>
+    </theme>
+  </theme>
+  <theme name="mobile-broker-window" ref="mobile-broker-window" overwrite="true">
+    <param name="background"><image>arch.management.frame</image></param>
+    <param name="titleAreaTop"><int>0</int></param>
+    <param name="titleAreaLeft"><int>0</int></param>
+    <param name="titleAreaBottom"><int>64</int></param>
+    <param name="closeButtonY"><int>0</int></param>
+    <theme name="title" ref="title">
+      <param name="background"><image>arch.mobile.gtl.title</image></param>
+      <param name="font"><font>arch-drawer-title</font></param>
+      <param name="border"><border>0,76,0,0</border></param>
+      <param name="textAlignment"><enum type="alignment">LEFT</enum></param>
+    </theme>
+    <theme name="closeButton" ref="closeButton">
+      <param name="background"><image>arch.mods.close</image></param>
+    </theme>
+    <theme name="tabbedpane" ref="tabbedpane">
+      <param name="tabBoxWidth"><int>184</int></param>
+      <param name="tabBoxInsetTop"><int>76</int></param>
+      <theme name="tabbox" ref="tabbox">
+        <theme name="tabbutton" ref="tabbutton">
+          <param name="minHeight"><int>52</int></param>
+          <param name="border"><border>0,8</border></param>
+          <param name="background"><image>arch.mobile.chat.side-tab</image></param>
+          <param name="font"><font>arch-drawer-title</font></param>
+        </theme>
+      </theme>
+      <theme name="container" ref="container">
+        <!-- Reserve the globe tile (15 + 48) and a gap before the template picker. -->
+        <param name="border"><border>0,70,0,0</border></param>
+        <theme name="advanced-search-dialog" ref="advanced-search-dialog">
+          <theme name="combobox" ref="combobox">
+            <param name="background"><image>arch.mobile.gtl.control</image></param>
+            <param name="font"><font>arch-mobile-tip</font></param>
+            <theme name="display" ref="display">
+              <param name="font"><font>arch-mobile-tip</font></param>
+            </theme>
+          </theme>
+          <theme name="label-button-small2-centered" ref="label-button-small2-centered">
+            <param name="background"><image>arch.mobile.gtl.control</image></param>
+            <param name="font"><font>arch-mobile-tip</font></param>
+          </theme>
+          <theme name="label-button-small2" ref="label-button-small2">
+            <param name="background"><image>arch.mobile.gtl.control</image></param>
+            <param name="font"><font>arch-mobile-tip</font></param>
+          </theme>
+          <theme name="button" ref="button">
+            <param name="background"><image>arch.mobile.gtl.control</image></param>
+            <param name="font"><font>arch-mobile-tip</font></param>
+          </theme>
+        </theme>
+        <theme name="editfield" ref="editfield">
+          <param name="background"><image>arch.mobile.bag.search</image></param>
+          <theme name="renderer" ref="renderer">
+            <param name="font"><font>arch-mobile-tip</font></param>
+          </theme>
+        </theme>
+        <theme name="label" ref="label">
+          <param name="font"><font>arch-drawer-title</font></param>
+        </theme>
+        <theme name="button" ref="button">
+          <param name="background"><image>arch.mobile.gtl.control</image></param>
+          <param name="font"><font>arch-mobile-tip</font></param>
+        </theme>
+        <theme name="button-symbol" ref="button-symbol">
+          <param name="background"><image>arch.mobile.gtl.control</image></param>
+        </theme>
+        <theme name="combobox" ref="combobox">
+          <param name="background"><image>arch.mobile.gtl.control</image></param>
+          <param name="font"><font>arch-mobile-tip</font></param>
+          <theme name="display" ref="display">
+            <param name="font"><font>arch-mobile-tip</font></param>
+          </theme>
+        </theme>
+        <theme name="pager" ref="pager">
+          <theme name="button" ref="button">
+            <param name="minHeight"><int>54</int></param>
+            <param name="border"><border>0,6,8,6</border></param>
+            <param name="background"><image>arch.mobile.gtl.page</image></param>
+            <param name="font"><font>arch-mobile-tip</font></param>
+          </theme>
+        </theme>
+      </theme>
+    </theme>
+  </theme>
+  <theme name="broker-table" ref="broker-table" overwrite="true">
+    <param name="maxWidth"><int>1290</int></param>
+    <!-- Android uses progress widgets for listing age. Keep the timestamp readable at every age. -->
+    <theme name="progressbar" ref="progressbar" allowWildcard="true">
+      <param name="background"><image>arch.key</image></param>
+      <param name="progressImage"><image>none</image></param>
+      <param name="font"><font>arch-mobile-tip</font></param>
+      <param name="border"><border>0,6</border></param>
+      <param name="textAlignment"><enum type="alignment">LEFT</enum></param>
+    </theme>
+    <theme name="progressbar-100" ref="progressbar" overwrite="true" allowWildcard="true"/>
+    <theme name="progressbar-80" ref="progressbar" overwrite="true" allowWildcard="true"/>
+    <theme name="progressbar-60" ref="progressbar" overwrite="true" allowWildcard="true"/>
+    <theme name="progressbar-40" ref="progressbar" overwrite="true" allowWildcard="true"/>
+    <theme name="progressbar-20" ref="progressbar" overwrite="true" allowWildcard="true"/>
+    <theme name="header-column" ref="header-column">
+      <param name="background"><image>ui-button.default</image></param>
+      <param name="font"><font>arch-mobile-tip</font></param>
+    </theme>
+    <theme name="header-column-sort-default" ref="header-column-sort-default">
+      <param name="background"><image>ui-button.default</image></param>
+      <param name="font"><font>arch-mobile-tip</font></param>
+    </theme>
+    <theme name="header-column-sort-desc" ref="header-column-sort-desc">
+      <param name="background"><image>ui-button.default</image></param>
+      <param name="font"><font>arch-mobile-tip</font></param>
+    </theme>
+    <theme name="header-column-sort-asc" ref="header-column-sort-asc">
+      <param name="background"><image>ui-button.default</image></param>
+      <param name="font"><font>arch-mobile-tip</font></param>
+    </theme>
+    <theme name="cell" ref="cell">
+      <param name="font"><font>arch-mobile-tip</font></param>
+      <param name="background"><image>arch.key</image></param>
+    </theme>
+    <theme name="cell-monster-auction" ref="cell-monster-auction">
+      <param name="font"><font>arch-mobile-tip</font></param>
+      <param name="background"><image>arch.key</image></param>
+    </theme>
+    <theme name="label-info" ref="label-info">
+      <param name="border"><border>4,10,0,10</border></param>
+      <param name="font"><font>arch-mobile-tip</font></param>
+      <param name="background"><image>none</image></param>
+    </theme>
+    <theme name="cell-icon" ref="cell-icon">
+      <param name="background"><image>arch.key</image></param>
+    </theme>
+    <theme name="cell-markup" ref="cell-markup">
+      <param name="background"><image>arch.key</image></param>
+    </theme>
+    <theme name="cell-warn" ref="cell-warn">
+      <param name="background"><image>arch.key</image></param>
+    </theme>
+    <theme name="cell-positive" ref="cell-positive">
+      <param name="background"><image>arch.key</image></param>
+    </theme>
+    <theme name="cell-danger" ref="cell-danger">
+      <param name="background"><image>arch.key</image></param>
+    </theme>
+    <theme name="itemplate" ref="itemplate">
+      <param name="background"><image>arch.key</image></param>
+    </theme>
+    <theme name="monster-slot" ref="monster-slot">
+      <param name="background"><image>arch.key</image></param>
+    </theme>
+    <theme name="editfield" ref="editfield">
+      <param name="background"><image>arch.key</image></param>
+    </theme>
+    <theme name="button-species" ref="button-species">
+      <param name="background"><image>arch.mobile.action</image></param>
+      <param name="font"><font>arch-mobile-tip</font></param>
+    </theme>
+    <theme name="cell-button" ref="cell-button">
+      <param name="background"><image>arch.mobile.action</image></param>
+      <param name="font"><font>arch-mobile-tip</font></param>
+    </theme>
+    <theme name="cell-button-addon" ref="cell-button-addon">
+      <param name="background"><image>arch.mobile.action</image></param>
+      <param name="font"><font>arch-mobile-tip</font></param>
+    </theme>
+    <theme name="market-stack-button" ref="market-stack-button">
+      <param name="background"><image>arch.mobile.action</image></param>
+      <param name="font"><font>arch-mobile-tip</font></param>
+    </theme>
+  </theme>
+  <theme name="trade-frame" ref="trade-frame" overwrite="true">
+    <param name="background"><image>arch.management.frame</image></param>
+    <param name="titleAreaTop"><int>0</int></param>
+    <param name="titleAreaLeft"><int>0</int></param>
+    <param name="titleAreaBottom"><int>64</int></param>
+    <param name="closeButtonY"><int>0</int></param>
+    <theme name="title" ref="title">
+      <param name="background"><image>arch.mobile.swap.title</image></param>
+      <param name="font"><font>arch-drawer-title</font></param>
+      <param name="border"><border>0,76,0,0</border></param>
+      <param name="textAlignment"><enum type="alignment">LEFT</enum></param>
+    </theme>
+    <theme name="closeButton" ref="closeButton">
+      <param name="background"><image>arch.mods.close</image></param>
+    </theme>
+    <theme name="dialoglayout" ref="dialoglayout">
+      <theme name="label" ref="label">
+        <param name="font"><font>arch-drawer-title</font></param>
+      </theme>
+      <theme name="dialoglayout" ref="dialoglayout">
+        <theme name="label" ref="label">
+          <param name="font"><font>arch-drawer-title</font></param>
+        </theme>
+        <theme name="label-horizontal-value" ref="label-horizontal-value">
+          <param name="font"><font>arch-drawer-title</font></param>
+          <param name="background"><image>arch.key</image></param>
+        </theme>
+        <theme name="pokeframe" ref="pokeframe">
+          <theme name="item-slot" ref="item-slot">
+            <param name="background"><image>arch.mobile.slot</image></param>
+          </theme>
+          <theme name="partyslot" ref="partyslot">
+            <param name="background"><image>arch.mobile.slot</image></param>
+          </theme>
+          <theme name="partyslot-shiny" ref="partyslot-shiny">
+            <param name="background"><image>PokeDex-Caught-Shiny</image></param>
+          </theme>
+        </theme>
+        <theme name="valueadjuster-bg" ref="valueadjuster-bg">
+          <theme name="decButton" ref="decButton">
+            <param name="font"><font>arch-drawer-title</font></param>
+            <param name="background"><image>arch.mobile.button</image></param>
+          </theme>
+          <theme name="incButton" ref="incButton">
+            <param name="font"><font>arch-drawer-title</font></param>
+            <param name="background"><image>arch.mobile.button</image></param>
+          </theme>
+          <theme name="valueDisplay" ref="valueDisplay">
+            <param name="font"><font>arch-drawer-title</font></param>
+            <param name="background"><image>arch.key</image></param>
+          </theme>
+          <theme name="valueEdit" ref="valueEdit">
+            <theme name="renderer" ref="renderer">
+              <param name="font"><font>arch-drawer-title</font></param>
+            </theme>
+          </theme>
+        </theme>
+      </theme>
+    </theme>
+  </theme>
 </themes>
