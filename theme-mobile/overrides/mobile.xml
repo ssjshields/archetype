@@ -1544,8 +1544,8 @@
             <param name="font"><font>arch-drawer-title</font></param>
             <param name="minWidth"><int>190</int></param>
             <param name="minHeight"><int>48</int></param>
-            <param name="border"><border>2,14,2,6</border></param>
-            <param name="textAlignment"><enum type="alignment">LEFT</enum></param>
+            <param name="border"><border>0,12,0,12</border></param>
+            <param name="textAlignment"><enum type="alignment">CENTER</enum></param>
           </theme>
         </theme>
         <theme name="scrollControls" ref="scrollControls">
@@ -2830,6 +2830,17 @@
         <alias ref="none"/>
       </grid>
     </composed>
+    <composed name="arch.mobile.matchmaking.title">
+      <grid weightsX="0,1" weightsY="0,1" inset="8,15,0,0">
+        <composed sizeOverwriteH="48" sizeOverwriteV="48">
+          <alias ref="Sub-Color-Pure-Edge"/>
+          <alias ref="ui.icon.matchmaking.24" tint="icon-color" inset="12"/>
+        </composed>
+        <alias ref="none"/>
+        <alias ref="none"/>
+        <alias ref="none"/>
+      </grid>
+    </composed>
     <composed name="arch.mobile.swap.title">
       <grid weightsX="0,1" weightsY="0,1" inset="8,15,0,0">
         <composed sizeOverwriteH="48" sizeOverwriteV="48">
@@ -3211,7 +3222,7 @@
       <theme name="tabbox" ref="tabbox">
         <theme name="tabbutton" ref="tabbutton">
           <param name="minHeight"><int>52</int></param>
-          <param name="border"><border>0,8</border></param>
+          <param name="border"><border>0,12,0,12</border></param>
           <param name="background"><image>arch.mobile.chat.side-tab</image></param>
           <param name="font"><font>arch-drawer-title</font></param>
         </theme>
@@ -3419,4 +3430,216 @@
       </theme>
     </theme>
   </theme>
+  <!-- Mobile PvP -->
+  <theme name="matchmakingframe" ref="matchmakingframe" overwrite="true">
+    <param name="background"><image>arch.management.frame</image></param>
+    <param name="titleAreaTop"><int>0</int></param>
+    <param name="titleAreaLeft"><int>0</int></param>
+    <param name="titleAreaBottom"><int>64</int></param>
+    <param name="closeButtonY"><int>0</int></param>
+    <theme name="title" ref="title">
+      <param name="background"><image>arch.mobile.matchmaking.title</image></param>
+      <param name="font"><font>arch-drawer-title</font></param>
+      <param name="border"><border>0,76,0,0</border></param>
+      <param name="textAlignment"><enum type="alignment">LEFT</enum></param>
+    </theme>
+    <theme name="closeButton" ref="closeButton">
+      <param name="background"><image>arch.mods.close</image></param>
+    </theme>
+    <theme name="tabbedpane" ref="tabbedpane">
+      <param name="border"><border>72,8,10,10</border></param>
+      <param name="tabBoxWidth"><int>190</int></param>
+      <theme name="tabbox" ref="tabbox">
+        <theme name="tabbutton" ref="tabbutton">
+          <param name="background"><image>arch.mobile.chat.side-tab</image></param>
+          <param name="font"><font>arch-drawer-title</font></param>
+          <param name="minHeight"><int>50</int></param>
+          <param name="border"><border>0,12,0,12</border></param>
+          <param name="textAlignment"><enum type="alignment">CENTER</enum></param>
+        </theme>
+      </theme>
+      <theme name="container" ref="container">
+        <param name="border"><border>4</border></param>
+        <theme name="dialoglayout" ref="dialoglayout">
+          <param name="border"><border>4</border></param>
+          <theme name="label-game-mode" ref="label-game-mode">
+            <param name="background"><image>arch.key</image></param>
+            <param name="font"><font>arch-drawer-title</font></param>
+          </theme>
+          <theme name="signup-button" ref="signup-button">
+            <param name="background"><image>arch.mobile.button</image></param>
+            <param name="font"><font>arch-drawer-title</font></param>
+          </theme>
+          <theme name="label-time" ref="label-time">
+            <param name="font"><font>arch-drawer-title</font></param>
+            <param name="border"><border>12</border></param>
+          </theme>
+          <theme name="scrollpane" ref="scrollpane">
+            <theme name="vscrollbar" ref="arch-chat-scrollbar" overwrite="true"/>
+          </theme>
+        </theme>
+      </theme>
+    </theme>
+  </theme>
+
+  <theme name="mm-stats-window" ref="mm-stats-window" overwrite="true">
+    <param name="background"><image>arch.management.frame</image></param>
+    <param name="titleAreaTop"><int>0</int></param>
+    <param name="titleAreaLeft"><int>0</int></param>
+    <param name="titleAreaBottom"><int>64</int></param>
+    <param name="closeButtonY"><int>0</int></param>
+    <theme name="title" ref="title">
+      <param name="background"><image>arch.mobile.matchmaking.title</image></param>
+      <param name="font"><font>arch-drawer-title</font></param>
+      <param name="border"><border>0,76,0,0</border></param>
+      <param name="textAlignment"><enum type="alignment">LEFT</enum></param>
+    </theme>
+    <theme name="closeButton" ref="closeButton">
+      <param name="background"><image>arch.mods.close</image></param>
+    </theme>
+    <theme name="dialoglayout" ref="dialoglayout">
+      <param name="border"><border>68,10,10,10</border></param>
+      <theme name="tabbedpane" ref="tabbedpane">
+        <param name="border"><border>0</border></param>
+        <param name="tabBoxHeight"><int>52</int></param>
+        <param name="tabPosition"><enum type="tabposition">TOP</enum></param>
+        <theme name="tabbox" ref="tabbox">
+          <theme name="tabbutton" ref="tabbutton">
+            <param name="background"><image>arch.mobile.chat.tab</image></param>
+            <param name="font"><font>arch-drawer-title</font></param>
+            <param name="minHeight"><int>50</int></param>
+            <param name="border"><border>0,14</border></param>
+          </theme>
+        </theme>
+        <theme name="container" ref="container">
+          <param name="border"><border>4</border></param>
+        </theme>
+      </theme>
+    </theme>
+  </theme>
+
+  <theme name="matchmaking-stats-frame" ref="matchmaking-stats-frame" overwrite="true">
+    <param name="border"><border>72,8,10,10</border></param>
+    <param name="background"><image>arch.management.frame</image></param>
+    <param name="titleAreaTop"><int>0</int></param>
+    <param name="titleAreaLeft"><int>0</int></param>
+    <param name="titleAreaBottom"><int>64</int></param>
+    <param name="closeButtonY"><int>0</int></param>
+    <theme name="title" ref="title">
+      <param name="background"><image>arch.mobile.matchmaking.title</image></param>
+      <param name="font"><font>arch-drawer-title</font></param>
+      <param name="border"><border>0,76,0,0</border></param>
+      <param name="textAlignment"><enum type="alignment">LEFT</enum></param>
+    </theme>
+    <theme name="closeButton" ref="closeButton">
+      <param name="background"><image>arch.mods.close</image></param>
+    </theme>
+    <theme name="tabbedpane" ref="tabbedpane">
+      <param name="border"><border>0</border></param>
+      <param name="tabBoxWidth"><int>196</int></param>
+      <theme name="tabbox" ref="tabbox">
+        <theme name="tabbutton" ref="tabbutton">
+          <param name="background"><image>arch.mobile.chat.side-tab</image></param>
+          <param name="font"><font>arch-drawer-title</font></param>
+          <param name="minHeight"><int>50</int></param>
+          <param name="border"><border>0,12,0,12</border></param>
+          <param name="textAlignment"><enum type="alignment">CENTER</enum></param>
+        </theme>
+      </theme>
+      <theme name="container" ref="container">
+        <param name="border"><border>4</border></param>
+        <theme name="scrollpane" ref="scrollpane">
+          <theme name="vscrollbar" ref="arch-chat-scrollbar" overwrite="true"/>
+        </theme>
+      </theme>
+    </theme>
+    <theme name="label-winpercent" ref="label-winpercent">
+      <param name="font"><font>arch-drawer-title</font></param>
+      <param name="background"><image>arch.key</image></param>
+    </theme>
+    <theme name="label-winpercent-value" ref="label-winpercent-value">
+      <param name="font"><font>arch-drawer-title</font></param>
+      <param name="background"><image>arch.key</image></param>
+    </theme>
+    <theme name="label-name-tiering-overview" ref="label-name-tiering-overview">
+      <param name="font"><font>arch-drawer-title</font></param>
+      <param name="background"><image>arch.key</image></param>
+    </theme>
+    <theme name="label-name-tiering-overview-button" ref="label-name-tiering-overview-button">
+      <param name="font"><font>arch-drawer-title</font></param>
+      <param name="background"><image>arch.mobile.button</image></param>
+    </theme>
+    <theme name="label-title-monster-sprite" ref="label-title-monster-sprite">
+      <param name="font"><font>arch-drawer-title</font></param>
+      <param name="background"><image>arch.key</image></param>
+    </theme>
+  </theme>
+
+  <theme name="game-mode" ref="game-mode" overwrite="true">
+    <param name="background"><image>arch.key</image></param>
+    <theme name="label-game-mode" ref="label-game-mode">
+      <param name="background"><image>arch.key</image></param>
+      <param name="font"><font>arch-drawer-title</font></param>
+    </theme>
+    <theme name="signup-button" ref="signup-button">
+      <param name="background"><image>arch.mobile.button</image></param>
+      <param name="font"><font>arch-drawer-title</font></param>
+    </theme>
+    <theme name="label-time" ref="label-time">
+      <param name="font"><font>arch-drawer-title</font></param>
+      <param name="border"><border>12</border></param>
+    </theme>
+    <theme name="label-tournament-name" ref="label-tournament-name">
+      <param name="font"><font>arch-drawer-title</font></param>
+      <param name="background"><image>arch.key</image></param>
+    </theme>
+    <theme name="label-time-tournament" ref="label-time-tournament">
+      <param name="font"><font>arch-drawer-title</font></param>
+    </theme>
+  </theme>
+
+  <theme name="tournament-signup" ref="tournament-signup" overwrite="true">
+    <param name="background"><image>arch.key</image></param>
+    <theme name="label-game-mode" ref="label-game-mode">
+      <param name="font"><font>arch-drawer-title</font></param>
+      <param name="background"><image>arch.key</image></param>
+    </theme>
+  </theme>
+
+  <theme name="tournament-table" ref="tournament-table" overwrite="true">
+    <param name="columnHeaderHeight"><int>46</int></param>
+    <theme name="columnHeader" ref="columnHeader">
+      <param name="font"><font>arch-drawer-title</font></param>
+      <param name="border"><border>8</border></param>
+    </theme>
+    <theme name="stringcellrenderer" ref="stringcellrenderer">
+      <param name="font"><font>arch-mobile-tip</font></param>
+      <param name="background"><image>arch.key</image></param>
+    </theme>
+    <theme name="box-layout-row" ref="box-layout-row">
+      <param name="background"><image>arch.key</image></param>
+      <theme name="label" ref="label">
+        <param name="font"><font>arch-drawer-title</font></param>
+      </theme>
+    </theme>
+  </theme>
+
+  <theme name="stats" ref="stats" overwrite="true">
+    <theme name="vscrollbar" ref="arch-chat-scrollbar" overwrite="true"/>
+    <theme name="dialoglayout" ref="dialoglayout">
+      <theme name="label-name-value-button" ref="label-name-value-button">
+        <param name="font"><font>arch-drawer-title</font></param>
+        <param name="background"><image>arch.mobile.button</image></param>
+      </theme>
+      <theme name="label-value-stat" ref="label-value-stat">
+        <param name="font"><font>arch-drawer-title</font></param>
+        <param name="background"><image>arch.key</image></param>
+      </theme>
+      <theme name="label-title-stat" ref="label-title-stat">
+        <param name="font"><font>arch-drawer-title</font></param>
+        <param name="background"><image>arch.key</image></param>
+      </theme>
+    </theme>
+  </theme>
+
 </themes>
