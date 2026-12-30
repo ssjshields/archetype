@@ -23,6 +23,13 @@ jobs:
         with:
           ref: main
 
+      # info.xml has version="%PLACESHAHERE%", which becomes the commit hash in both zips.
+      - name: Set mod version
+        run: |
+          SHA=$(git rev-parse HEAD)
+          sed -i "s/%PLACESHAHERE%/${SHA::7}/g" info.xml
+          grep -m 1 "<resource " info.xml
+
       - name: Package Archetype
         run: |
           zip -0 -r Archetype.zip \
@@ -126,10 +133,9 @@ jobs:
           TITLE="Archetype ($SHORT)"
           REPO_URL="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY"
 
-          DESKTOP="Archetype-$SHORT.zip"
-          MOBILE="Archetype-Mobile-$SHORT.zip"
-          mv Archetype.zip "$DESKTOP"
-          mv Archetype-Mobile.zip "$MOBILE"
+          # Keep these names the same, so players don't have to enable the mod again after an update.
+          DESKTOP="Archetype.zip"
+          MOBILE="Archetype-Mobile.zip"
 
           cat > notes.md <<EOF
           ## Downloads
@@ -155,7 +161,7 @@ jobs:
             git push --force origin HEAD:refs/tags/latest
             gh release edit latest --title "$TITLE" --notes-file notes.md --latest
 
-            # Remove the zips from earlier commits.
+            # Remove zips with any other name, such as the ones with a commit hash.
             for OLD in $(gh release view latest --json assets --jq '.assets[].name'); do
               case "$OLD" in
                 "$DESKTOP" | "$MOBILE") ;;
