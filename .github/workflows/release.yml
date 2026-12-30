@@ -22,7 +22,6 @@ jobs:
         uses: actions/checkout@v4
         with:
           ref: main
-          fetch-depth: 6 # this commit and the 5 before it, for the release notes
 
       # info.xml has version="%PLACESHAHERE%", which becomes the commit hash in both downloads.
       - name: Set mod version
@@ -145,13 +144,10 @@ jobs:
           SHA=$(git rev-parse HEAD)
           SHORT=${SHA::7}
           TITLE="Archetype ($SHORT)"
-          REPO_URL="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY"
 
           # Keep these names the same, so players don't have to enable the mod again after an update.
           DESKTOP="Archetype.mod"
           MOBILE="Archetype-Mobile.mod"
-
-          PREVIOUS=$(git log -5 --skip=1 --abbrev=7 --format="- [\`%h\`]($REPO_URL/commit/%H) %s")
 
           cat > notes.md <<EOF
           > [!NOTE]
@@ -159,16 +155,6 @@ jobs:
 
           > [!WARNING]
           > Remove old versions of Archetype entirely before installing a new one.
-
-          ---
-
-          **Latest Change:** [\`$SHORT\`]($REPO_URL/commit/$SHA)
-
-          **Previous Changes:**
-
-          $PREVIOUS
-
-          [View all changes]($REPO_URL/commits/main)
           EOF
 
           if gh release view latest > /dev/null 2>&1; then
