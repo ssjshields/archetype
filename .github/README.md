@@ -4,19 +4,19 @@ Archetype is a custom user interface for the online video game [PokeMMO](https:/
 
 # Installation
 
-1. [Download the mod](https://github.com/ssjshields/archetype/archive/refs/heads/main.zip)
+<a href="https://github.com/ssjshields/archetype/releases/download/latest/Archetype.mod"><img src="../assets/download-desktop.svg" alt="Download for desktop" height="56"></a>
+&nbsp;
+<a href="https://github.com/ssjshields/archetype/releases/download/latest/Archetype-Mobile.mod"><img src="../assets/download-mobile.svg" alt="Download for mobile" height="56"></a>
 
-2. Extract the `.zip` into `data\mods`
+1. Download the `.mod` file for your device
+2. In **Mod Management → Import Mod**, choose the `.mod` file
+3. In **Settings → Interface**, select one of the Archetype themes
 
-- Navigate to PokeMMO Mod Management
+> [!NOTE]
+> The desktop version already includes the mobile themes.
 
-- Select the Archetype Theme Mod
-
-- Restart your client
-
-- Select Archetype Theme from the Settings -> Interface menu, restart your client
-
-- Enjoy
+> [!WARNING]
+> Updating? Remove the old version of Archetype before importing the new one.
 
 &nbsp;
 
