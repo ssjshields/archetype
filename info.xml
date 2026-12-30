@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Archetype ships as one mod. Clone or unzip this folder into PokeMMO\data\mods\archetype -->
 <!-- Look choices and colors are in-game settings: Interface > Theme Settings -->
-<resource name="Archetype Theme" version="%PLACESHAHERE%" description="Total PokeMMO visual overhaul including animations, icon styles and customizable options." author="nurver, Ryukotsuki, &#10;realmadrid1809, juanlatorre, &#10;AnonymousPoke, DucksAreBad, Cruzi" weblink="https://forums.pokemmo.com/index.php?/topic/149494-gui-archetype">
+<resource name="Archetype" version="%PLACESHAHERE%" description="Total PokeMMO visual overhaul with animations and quality of life changes.&#10;&#10; Additional Authors: realmadrid1809, AnonymousPoke, juanlatorre,&#10; DucksAreBad, Cruzi" author="nurver, Ryukotsuki" weblink="https://forums.pokemmo.com/index.php?/topic/149494-gui-archetype">
     <themes theme_revision="13">
         <theme path="theme/" name="Archetype - Rounded" is_mobile="false" sprite_atlas="atlas/rounded/main.atlas">
             <constants>
