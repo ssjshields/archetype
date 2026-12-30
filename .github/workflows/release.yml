@@ -23,18 +23,19 @@ jobs:
         with:
           ref: main
 
-      # info.xml has version="%PLACESHAHERE%", which becomes the commit hash in both zips.
+      # info.xml has version="%PLACESHAHERE%", which becomes the commit hash in both downloads.
       - name: Set mod version
         run: |
           SHA=$(git rev-parse HEAD)
           sed -i "s/%PLACESHAHERE%/${SHA::7}/g" info.xml
           grep -m 1 "<resource " info.xml
 
+      # A .mod is a normal zip with a different extension.
       - name: Package Archetype
         run: |
-          zip -0 -r Archetype.zip \
+          zip -0 -r Archetype.mod \
             atlas theme theme-mobile icon.png info.xml
-          unzip -t Archetype.zip
+          unzip -t Archetype.mod
 
       # Builds mobile-package/ with only the "Archetype Mobile" themes and the files they load.
       # It follows every include and image from theme-mobile, for every Theme Settings option,
@@ -119,9 +120,9 @@ jobs:
       - name: Package Archetype Mobile
         working-directory: mobile-package
         run: |
-          zip -0 -r ../Archetype-Mobile.zip \
+          zip -0 -r ../Archetype-Mobile.mod \
             atlas theme theme-mobile icon.png info.xml
-          unzip -t ../Archetype-Mobile.zip
+          unzip -t ../Archetype-Mobile.mod
 
       - name: Update rolling release
         env:
@@ -134,17 +135,10 @@ jobs:
           REPO_URL="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY"
 
           # Keep these names the same, so players don't have to enable the mod again after an update.
-          DESKTOP="Archetype.zip"
-          MOBILE="Archetype-Mobile.zip"
+          DESKTOP="Archetype.mod"
+          MOBILE="Archetype-Mobile.mod"
 
           cat > notes.md <<EOF
-          ## Downloads
-
-          | Platform | File | Size |
-          | :-- | :-- | --: |
-          | 🖥️ **Desktop** | [$DESKTOP]($REPO_URL/releases/download/latest/$DESKTOP) | $(du -h --apparent-size "$DESKTOP" | cut -f1)B |
-          | 📱 **Mobile** | [$MOBILE]($REPO_URL/releases/download/latest/$MOBILE) | $(du -h --apparent-size "$MOBILE" | cut -f1)B |
-
           > [!NOTE]
           > The desktop version already includes the mobile options.
 
@@ -161,11 +155,11 @@ jobs:
             git push --force origin HEAD:refs/tags/latest
             gh release edit latest --title "$TITLE" --notes-file notes.md --latest
 
-            # Remove zips with any other name, such as the ones with a commit hash.
+            # Remove downloads with any other name, such as the old zips.
             for OLD in $(gh release view latest --json assets --jq '.assets[].name'); do
               case "$OLD" in
                 "$DESKTOP" | "$MOBILE") ;;
-                Archetype*.zip) gh release delete-asset latest "$OLD" --yes ;;
+                Archetype*.zip | Archetype*.mod) gh release delete-asset latest "$OLD" --yes ;;
               esac
             done
           else
