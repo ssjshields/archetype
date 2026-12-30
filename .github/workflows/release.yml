@@ -122,6 +122,7 @@ jobs:
         run: |
           SHA=$(git rev-parse HEAD)
           DATE=$(date -u '+%Y-%m-%d %H:%M UTC')
+          TITLE="Archetype Latest (${SHA::7})"
 
           NOTES="Automatically packaged from the latest source.
 
@@ -134,11 +135,11 @@ jobs:
           if gh release view latest > /dev/null 2>&1; then
             gh release upload latest Archetype.zip Archetype-Mobile.zip --clobber
             git push --force origin HEAD:refs/tags/latest
-            gh release edit latest --notes "$NOTES" --latest
+            gh release edit latest --title "$TITLE" --notes "$NOTES" --latest
           else
             gh release create latest Archetype.zip Archetype-Mobile.zip \
               --target "$SHA" \
-              --title "Archetype Latest" \
+              --title "$TITLE" \
               --notes "$NOTES" \
               --latest
           fi
