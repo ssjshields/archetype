@@ -1,0 +1,55 @@
+
+name: Publish Archetype
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: archetype-release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout latest source
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Package Archetype
+        run: |
+          zip -0 -r Archetype.zip \
+            atlas theme theme-mobile icon.png info.xml
+          unzip -t Archetype.zip
+
+      - name: Update rolling release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          SHA=$(git rev-parse HEAD)
+          DATE=$(date -u '+%Y-%m-%d %H:%M UTC')
+
+          NOTES="Automatically packaged from the latest source.
+          
+          Last updated: $DATE
+          Commit: $SHA"
+
+          if gh release view latest > /dev/null 2>&1; then
+            gh release upload latest Archetype.zip --clobber
+            git push --force origin HEAD:refs/tags/latest
+            gh release edit latest --notes "$NOTES" --latest
+          else
+            gh release create latest Archetype.zip \
+              --target "$SHA" \
+              --title "Archetype Latest" \
+              --notes "$NOTES" \
+              --latest
+          fi
