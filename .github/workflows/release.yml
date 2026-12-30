@@ -144,7 +144,6 @@ jobs:
         run: |
           SHA=$(git rev-parse HEAD)
           SHORT=${SHA::7}
-          DATE=$(date -u '+%Y-%m-%d %H:%M UTC')
           TITLE="Archetype ($SHORT)"
           REPO_URL="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY"
 
@@ -163,13 +162,13 @@ jobs:
 
           ---
 
-          **Latest Commit:** [\`$SHORT\`]($REPO_URL/commit/$SHA) · **Updated:** $DATE
+          **Latest Change:** [\`$SHORT\`]($REPO_URL/commit/$SHA)
 
-          **Previous Commits:**
+          **Previous Changes:**
 
           $PREVIOUS
 
-          [View all commits]($REPO_URL/commits/main)
+          [View all changes]($REPO_URL/commits/main)
           EOF
 
           if gh release view latest > /dev/null 2>&1; then
