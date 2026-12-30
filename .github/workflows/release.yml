@@ -152,8 +152,11 @@ jobs:
 
           if gh release view latest > /dev/null 2>&1; then
             gh release upload latest "$DESKTOP" "$MOBILE" --clobber
+
+            # Unpublish, then publish again, so GitHub shows the time of this build.
+            gh release edit latest --draft
             git push --force origin HEAD:refs/tags/latest
-            gh release edit latest --title "$TITLE" --notes-file notes.md --latest
+            gh release edit latest --draft=false --title "$TITLE" --notes-file notes.md --latest
 
             # Remove downloads with any other name, such as the old zips.
             for OLD in $(gh release view latest --json assets --jq '.assets[].name'); do
