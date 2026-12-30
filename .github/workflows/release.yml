@@ -121,25 +121,51 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           SHA=$(git rev-parse HEAD)
+          SHORT=${SHA::7}
           DATE=$(date -u '+%Y-%m-%d %H:%M UTC')
-          TITLE="Archetype Latest (${SHA::7})"
+          TITLE="Archetype ($SHORT)"
+          REPO_URL="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY"
 
-          NOTES="Automatically packaged from the latest source.
+          DESKTOP="Archetype-$SHORT.zip"
+          MOBILE="Archetype-Mobile-$SHORT.zip"
+          mv Archetype.zip "$DESKTOP"
+          mv Archetype-Mobile.zip "$MOBILE"
 
-          - Desktop: Archetype.zip
-          - Mobile: Archetype-Mobile.zip
+          cat > notes.md <<EOF
+          ## Downloads
 
-          Last updated: $DATE
-          Commit: $SHA"
+          | Platform | File | Size |
+          | :-- | :-- | --: |
+          | 🖥️ **Desktop** | [$DESKTOP]($REPO_URL/releases/download/latest/$DESKTOP) | $(du -h --apparent-size "$DESKTOP" | cut -f1)B |
+          | 📱 **Mobile** | [$MOBILE]($REPO_URL/releases/download/latest/$MOBILE) | $(du -h --apparent-size "$MOBILE" | cut -f1)B |
+
+          > [!NOTE]
+          > The desktop version already includes the mobile options.
+
+          > [!WARNING]
+          > Remove old versions of Archetype entirely before installing a new one.
+
+          ---
+
+          **Commit:** [\`$SHORT\`]($REPO_URL/commit/$SHA) · **Updated:** $DATE
+          EOF
 
           if gh release view latest > /dev/null 2>&1; then
-            gh release upload latest Archetype.zip Archetype-Mobile.zip --clobber
+            gh release upload latest "$DESKTOP" "$MOBILE" --clobber
             git push --force origin HEAD:refs/tags/latest
-            gh release edit latest --title "$TITLE" --notes "$NOTES" --latest
+            gh release edit latest --title "$TITLE" --notes-file notes.md --latest
+
+            # Remove the zips from earlier commits.
+            for OLD in $(gh release view latest --json assets --jq '.assets[].name'); do
+              case "$OLD" in
+                "$DESKTOP" | "$MOBILE") ;;
+                Archetype*.zip) gh release delete-asset latest "$OLD" --yes ;;
+              esac
+            done
           else
-            gh release create latest Archetype.zip Archetype-Mobile.zip \
+            gh release create latest "$DESKTOP" "$MOBILE" \
               --target "$SHA" \
               --title "$TITLE" \
-              --notes "$NOTES" \
+              --notes-file notes.md \
               --latest
           fi
