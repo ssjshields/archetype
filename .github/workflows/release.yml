@@ -22,6 +22,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           ref: main
+          fetch-depth: 6 # this commit and the 5 before it, for the release notes
 
       # info.xml has version="%PLACESHAHERE%", which becomes the commit hash in both downloads.
       - name: Set mod version
@@ -37,29 +38,32 @@ jobs:
             atlas theme theme-mobile icon.png info.xml
           unzip -t Archetype.mod
 
-      # Builds mobile-package/ with only the "Archetype Mobile" themes and the files they load.
-      # It follows every include and image from theme-mobile, for every Theme Settings option,
-      # and stops the release if a file is missing.
+      # Builds mobile-package/ from the whole mod, with two things taken out:
+      # the desktop themes in info.xml, and login images that no mobile theme uses.
+      # The release stops if a file that mobile needs is missing.
       - name: Collect mobile files
         shell: python
         run: |
+          import glob
           import os
+          import re
           import shutil
           import sys
           import xml.etree.ElementTree as ET
 
           OUT = "mobile-package"
-          # The game picks these by screen scale, from folders inside theme-mobile (always packaged whole).
+          LOGIN_IMAGES = "theme/res/custom/backgrounds/"
+          # The game picks these by screen scale, from folders inside theme-mobile.
           GAME_INCLUDES = {"ui_kit", "hud_controls"}
 
-          # Keep only the mobile themes in info.xml.
-          info = ET.parse("info.xml")
-          themes = info.getroot().find("themes")
-          for theme in list(themes):
-              if theme.get("is_mobile") != "true":
-                  themes.remove(theme)
-          if len(themes) == 0:
-              sys.exit("info.xml has no mobile themes")
+          # Take the desktop themes out of info.xml and leave the rest of the file as it is.
+          with open("info.xml", encoding="utf-8", newline="") as file:
+              source_info = file.read()
+          mobile_info = re.sub(r'\s*<theme\s[^>]*is_mobile="false"[^>]*>.*?</theme>', "", source_info, flags=re.S)
+          mobile = [t.attrib for t in ET.fromstring(source_info.encode()).iter("theme") if t.get("is_mobile") == "true"]
+          themes = ET.fromstring(mobile_info.encode()).find("themes")
+          if not mobile or [t.attrib for t in themes] != mobile:
+              sys.exit("Could not separate the mobile themes in info.xml")
 
           # Files each Theme Settings option can load, by setting name.
           options = {}
@@ -67,35 +71,41 @@ jobs:
               values = {value.text.strip() for value in setting.iter("whitelist_value")}
               options.setdefault(setting.get("name"), set()).update(values)
 
-          needed, queue, problems = set(), [], set()
+          # Follow every include and image from theme-mobile, for every option.
+          used, queue, problems = set(), [], set()
 
           def add(path, source):
               path = os.path.normpath(path)
-              if path.startswith("data/themes/") or path in needed:
+              if path.startswith("data/themes/") or path in used:
                   return  # data/themes ships with the game
               if not os.path.isfile(path):
                   problems.add(f"{source}: missing {path}")
                   return
-              needed.add(path)
+              used.add(path)
               if path.endswith(".xml"):
                   queue.append(path)
 
-          add("icon.png", "mod")
-          folders = {theme.get("path") for theme in themes}
-          folders |= {os.path.dirname(theme.get("sprite_atlas")) for theme in themes if theme.get("sprite_atlas")}
-          for folder in folders:
-              for parent, _, files in os.walk(folder):
-                  for name in files:
-                      add(os.path.join(parent, name), "info.xml")
+          for path in glob.glob("theme-mobile/**/*.xml", recursive=True):
+              add(path, "theme-mobile")
+          for theme in themes:
+              if theme.get("sprite_atlas"):
+                  add(theme.get("sprite_atlas"), "info.xml")
 
           while queue:
               source = queue.pop()
+              folder = os.path.dirname(source)
               for node in ET.parse(source).iter():
                   name = node.get("file") or node.get("filename")
                   if not name or name in GAME_INCLUDES:
                       continue
-                  if node.tag == "images" and "." not in os.path.basename(name):
-                      continue  # translated button textures, supplied by the game
+                  if node.tag == "images" and name.endswith("_lang"):
+                      # The game swaps "lang" for the player's language and looks in res/.
+                      textures = glob.glob(os.path.join(folder, "res", name[:-4] + "*.png"))
+                      if not textures:
+                          problems.add(f"{source}: no translated images for {name}")
+                      for path in textures:
+                          add(path, source)
+                      continue
                   names = [name]
                   if node.tag == "include" and not name.endswith(".xml"):
                       if name not in options:
@@ -103,19 +113,23 @@ jobs:
                           continue
                       names = options[name]
                   for name in names:
-                      add(os.path.join(os.path.dirname(source), name), source)
+                      add(os.path.join(folder, name), source)
 
           if problems:
               sys.exit("Mobile package is incomplete:\n" + "\n".join(sorted(problems)))
 
-          for path in needed:
-              target = os.path.join(OUT, path)
-              os.makedirs(os.path.dirname(target), exist_ok=True)
-              shutil.copyfile(path, target)
-          info.write(os.path.join(OUT, "info.xml"), encoding="UTF-8", xml_declaration=True)
+          for folder in ("atlas", "theme", "theme-mobile"):
+              shutil.copytree(folder, os.path.join(OUT, folder))
+          shutil.copyfile("icon.png", os.path.join(OUT, "icon.png"))
+          with open(os.path.join(OUT, "info.xml"), "w", encoding="utf-8", newline="") as file:
+              file.write(mobile_info)
 
-          size = sum(os.path.getsize(path) for path in needed) / 1e6
-          print(f"{len(themes)} mobile themes, {len(needed)} files, {size:.1f} MB")
+          removed = 0
+          for path in glob.glob(LOGIN_IMAGES + "**/*", recursive=True):
+              if os.path.isfile(path) and os.path.normpath(path) not in used:
+                  os.remove(os.path.join(OUT, path))
+                  removed += 1
+          print(f"{len(themes)} mobile themes, {removed} unused login images left out")
 
       - name: Package Archetype Mobile
         working-directory: mobile-package
@@ -138,6 +152,8 @@ jobs:
           DESKTOP="Archetype.mod"
           MOBILE="Archetype-Mobile.mod"
 
+          PREVIOUS=$(git log -5 --skip=1 --abbrev=7 --format="- [\`%h\`]($REPO_URL/commit/%H) %s")
+
           cat > notes.md <<EOF
           > [!NOTE]
           > The desktop version already includes the mobile options.
@@ -147,7 +163,13 @@ jobs:
 
           ---
 
-          **Commit:** [\`$SHORT\`]($REPO_URL/commit/$SHA) · **Updated:** $DATE
+          **Latest Commit:** [\`$SHORT\`]($REPO_URL/commit/$SHA) · **Updated:** $DATE
+
+          **Previous Commits:**
+
+          $PREVIOUS
+
+          [View all commits]($REPO_URL/commits/main)
           EOF
 
           if gh release view latest > /dev/null 2>&1; then
