@@ -383,7 +383,9 @@
 
   <images file="res/custom/main/main-hud.png" filter="linear">
     <composed name="timer-background">
-      <alias ref="Pure" tint="#95111111" inset="0,0,0,0"/>
+      <alias ref="Sub-Color-Pure-Edge"/>
+      <alias ref="Pure-Left-Edge-3px" tint="main-color"/>
+      <alias ref="Pure-Right-Edge-3px" tint="main-color"/>
     </composed>
     <composed name="label1.background">
       <alias ref="Pure-Edge" tint="#95111111" inset="0,0,0,0"/>
@@ -769,8 +771,8 @@
     <composed name="xp-progressbar.progressImage" inset="-7,-40,0,-27">
       <alias ref="progressbar.progressImage" tint="xp-color"/>
     </composed>
-    <composed name="time-progressbar.progressImage" inset="1">
-      <alias ref="progressbar.progressImage" tint="main-color"/>
+    <composed name="time-progressbar.progressImage">
+      <alias ref="Gradient" inset="1"/>
     </composed>
 
     <composed name="health-progressbar.background">
@@ -790,8 +792,9 @@
     <composed name="health-progressbar-xp.background" inset="1,-49,-4,-3">
       <alias ref="health-progressbar.background"/>
     </composed>
-    <composed name="time-progressbar.background" inset="0,0,-2,-2">
-      <alias ref="health-progressbar.background"/>
+    <composed name="time-progressbar.background">
+      <alias ref="Button-Color-Pure-Edge"/>
+      <alias ref="Window-Accent-Edge" tint="accent-color"/>
     </composed>
     <composed name="xp-progressbar.background" inset="-7,-40,0,-27">
       <alias ref="Sub-Color-Pure" inset="-1"/>
@@ -2465,5 +2468,14 @@
       <alias ref="ui-button.background" tint="#B3B3B3FF" if="full"/>
       <alias ref="ui-button.background"/>
     </select>
+  </images>
+  <!-- Names used by the client Elfbot widgets. -->
+  <images>
+    <alias name="ui-button.pressed" ref="ui-button.hover"/>
+    <alias name="ui-button.selected.background" ref="Gradient"/>
+    <alias name="ui-inner-frame-tab.background" ref="ui-popup.background"/>
+    <alias name="ui-inner-frame-mail.background" ref="ui-popup.background"/>
+    <alias name="ui-inputbox-2px.selected" ref="ui-inputbox.selected"/>
+    <alias name="mi-hpbar.progressImage" ref="mi-hpbar-red.progressImage"/>
   </images>
 </themes>

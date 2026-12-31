@@ -81,6 +81,7 @@
 	<include filename="../data/themes/default/ui/components-popups.xml"/>
 	<include filename="../data/themes/default/ui/components-game.xml"/>
 	<include filename="../data/themes/default/hud/hud-parts.xml"/>
+	<include filename="../data/themes/default/ui/elfbot.xml"/>
 	<include filename="hud/counter.xml"/>
 	<include filename="CHOOSE_YOUR_COUNTER_SETTINGS.xml"/>
 	<include filename="hud/archetype.xml"/>

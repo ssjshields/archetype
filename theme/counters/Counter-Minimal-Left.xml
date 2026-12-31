@@ -144,4 +144,5 @@
     <alias name="arch.counter.frame" ref="Counter-Frame-L"/>
     <alias name="arch.counter.icon" ref="none"/>
   </images>
+  <theme name="encounter-counter-expanded" ref="encounter-counter"/>
 </themes>

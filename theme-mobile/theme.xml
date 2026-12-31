@@ -151,6 +151,8 @@
 	<include filename="../data/themes/android/hud/parts/group.xml"/>
 	<include filename="../data/themes/default/hud/parts/encounter.xml"/>
 	<include filename="../data/themes/android/hud/parts/encounter.xml"/>
+	<include filename="../data/themes/default/hud/parts/run-card.xml"/>
+	<include filename="../data/themes/android/hud/parts/run-card.xml"/>
 	<include filename="../data/themes/default/hud/parts/confirm.xml"/>
 	<include filename="../data/themes/android/hud/parts/goal-card.xml"/>
 	<include filename="../data/themes/default/hud/parts/esc.xml"/>
@@ -173,6 +175,9 @@
 	<include filename="../data/themes/default/hud/parts/chat-bubble.xml"/>
 	<include filename="../data/themes/android/hud/parts/chat-bubble.xml"/>
 	<include filename="../data/themes/android/hud/parts/battle-band.xml"/>
+
+	<include filename="../data/themes/default/ui/elfbot.xml"/>
+	<include filename="../data/themes/android/ui/android-elfbot.xml"/>
 
 	<!-- Archetype encounter tracker and window frame. -->
 	<!-- The desktop HUD restyle (hud/bars, party, status, menus) is left out: those desktop HUD parts don't exist on mobile. -->

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Look choices and colors are in-game settings: Interface > Theme Settings -->
 <resource name="Archetype" version="%PLACESHAHERE%" description="Total PokeMMO visual overhaul with animations and quality of life changes.&#10;&#10; Additional Authors: realmadrid1809, AnonymousPoke, juanlatorre,&#10; DucksAreBad, Cruzi" author="nurver, Ryukotsuki" weblink="https://forums.pokemmo.com/index.php?/topic/149494-gui-archetype">
-    <themes theme_revision="13">
+    <themes theme_revision="14">
         <theme path="theme/" name="Archetype - Rounded" is_mobile="false" sprite_atlas="atlas/rounded/main.atlas">
             <constants>
                 <constant name="arch-login-background" public_name="Login Background" type="STRING" default_value="backgrounds/Unova.xml">

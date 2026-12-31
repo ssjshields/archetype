@@ -7,4 +7,10 @@
   <include filename="status.xml"/>
   <include filename="menus.xml"/>
   <include filename="archetype-window.xml"/>
+  <theme name="hud-run-card-goal" ref="hud-run-card-goal" overwrite="true">
+    <param name="font"><font>alphabeta-border-HUD</font></param>
+  </theme>
+  <theme name="hud-run-card-floor" ref="hud-run-card-floor" overwrite="true">
+    <param name="font"><font>alphabeta-main-system</font></param>
+  </theme>
 </themes>

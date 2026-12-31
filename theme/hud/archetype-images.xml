@@ -35,4 +35,50 @@
       <alias ref="arch.lit" if="!disabled + (hover | keyHighlight | keyboardFocus | open | noted | pressed | picked)"/>
     </select>
   </images>
+
+  <!-- Use the same opaque panel and trailing accent as the party HUD. -->
+  <theme name="hud-run-card" ref="hud-run-card" overwrite="true">
+    <param name="background"><image>Party-Frame</image></param>
+    <param name="shadowImage"><image>none</image></param>
+    <param name="fillImage"><image>none</image></param>
+    <param name="edgeImage"><image>none</image></param>
+    <param name="awakeOpacity"><float>1.0</float></param>
+    <param name="restOpacity"><float>1.0</float></param>
+  </theme>
+  <theme name="hud-run-card-icon" ref="hud-run-card-icon" overwrite="true">
+    <param name="background"><image>ui-button.default</image></param>
+  </theme>
+  <images>
+    <alias name="arch.run.track" ref="arch.bar.small" tint="accent-color"/>
+    <alias name="arch.run.fill" ref="arch.bar.small" tint="main-color"/>
+  </images>
+  <!-- The client creates event-specific bar themes before these overrides. -->
+  <theme name="hud-run-card-bar" ref="hud-run-card-bar" overwrite="true">
+    <param name="background"><image>arch.run.track</image></param>
+    <param name="fillImage"><image>arch.run.fill</image></param>
+  </theme>
+  <theme name="hud-run-card-bar-raid" ref="hud-run-card-bar-raid" overwrite="true">
+    <param name="background"><image>arch.run.track</image></param>
+    <param name="fillImage"><image>arch.run.fill</image></param>
+  </theme>
+  <theme name="hud-run-card-bar-xmas-coop" ref="hud-run-card-bar-xmas-coop" overwrite="true">
+    <param name="background"><image>arch.run.track</image></param>
+    <param name="fillImage"><image>arch.run.fill</image></param>
+  </theme>
+  <theme name="hud-run-card-bar-xmas-hunt" ref="hud-run-card-bar-xmas-hunt" overwrite="true">
+    <param name="background"><image>arch.run.track</image></param>
+    <param name="fillImage"><image>arch.run.fill</image></param>
+  </theme>
+  <theme name="hud-run-card-bar-cny-coop" ref="hud-run-card-bar-cny-coop" overwrite="true">
+    <param name="background"><image>arch.run.track</image></param>
+    <param name="fillImage"><image>arch.run.fill</image></param>
+  </theme>
+  <theme name="hud-run-card-bar-hitodama" ref="hud-run-card-bar-hitodama" overwrite="true">
+    <param name="background"><image>arch.run.track</image></param>
+    <param name="fillImage"><image>arch.run.fill</image></param>
+  </theme>
+  <theme name="hud-run-card-bar-pumpcat" ref="hud-run-card-bar-pumpcat" overwrite="true">
+    <param name="background"><image>arch.run.track</image></param>
+    <param name="fillImage"><image>arch.run.fill</image></param>
+  </theme>
 </themes>
