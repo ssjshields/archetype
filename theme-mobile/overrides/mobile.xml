@@ -354,6 +354,9 @@
       <alias ref="arch.line" inset="2" if="keyboardFocus"/>
     </composed>
   </images>
+  <theme name="chat-monster-info-secret-shiny" ref="chat-monster-info" overwrite="true" allowWildcard="true">
+    <param name="font"><font>arch-chatfont-orange</font></param>
+  </theme>
   <theme name="chatframe" ref="chatframe" overwrite="true">
     <param name="background"><image>arch.mobile.chat.frame</image></param>
     <param name="border"><border>3,6,4,6</border></param>
@@ -1337,6 +1340,12 @@
       <alias ref="Window-Accent-Edge" tint="accent-color" inset="0,0,4,0"/>
       <alias ref="tooltip-bottom.background" tint="main-color" inset="-2"/>
     </composed>
+    <alias name="arch.mobile.hp.green.background" ref="Accent-Color-Pure" inset="5,0,6,4"/>
+    <alias name="arch.mobile.hp.green.progressImage" ref="switch-hpbar-green.progressImage" inset="-1,0,6,0"/>
+    <alias name="arch.mobile.hp.orange.background" ref="Accent-Color-Pure" inset="5,0,6,4"/>
+    <alias name="arch.mobile.hp.orange.progressImage" ref="switch-hpbar-orange.progressImage" inset="-1,0,6,0"/>
+    <alias name="arch.mobile.hp.red.background" ref="Accent-Color-Pure" inset="5,0,6,4"/>
+    <alias name="arch.mobile.hp.red.progressImage" ref="switch-hpbar-red.progressImage" inset="-1,0,6,0"/>
     <alias name="arch.mobile.battle.row" ref="arch.mobile.battle.frame" inset="2"/>
   </images>
   <theme name="tooltipwindow" ref="tooltipwindow" overwrite="true">
@@ -1360,31 +1369,36 @@
   </theme>
   <theme name="battle-button" ref="battle-button" overwrite="true" allowWildcard="true">
     <param name="background"><image>arch.mobile.battle.row</image></param>
-    <param name="font"><font>alphabeta-highlight-button</font></param>
-    <param name="font2"><font>pb-dark-highlight-button</font></param>
+    <param name="font"><font>med-noshadow-16-white</font></param>
+    <param name="font2"><font>med-noshadow-16-white</font></param>
+    <theme name="eff-status" ref="eff-status"><param name="background"><image>arch.mobile.eff.target.status</image></param></theme>
+    <theme name="eff-i" ref="eff-i"><param name="background"><image>arch.mobile.eff.target.immune</image></param></theme>
+    <theme name="eff-nve" ref="eff-nve"><param name="background"><image>arch.mobile.eff.target.nve</image></param></theme>
+    <theme name="eff-e" ref="eff-e"><param name="background"><image>arch.mobile.eff.target.e</image></param></theme>
+    <theme name="eff-se" ref="eff-se"><param name="background"><image>arch.mobile.eff.target.se</image></param></theme>
     <theme name="label" ref="label" allowWildcard="true">
-      <param name="font"><font>alphabeta-chat-highlight-button</font></param>
-      <param name="border"><border>5,6,5,6</border></param>
+      <param name="font"><font>med-noshadow-16-white</font></param>
+      <param name="border"><border>5,4,3,8</border></param>
     </theme>
     <theme name="monsterframe-hp-progressbar" ref="-defaults" allowWildcard="true">
-      <param name="background"><image>switch-hpbar-green.background</image></param>
-      <param name="progressImage"><image>switch-hpbar-green.progressImage</image></param>
+      <param name="background"><image>arch.mobile.hp.green.background</image></param>
+      <param name="progressImage"><image>arch.mobile.hp.green.progressImage</image></param>
       <param name="overlay"><image>none</image></param>
-      <param name="border"><border>0,7,0,4</border></param>
+      <param name="border"><border>0,0,0,4</border></param>
       <param name="minWidth"><int>50</int></param>
     </theme>
     <theme name="monsterframe-hp-progressbar-orange" ref="-defaults" allowWildcard="true">
-      <param name="background"><image>switch-hpbar-orange.background</image></param>
-      <param name="progressImage"><image>switch-hpbar-orange.progressImage</image></param>
+      <param name="background"><image>arch.mobile.hp.orange.background</image></param>
+      <param name="progressImage"><image>arch.mobile.hp.orange.progressImage</image></param>
       <param name="overlay"><image>none</image></param>
-      <param name="border"><border>0,7,0,4</border></param>
+      <param name="border"><border>0,0,0,4</border></param>
       <param name="minWidth"><int>50</int></param>
     </theme>
     <theme name="monsterframe-hp-progressbar-red" ref="-defaults" allowWildcard="true">
-      <param name="background"><image>switch-hpbar-red.background</image></param>
-      <param name="progressImage"><image>switch-hpbar-red.progressImage</image></param>
+      <param name="background"><image>arch.mobile.hp.red.background</image></param>
+      <param name="progressImage"><image>arch.mobile.hp.red.progressImage</image></param>
       <param name="overlay"><image>none</image></param>
-      <param name="border"><border>0,7,0,4</border></param>
+      <param name="border"><border>0,0,0,4</border></param>
       <param name="minWidth"><int>50</int></param>
     </theme>
   </theme>
@@ -1420,31 +1434,36 @@
   </theme>
   <theme name="battle-button-enemy" ref="battle-button-enemy" overwrite="true" allowWildcard="true">
     <param name="background"><image>arch.mobile.battle.row</image></param>
-    <param name="font"><font>alphabeta-highlight-button</font></param>
-    <param name="font2"><font>pb-dark-highlight-button</font></param>
+    <param name="font"><font>med-noshadow-16-white</font></param>
+    <param name="font2"><font>med-noshadow-16-white</font></param>
+    <theme name="eff-status" ref="eff-status"><param name="background"><image>arch.mobile.eff.target.status</image></param></theme>
+    <theme name="eff-i" ref="eff-i"><param name="background"><image>arch.mobile.eff.target.immune</image></param></theme>
+    <theme name="eff-nve" ref="eff-nve"><param name="background"><image>arch.mobile.eff.target.nve</image></param></theme>
+    <theme name="eff-e" ref="eff-e"><param name="background"><image>arch.mobile.eff.target.e</image></param></theme>
+    <theme name="eff-se" ref="eff-se"><param name="background"><image>arch.mobile.eff.target.se</image></param></theme>
     <theme name="label" ref="label" allowWildcard="true">
-      <param name="font"><font>alphabeta-chat-highlight-button</font></param>
-      <param name="border"><border>5,6,5,6</border></param>
+      <param name="font"><font>med-noshadow-16-white</font></param>
+      <param name="border"><border>5,4,3,8</border></param>
     </theme>
     <theme name="monsterframe-hp-progressbar" ref="-defaults" allowWildcard="true">
-      <param name="background"><image>switch-hpbar-green.background</image></param>
-      <param name="progressImage"><image>switch-hpbar-green.progressImage</image></param>
+      <param name="background"><image>arch.mobile.hp.green.background</image></param>
+      <param name="progressImage"><image>arch.mobile.hp.green.progressImage</image></param>
       <param name="overlay"><image>none</image></param>
-      <param name="border"><border>0,7,0,4</border></param>
+      <param name="border"><border>0,0,0,4</border></param>
       <param name="minWidth"><int>50</int></param>
     </theme>
     <theme name="monsterframe-hp-progressbar-orange" ref="-defaults" allowWildcard="true">
-      <param name="background"><image>switch-hpbar-orange.background</image></param>
-      <param name="progressImage"><image>switch-hpbar-orange.progressImage</image></param>
+      <param name="background"><image>arch.mobile.hp.orange.background</image></param>
+      <param name="progressImage"><image>arch.mobile.hp.orange.progressImage</image></param>
       <param name="overlay"><image>none</image></param>
-      <param name="border"><border>0,7,0,4</border></param>
+      <param name="border"><border>0,0,0,4</border></param>
       <param name="minWidth"><int>50</int></param>
     </theme>
     <theme name="monsterframe-hp-progressbar-red" ref="-defaults" allowWildcard="true">
-      <param name="background"><image>switch-hpbar-red.background</image></param>
-      <param name="progressImage"><image>switch-hpbar-red.progressImage</image></param>
+      <param name="background"><image>arch.mobile.hp.red.background</image></param>
+      <param name="progressImage"><image>arch.mobile.hp.red.progressImage</image></param>
       <param name="overlay"><image>none</image></param>
-      <param name="border"><border>0,7,0,4</border></param>
+      <param name="border"><border>0,0,0,4</border></param>
       <param name="minWidth"><int>50</int></param>
     </theme>
   </theme>

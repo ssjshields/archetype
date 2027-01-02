@@ -157,6 +157,7 @@
     <!-- Cells -->
     <theme name="cell" ref="label">
       <param name="font"><font>alphabeta-chat-highlight-button</font></param>
+      <theme name="slot-health-progressbar" ref="monster-cell-health"/>
       <param name="background">
         <image>ui-inputbox.background</image>
       </param>

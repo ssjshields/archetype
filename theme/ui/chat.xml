@@ -25,6 +25,10 @@
 		<!--<param name="textAlignment"><enum type="alignment">CENTER</enum></param>-->
 	</theme>
 
+	<theme name="chat-monster-info-secret-shiny" ref="chat-monster-info" allowWildcard="true">
+		<param name="font"><font>chatfont-orange</font></param>
+	</theme>
+
 	<theme name="chatresizableframe" ref="-defaults" allowWildcard="true">
 		<!--<param name="fadeColorInactive"><color>#64FFFFFF</color></param>
 		<param name="fadeDurationActivate"><int>150</int></param>

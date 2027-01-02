@@ -37,5 +37,36 @@
     <alias name="arch.mobile.eff.right.nve" ref="arch.mobile.eff.nve" inset="5,108,5,5"/>
     <alias name="arch.mobile.eff.right.e" ref="arch.mobile.eff.e" inset="5,108,5,5"/>
     <alias name="arch.mobile.eff.right.se" ref="arch.mobile.eff.se" inset="5,108,5,5"/>
+    <!-- Keep target badges proportional and leave the right side free for status. -->
+    <grid name="arch.mobile.eff.target.status" weightsX="0,1" weightsY="1,0,1">
+      <alias ref="none"/><alias ref="none"/>
+      <alias ref="arch.mobile.eff.status" sizeOverwriteH="94" sizeOverwriteV="26"/>
+      <alias ref="none"/>
+      <alias ref="none"/><alias ref="none"/>
+    </grid>
+    <grid name="arch.mobile.eff.target.immune" weightsX="0,1" weightsY="1,0,1">
+      <alias ref="none"/><alias ref="none"/>
+      <alias ref="arch.mobile.eff.immune" sizeOverwriteH="94" sizeOverwriteV="26"/>
+      <alias ref="none"/>
+      <alias ref="none"/><alias ref="none"/>
+    </grid>
+    <grid name="arch.mobile.eff.target.nve" weightsX="0,1" weightsY="1,0,1">
+      <alias ref="none"/><alias ref="none"/>
+      <alias ref="arch.mobile.eff.nve" sizeOverwriteH="94" sizeOverwriteV="26"/>
+      <alias ref="none"/>
+      <alias ref="none"/><alias ref="none"/>
+    </grid>
+    <grid name="arch.mobile.eff.target.e" weightsX="0,1" weightsY="1,0,1">
+      <alias ref="none"/><alias ref="none"/>
+      <alias ref="arch.mobile.eff.e" sizeOverwriteH="94" sizeOverwriteV="26"/>
+      <alias ref="none"/>
+      <alias ref="none"/><alias ref="none"/>
+    </grid>
+    <grid name="arch.mobile.eff.target.se" weightsX="0,1" weightsY="1,0,1">
+      <alias ref="none"/><alias ref="none"/>
+      <alias ref="arch.mobile.eff.se" sizeOverwriteH="94" sizeOverwriteV="26"/>
+      <alias ref="none"/>
+      <alias ref="none"/><alias ref="none"/>
+    </grid>
   </images>
 </themes>

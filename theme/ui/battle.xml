@@ -275,41 +275,45 @@
 		<param name="textAlignment"><enum type="alignment">CENTER</enum></param>
 		<theme name="label" ref="label" allowWildcard="true">
 			<param name="font"><font>alphabeta-chat-highlight-button</font></param>
-			<param name="border"><border>8,10,0,0</border></param>
+			<!-- Name and level on the first row, percentage beside the HP bar. -->
+			<param name="border"><border>3,10,0,6</border></param>
 		</theme>
 		<theme name="monsterframe-hp-progressbar" ref="-defaults" allowWildcard="true">
-			<param name=""><image>switch-hpbar-green.*</image></param>
-			<param name="border"><border>0,7,0,4</border></param>
+			<param name="background"><image>arch.target.hp.track</image></param>
+			<param name="progressImage"><image>arch.target.hp.green</image></param>
+			<param name="border"><border>0,7,0,0</border></param>
 			<param name="minWidth"><int>50</int></param>
 		</theme>
 		<theme name="monsterframe-hp-progressbar-orange" ref="-defaults" allowWildcard="true">
-			<param name=""><image>switch-hpbar-orange.*</image></param>
-			<param name="border"><border>0,7,0,4</border></param>
+			<param name="background"><image>arch.target.hp.track</image></param>
+			<param name="progressImage"><image>arch.target.hp.orange</image></param>
+			<param name="border"><border>0,7,0,0</border></param>
 			<param name="minWidth"><int>50</int></param>
 		</theme>
 		<theme name="monsterframe-hp-progressbar-red" ref="-defaults" allowWildcard="true">
-			<param name=""><image>switch-hpbar-red.*</image></param>
-			<param name="border"><border>0,7,0,4</border></param>
+			<param name="background"><image>arch.target.hp.track</image></param>
+			<param name="progressImage"><image>arch.target.hp.red</image></param>
+			<param name="border"><border>0,7,0,0</border></param>
 			<param name="minWidth"><int>50</int></param>
 		</theme>
 		<theme name="eff-nve" ref="label">
-			<param name="background"><image>eff.nve.background</image></param>
+			<param name="background"><image>arch.target.eff.nve</image></param>
 			<param name="border"><border>0</border></param>
 		</theme>
 		<theme name="eff-se" ref="label">
-			<param name="background"><image>eff.se.background</image></param>
+			<param name="background"><image>arch.target.eff.se</image></param>
 			<param name="border"><border>0</border></param>
 		</theme>
 		<theme name="eff-i" ref="label">
-			<param name="background"><image>eff.immune.background</image></param>
+			<param name="background"><image>arch.target.eff.immune</image></param>
 			<param name="border"><border>0</border></param>
 		</theme>
 		<theme name="eff-e" ref="label">
-			<param name="background"><image>eff.e.background</image></param>
+			<param name="background"><image>arch.target.eff.e</image></param>
 			<param name="border"><border>0</border></param>
 		</theme>
 		<theme name="eff-status" ref="label">
-			<param name="background"><image>eff.status.background</image></param>
+			<param name="background"><image>arch.target.eff.status</image></param>
 			<param name="border"><border>0</border></param>
 		</theme>
 		<param name="textAlignment"><enum type="alignment">CENTER</enum></param>
@@ -527,6 +531,11 @@
 	</theme>
 
 	<theme name="coop-indicator-table" ref="table" allowWildcard="true">
+		<param name="defaultGap"><dimension>5,5</dimension></param>
+		<param name="smallGap"><dimension>8,8</dimension></param>
+		<param name="mediumGap"><dimension>10,10</dimension></param>
+		<param name="largeGap"><dimension>15,15</dimension></param>
+		<param name="namedGaps"><map/></param>
 		<param name="fadeInTime"><int>500</int></param>
 		<param name="background"><image>coop-popup.background</image></param> 
 		<theme name="label" ref="-defaults">

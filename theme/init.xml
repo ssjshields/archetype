@@ -1306,6 +1306,7 @@
 					<param name="default"><font>alphabeta</font></param>
 					<param name="link"><font>alphabeta-blue</font></param>
 				</map></param>
+				<param name="images"><map/></param>
 			</theme>
 		</theme>
 	</theme>

@@ -851,7 +851,7 @@
       <area xywh="0,0,0,0" sizeOverwriteH="34" sizeOverwriteV="6"/>
       <area xywh="0,0,0,0" sizeOverwriteH="1" sizeOverwriteV="6"/>
     </grid>
-    <composed name="battle-button-switch.background" inset="2,2,2,-1">
+    <composed name="battle-button-switch.background" inset="-2,2,4,-1">
       <alias ref="button.default"/>
       <alias ref="button.disabled" if="disabled"/>
       <alias ref="button.hover" if="!disabled + (targeted | hover)"/>
@@ -1026,6 +1026,12 @@
     </composed>
 
 
+    <!-- Desktop target cards align the HP bar with the percentage. -->
+    <alias name="arch.target.hp.track" ref="Accent-Color-Pure" sizeOverwriteH="0" sizeOverwriteV="8" inset="3,7,2,0"/>
+    <alias name="arch.target.hp.green" ref="switch-hpbar-green.progressImage" inset="-3,0,2,0"/>
+    <alias name="arch.target.hp.orange" ref="switch-hpbar-orange.progressImage" inset="-3,0,2,0"/>
+    <alias name="arch.target.hp.red" ref="switch-hpbar-red.progressImage" inset="-3,0,2,0"/>
+
     <composed name="mi-hpbar-green-party.progressImage" sizeOverwriteH="0" sizeOverwriteV="8" inset="1,1,4,-1">
       <alias ref="progressbar.progressImage" tint="hp-high-color"/>
     </composed>
@@ -1128,6 +1134,35 @@
         <alias ref="Gradient-Pure" inset="3" tint="#eeeeee"/>
       </composed>
       <alias ref="eff.se"/>
+    </composed>
+
+    <!-- The 104x18 target label starts 47px from the left and 29px from the top
+         of the 222x50 card. Align the badge with the HP bar and leave the right side for status. -->
+    <!-- Each target's effectiveness label supplies the tint for both the outline and badge. -->
+    <composed name="arch.target.eff.frame">
+      <alias ref="Gradient-Border2px" inset="-29,-47,-3,-71" tint="#e2e2e2"/>
+      <alias ref="Gradient-Pure" inset="1,7,3,48"/>
+      <alias ref="Gradient-Pure" inset="2,8,4,49" tint="#eeeeee"/>
+    </composed>
+    <composed name="arch.target.eff.status" sizeOverwriteH="104" sizeOverwriteV="18">
+      <alias ref="arch.target.eff.frame" tint="#63c297"/>
+      <alias ref="eff.status" inset="-1,-136,1,136"/>
+    </composed>
+    <composed name="arch.target.eff.immune" sizeOverwriteH="104" sizeOverwriteV="18">
+      <alias ref="arch.target.eff.frame" tint="#854f9c"/>
+      <alias ref="eff.immune" inset="-1,-136,1,136"/>
+    </composed>
+    <composed name="arch.target.eff.nve" sizeOverwriteH="104" sizeOverwriteV="18">
+      <alias ref="arch.target.eff.frame" tint="#ff4040"/>
+      <alias ref="eff.nve" inset="-1,-136,1,136"/>
+    </composed>
+    <composed name="arch.target.eff.e" sizeOverwriteH="104" sizeOverwriteV="18">
+      <alias ref="arch.target.eff.frame" tint="#ffffff"/>
+      <alias ref="eff.e" inset="-1,-136,1,136"/>
+    </composed>
+    <composed name="arch.target.eff.se" sizeOverwriteH="104" sizeOverwriteV="18">
+      <alias ref="arch.target.eff.frame" tint="#ffaa25"/>
+      <alias ref="eff.se" inset="-1,-136,1,136"/>
     </composed>
   </images>
 
